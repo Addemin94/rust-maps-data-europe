@@ -24,7 +24,7 @@ jobs:
   bases:
     permissions:
       contents: write
-    uses: Addemin94/rust-maps-data/.github/workflows/pipeline-bases.yml@98809a93965cb2fe31dafc3d17c273bdcde2ce42
+    uses: Addemin94/rust-maps-data/.github/workflows/pipeline-bases.yml@8341f45a84eebcbd4200f5349e62fdebcd405208
     with:
       regions: ${{ inputs.regions }}
-      pipeline_ref: 98809a93965cb2fe31dafc3d17c273bdcde2ce42
+      pipeline_ref: 8341f45a84eebcbd4200f5349e62fdebcd405208
