@@ -1,20 +1,23 @@
-# rust-maps-data
+# rust-maps-data-europe
 
-Prebuilt map data and binaries for **rust-maps**, a compact OpenStreetMap backend (reverse and
-forward geocoding, routing, road snapping, map matching) meant to serve a whole region, and one
-day the planet, from a Raspberry Pi. The map data is OpenStreetMap converted to the **HXB**
-format (Hilbert heX Blocks) plus a routing graph, an admin-areas sidecar and a search index.
+Prebuilt map data of the **European countries** for **rust-maps**, a compact OpenStreetMap
+backend (reverse and forward geocoding, routing, road snapping, map matching) meant to serve a
+whole region, and one day the planet, from a Raspberry Pi. The map data is OpenStreetMap
+converted to the **HXB** format (Hilbert heX Blocks) plus a routing graph, an admin-areas
+sidecar and a search index.
 
-This repository holds three things:
+One of the data repos of the hub [`Addemin94/rust-maps-data`](https://github.com/Addemin94/rust-maps-data),
+which lists them in its `index.json` and holds the binaries, the shared pipeline (scripts and
+reusable workflows, documented in its `pipeline/README.md`) and the planet diffs.
 
 | What | Where |
 |---|---|
-| **Map data** (ODbL) | releases `data-YYYY-MM-DD-r<run>`, one set of files per region |
-| **`latest.json`** | on `main`: the newest release of every region; read by `rust-maps fetch` / `update` |
-| **Prebuilt binaries** | releases `bin-<version>-<shortsha>` (manual run) or `bin-v<x.y.z>` (version tag): `rust-maps`, `server`, `route_build` for x86_64 and aarch64 Linux |
-| **The map pipeline** | `.github/workflows/build-maps.yml`, `scripts/`, `pipeline/regions.json`; documented in [`pipeline/README.md`](pipeline/README.md) |
+| **Map data** (ODbL) | releases `data-YYYY-MM-DD-r<run>` (daily anchors) and `patches-YYYY-MM-DD`, one set of files per region |
+| **`latest.json`**, `graph/` | on `main`: the newest build of every region and the patch graph; read by `rust-maps fetch` / `update` through the hub's index |
+| **This repo's pipeline** | `pipeline/regions.json` (the regions, `data_repo`, `hub_repo`), `pipeline/polys/`, `pipeline/cuts/`, and `.github/workflows/build-maps.yml`, `schedule.yml` (every 6 hours) and `bases.yml`, calling the hub's at a pinned commit |
 
-The rust-maps source code is in a private repository; only the binaries are published here.
+Older releases of this repo also hold `bin-*` binary releases from before the hub; current
+binaries are the hub's.
 
 ## Map data
 

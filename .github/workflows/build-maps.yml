@@ -1,7 +1,7 @@
-# Map builds of this data repo: the triggers and the concurrency group; the work is the hub's
-# reusable pipeline-build.yml (see there, and pipeline/README.md). A continent repo has this same
-# file with `uses: Addemin94/rust-maps-data/.github/workflows/pipeline-build.yml@<sha>` and
-# `pipeline_ref: <sha>` (the same commit), and its own max_parallel.
+# Map builds of this data repo (Europe): the triggers and the concurrency group; the work is the
+# hub's reusable pipeline-build.yml (Addemin94/rust-maps-data, see its pipeline/README.md) at the
+# commit pinned below. To take a newer pipeline, set that commit in `uses:` and `pipeline_ref`
+# (the same in schedule.yml and bases.yml).
 
 name: Build maps
 run-name: ${{ inputs.binaries_seen && format('Build maps for {0}', inputs.binaries_seen) || 'Build maps' }}
@@ -54,7 +54,7 @@ jobs:
     name: Maps
     permissions:
       contents: write
-    uses: ./.github/workflows/pipeline-build.yml
+    uses: Addemin94/rust-maps-data/.github/workflows/pipeline-build.yml@98809a93965cb2fe31dafc3d17c273bdcde2ce42
     with:
       force: ${{ inputs.force || false }}
       regions: ${{ inputs.regions || '' }}
@@ -62,4 +62,5 @@ jobs:
       binaries: ${{ inputs.binaries || '' }}
       source: ${{ inputs.source || 'auto' }}
       pipeline_only: ${{ inputs.pipeline_only || false }}
-      max_parallel: 12
+      max_parallel: 8
+      pipeline_ref: 98809a93965cb2fe31dafc3d17c273bdcde2ce42
