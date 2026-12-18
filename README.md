@@ -121,28 +121,6 @@ newest map data.
   region, newest 5 binary releases; anything `latest.json` references is kept). Details:
   [`pipeline/README.md`](pipeline/README.md).
 
-## Security
-
-- **No secrets in this repository.** The pipeline uses only its own `GITHUB_TOKEN`: read-only
-  by default, `contents: write` only in the jobs that create releases or commit `latest.json`
-  (and in the job that resolves the binary release, because draft releases are only visible to
-  write tokens), and only for the steps that call the API.
-- **The one token outside it:** the source repository holds `DATA_REPO_TOKEN`, a fine-grained
-  personal access token of `Addemin94` limited to **this repository only**, with repository
-  permissions **Contents: Read and write** (to create `bin-…` releases and send the
-  `repository_dispatch`) and **Metadata: Read-only**. It is used only by the upload and dispatch
-  steps of the source repository's release workflow. Its expiry date is shown at
-  <https://github.com/settings/personal-access-tokens>; renew it there before it expires (the
-  binary release then fails at its upload step; the map pipeline is unaffected).
-- Workflows pin every action to a full commit SHA (enforced by the repository's Actions
-  settings, which also allow only GitHub's own actions), never use `pull_request_target`,
-  validate inputs and dispatch payloads before use, and pass them to scripts through environment
-  variables. Workflow runs for pull requests from outside contributors need approval.
-- `main` and the release tags are protected by rulesets: no force pushes or deletion of `main`;
-  `data-*` and `bin-*` tags cannot be moved (deleting them, as pruning does, is allowed).
-- Secret scanning, push protection and Dependabot alerts / security updates are on; Dependabot
-  proposes weekly updates of the pinned actions (`.github/dependabot.yml`).
-
 ## License
 
 The data is © OpenStreetMap contributors and available under the
