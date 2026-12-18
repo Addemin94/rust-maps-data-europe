@@ -13020,90 +13020,66 @@
         "source": "openstreetmap.fr"
       },
       "head": {
-        "build": "20261218T0000Z",
-        "release": "data-2026-12-18-r50195218988",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-18T00:00:00Z",
-        "sequenceNumber": 125033,
-        "built": "2026-12-18T00:52:49Z",
+        "build": "20261218T1200Z",
+        "release": "patches-2026-12-18",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-18T12:00:00Z",
+        "sequenceNumber": 125045,
+        "built": "2026-12-18T13:08:31Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "16dd1b9dcc48580e",
         "epoch_started": "2026-12-11T23:47:09Z",
         "files": {
           "hxb": {
             "name": "sweden.1m.hxb",
-            "size": 305120588,
-            "sha256": "6a5db861f742b8a9119e65d7978bc6e540f5171fe6c77f17e236e7afc19a14bb",
+            "size": 305145079,
+            "sha256": "f8251b192912a8245a23cad09acd19ee5d985778e94bdfa886ae49ec69b21fff",
             "patches": [
               {
-                "name": "sweden.1m.from-3381b7343933.patch",
-                "size": 1496916,
-                "sha256": "70076c7da46c3faa585979f9e5dd7cfcb5a49a76311d7c5048244cb76dc1ddb3",
-                "base_sha256": "3381b7343933848279e651d30f40508d7959500e51fadf2735db175aca15d70a"
-              },
-              {
-                "name": "sweden.1m.from-89ee668d4be7.patch",
-                "size": 21431192,
-                "sha256": "5053c78086d650f91f08c610a44ae100fac6279cbb22c34da3e5af2bed6b4b34",
-                "base_sha256": "89ee668d4be78074f714da345a9ddaf5f83078f16f3226aa97ce697a2390d04b"
+                "name": "sweden.20261218T1200Z.1m.from-6a5db861f742.patch",
+                "size": 5090796,
+                "sha256": "565513087d47deb1938769e20e532f72c18d6a288e9646288e1688219a39261d",
+                "base_sha256": "6a5db861f742b8a9119e65d7978bc6e540f5171fe6c77f17e236e7afc19a14bb"
               }
             ]
           },
           "route": {
             "name": "sweden.route",
-            "size": 74703024,
-            "sha256": "ae65a7a8886e08551b81204e34de19ca20adaab93ebb6aa35cc95db866872157",
+            "size": 74724896,
+            "sha256": "ad255ec3b2a272797c951f50256346a556f02dbea6cbaae0468e54b42e270ef0",
             "patches": [
               {
-                "name": "sweden.route.from-6eb2fe8fe0b1.patch",
-                "size": 87486,
-                "sha256": "e32eff8bd4a52b0fd21ef3534af96656bc3e2d00a1b58775463b58b9e783d483",
-                "base_sha256": "6eb2fe8fe0b15e32bb511c63e851ec74686006bbea91438949f0eff97a2afc38"
-              },
-              {
-                "name": "sweden.route.from-8be624e9ea75.patch",
-                "size": 777360,
-                "sha256": "29b7b41872de894d377ed21cc533d6e7ee39213022b0c5813e7f7666143be266",
-                "base_sha256": "8be624e9ea7540b40663292f05a5fa464c7e407460bc0e55c1e0acaa0380628b"
+                "name": "sweden.20261218T1200Z.route.from-ae65a7a8886e.patch",
+                "size": 316387,
+                "sha256": "4b2f61b987e85f7f26500fdffd8030f4cfd587e503b2df84b77f57fa6add022a",
+                "base_sha256": "ae65a7a8886e08551b81204e34de19ca20adaab93ebb6aa35cc95db866872157"
               }
             ]
           },
           "areas": {
             "name": "sweden.areas",
             "size": 111982,
-            "sha256": "2a2bafe163b61532db1f6413b09bf7d134aedbc533c902fae1a2cfbeb3b4386c",
+            "sha256": "ef3e96e51cebad0e670a5c5d2c0fca40a769141a9c702bf27bb25578d4a3199d",
             "patches": [
               {
-                "name": "sweden.areas.from-785ad90ae0b6.patch",
-                "size": 171,
-                "sha256": "11c94232e37348d1f53231ee55eefe2d970b803a2e9d0bfd4b1d9f61c885c5a7",
-                "base_sha256": "785ad90ae0b67b116a0043c7642cea47bdd854560749fa8020b58e5dfe3d1c11"
-              },
-              {
-                "name": "sweden.areas.from-b4da42bddd29.patch",
-                "size": 1632,
-                "sha256": "90f5db0f8e7408a427e0f64da94949c7afe5ece10f909ee183b183360d5c0e76",
-                "base_sha256": "b4da42bddd2979f0200370cfee411c9886717a8342323bee65fa727bf6417e3b"
+                "name": "sweden.20261218T1200Z.areas.from-2a2bafe163b6.patch",
+                "size": 1521,
+                "sha256": "0cf7211dd0181da55e0b7918ba479bd1aa44ed71204395d2ff095c51639e6a65",
+                "base_sha256": "2a2bafe163b61532db1f6413b09bf7d134aedbc533c902fae1a2cfbeb3b4386c"
               }
             ]
           },
           "search": {
             "name": "sweden.search",
-            "size": 56497135,
-            "sha256": "6965acac22cc69ad36f9190fa2a37245c6bc1a33b8bf91cdb314e1a0c90488ac",
+            "size": 56500571,
+            "sha256": "7f4fbb28d3dd14f98cc0a90019c3502d4f9f419e2fc399553ff74433a96b3b6a",
             "patches": [
               {
-                "name": "sweden.search.from-cb7ecf456419.patch",
-                "size": 1907,
-                "sha256": "43974b78337289a32d5e5ec7170f097e5d4098494c6d6a441689031e6e9cbced",
-                "base_sha256": "cb7ecf456419936c20b934b3e61b3fd268f77e2cfb97d3c2d2d8048503545f63"
-              },
-              {
-                "name": "sweden.search.from-ec66dd15ffc7.patch",
-                "size": 9004,
-                "sha256": "668fa9822fabac72a31be92c1585169570ee58f2ad803d7b9fef769e72179ad5",
-                "base_sha256": "ec66dd15ffc790c4e1e160ba00edf0b432e96cfa0fefbab3d125fd557c9329de"
+                "name": "sweden.20261218T1200Z.search.from-6965acac22cc.patch",
+                "size": 5007,
+                "sha256": "a4f2994c0b8a701131935e69547ba977d2d46cb2f700078642ac6dcab6af7dfb",
+                "base_sha256": "6965acac22cc69ad36f9190fa2a37245c6bc1a33b8bf91cdb314e1a0c90488ac"
               }
             ]
           }
@@ -13119,38 +13095,6 @@
             "20261216",
             "20261217",
             "20261218"
-          ]
-        },
-        "bundle": {
-          "name": "sweden.tar.zst",
-          "size": 383185533,
-          "sha256": "3bf12cc0455bfc4cf5056427429e846590590e935d7851a9421e82de53ed9663",
-          "members": [
-            {
-              "name": "sweden.1m.hxb",
-              "size": 305120588,
-              "sha256": "6a5db861f742b8a9119e65d7978bc6e540f5171fe6c77f17e236e7afc19a14bb"
-            },
-            {
-              "name": "sweden.route",
-              "size": 74703024,
-              "sha256": "ae65a7a8886e08551b81204e34de19ca20adaab93ebb6aa35cc95db866872157"
-            },
-            {
-              "name": "sweden.areas",
-              "size": 111982,
-              "sha256": "2a2bafe163b61532db1f6413b09bf7d134aedbc533c902fae1a2cfbeb3b4386c"
-            },
-            {
-              "name": "sweden.search",
-              "size": 56497135,
-              "sha256": "6965acac22cc69ad36f9190fa2a37245c6bc1a33b8bf91cdb314e1a0c90488ac"
-            },
-            {
-              "name": "sweden.coverage.geojson",
-              "size": 5691,
-              "sha256": "deccc355237e4ecafa5d7942859578205ed3c9caa2418641febf449f34f6977f"
-            }
           ]
         }
       }
@@ -14349,6 +14293,6 @@
       }
     }
   },
-  "updated": "2026-12-18T13:08:14Z",
+  "updated": "2026-12-18T13:08:49Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
