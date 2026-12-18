@@ -1161,39 +1161,51 @@
         "source": "openstreetmap.fr"
       },
       "head": {
-        "build": "20261218T1200Z",
+        "build": "20261218T1800Z",
         "release": "patches-2026-12-18",
         "full": false,
         "level": 0,
-        "timestamp": "2026-12-18T12:00:00Z",
-        "sequenceNumber": 125045,
-        "built": "2026-12-18T13:12:18Z",
+        "timestamp": "2026-12-18T18:00:00Z",
+        "sequenceNumber": 125051,
+        "built": "2026-12-18T18:28:41Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "5893d7002077dbb7",
         "epoch_started": "2026-12-11T23:08:31Z",
         "files": {
           "hxb": {
             "name": "belgium.1m.hxb",
-            "size": 189420586,
-            "sha256": "3e0a6d3670af7e763615a9ac7ceefa7bce93607ee103174f69fe29a9ee2c31ad",
+            "size": 189495986,
+            "sha256": "462feff4b38e775942f6d9f7cb8eb3cd43df2b5b22766323fd75b86e109e7a4c",
             "patches": [
               {
-                "name": "belgium.20261218T1200Z.1m.from-76994542c56b.patch",
-                "size": 3878784,
-                "sha256": "82a11732b2d96fc247cb597c18f75a11ed0189d24adfe0bdea9e5b904c0746fd",
+                "name": "belgium.20261218T1800Z.1m.from-3e0a6d3670af.patch",
+                "size": 4263181,
+                "sha256": "3709e847d37749aca8afae031822ec57b8ec2916686c2d88ef4415d4e23d2191",
+                "base_sha256": "3e0a6d3670af7e763615a9ac7ceefa7bce93607ee103174f69fe29a9ee2c31ad"
+              },
+              {
+                "name": "belgium.20261218T1800Z.1m.from-76994542c56b.patch",
+                "size": 7193579,
+                "sha256": "94c32fd689f003aac2ff6d4fa789cd64c07263719eef2be5aeec298ed1a3583b",
                 "base_sha256": "76994542c56bde4c8b88cf58cfa8e931d392e83ecaef6bd8938e3e893b8718e5"
               }
             ]
           },
           "route": {
             "name": "belgium.route",
-            "size": 50860168,
-            "sha256": "d82a3cbe1ec8bea5f0b1b7e8475e7b77bf79a3879b2f007a16322015ba685f63",
+            "size": 50943136,
+            "sha256": "4a1d92611c2ca429a63c3dc8e41f92cc119093610bd39cabf4c3d449f1d49f7c",
             "patches": [
               {
-                "name": "belgium.20261218T1200Z.route.from-2198c838fab9.patch",
-                "size": 599700,
-                "sha256": "ca4be66a13b4e1ddbb3700551a973bb598441580cad7a2bd19e9fc054f6eeb08",
+                "name": "belgium.20261218T1800Z.route.from-d82a3cbe1ec8.patch",
+                "size": 159524,
+                "sha256": "e6f8239f86d9c0da2a5a62e3080d5e05961d1d51e7591129e3c724b9607c0e59",
+                "base_sha256": "d82a3cbe1ec8bea5f0b1b7e8475e7b77bf79a3879b2f007a16322015ba685f63"
+              },
+              {
+                "name": "belgium.20261218T1800Z.route.from-2198c838fab9.patch",
+                "size": 713387,
+                "sha256": "850599016e9befa77e89f32eac4ba1198268fed07a15494c2f40804bef8acfd0",
                 "base_sha256": "2198c838fab9908bc41075a82dabeb7b3c15bc019000391150cbd1acd96f7073"
               }
             ]
@@ -1201,25 +1213,37 @@
           "areas": {
             "name": "belgium.areas",
             "size": 360971,
-            "sha256": "2d92f80abc86351ae59a28052309a096274ae5a2c272e078a64fee037b9929f9",
+            "sha256": "33aabb137a41cfff461d20ec3a263c5f7f9a8cd10d2321de04be367c69554100",
             "patches": [
               {
-                "name": "belgium.20261218T1200Z.areas.from-b5aff36999b7.patch",
-                "size": 3349,
-                "sha256": "035ec7b6db90ae89da31809948825e09a3bb590147d93a84c37e870d94f5c180",
+                "name": "belgium.20261218T1800Z.areas.from-2d92f80abc86.patch",
+                "size": 3421,
+                "sha256": "fac2824dd7443254dfbc843779eaed2c384b7cbc417c132785d918e83fb8e392",
+                "base_sha256": "2d92f80abc86351ae59a28052309a096274ae5a2c272e078a64fee037b9929f9"
+              },
+              {
+                "name": "belgium.20261218T1800Z.areas.from-b5aff36999b7.patch",
+                "size": 3646,
+                "sha256": "d3acf445740b61b2eb9747f073a64c047e51a9675d58e680fd86bba69acaea11",
                 "base_sha256": "b5aff36999b7d7be8765e427a3055a28e7b930cb0e67930bc3d31e013ab72e0e"
               }
             ]
           },
           "search": {
             "name": "belgium.search",
-            "size": 78744515,
-            "sha256": "1e10bbf4de53bfe0f8220b98d9e5fb3c6aed35e2e79895d224076fe74395f959",
+            "size": 78747009,
+            "sha256": "8ff33e0be2c482ca7379158e6e6985d38897cf54b70c854c8ae57496ba0b3666",
             "patches": [
               {
-                "name": "belgium.20261218T1200Z.search.from-9831c68e6792.patch",
-                "size": 7444,
-                "sha256": "7d49401c94a11b7b5e86e38890a62c915905fd805cc1864ddf5fd506bbfa9b99",
+                "name": "belgium.20261218T1800Z.search.from-1e10bbf4de53.patch",
+                "size": 9296,
+                "sha256": "cb943598e30bba15385ae978b05d466325325db5ce0921b0e97fb08bfecd79b7",
+                "base_sha256": "1e10bbf4de53bfe0f8220b98d9e5fb3c6aed35e2e79895d224076fe74395f959"
+              },
+              {
+                "name": "belgium.20261218T1800Z.search.from-9831c68e6792.patch",
+                "size": 15802,
+                "sha256": "76cf4d14e5d88e06bb0d4e5d9c638f52ef35ccb30e811001c694f4e8114154da",
                 "base_sha256": "9831c68e6792bcb38ead439cd90e4025ee170a700cc025db8515f6650d91fedd"
               }
             ]
@@ -12179,6 +12203,6 @@
       }
     }
   },
-  "updated": "2026-12-18T18:28:49Z",
+  "updated": "2026-12-18T18:29:00Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
