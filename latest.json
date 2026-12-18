@@ -4429,39 +4429,51 @@
         "source": "openstreetmap.fr-europe"
       },
       "head": {
-        "build": "20261218T1200Z",
+        "build": "20261218T1800Z",
         "release": "patches-2026-12-18",
         "full": false,
         "level": 0,
-        "timestamp": "2026-12-18T12:00:00Z",
-        "sequenceNumber": 125045,
-        "built": "2026-12-18T13:13:52Z",
+        "timestamp": "2026-12-18T18:00:00Z",
+        "sequenceNumber": 125051,
+        "built": "2026-12-18T18:29:31Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "f14adc8b7690f02e",
         "epoch_started": "2026-12-11T23:15:58Z",
         "files": {
           "hxb": {
             "name": "greece.1m.hxb",
-            "size": 81009184,
-            "sha256": "e9724b12f4b3527a59d23c1ea38658e4d25af21faae14dafb65da153e6c7dcf9",
+            "size": 81016041,
+            "sha256": "53fb6e5efa864dbf473168d32c0da1a8e04e37f219b0614383a7fe0bb060bdff",
             "patches": [
               {
-                "name": "greece.20261218T1200Z.1m.from-bb426a5ac0b2.patch",
-                "size": 603958,
-                "sha256": "726f5b69ac35641b8f54c5a28ad357da056045f099e0e85ceeb187a791521448",
+                "name": "greece.20261218T1800Z.1m.from-e9724b12f4b3.patch",
+                "size": 1028559,
+                "sha256": "736f019a5fbb982b1b3e1ee98892bf08cd8c91dfef87e6c22544ad51f2a93c17",
+                "base_sha256": "e9724b12f4b3527a59d23c1ea38658e4d25af21faae14dafb65da153e6c7dcf9"
+              },
+              {
+                "name": "greece.20261218T1800Z.1m.from-bb426a5ac0b2.patch",
+                "size": 1473810,
+                "sha256": "c4c4d9eb901bcc054d7995071af78f04e6efd19ef93c0abd0ca2e29de96d0b9a",
                 "base_sha256": "bb426a5ac0b228015f5a2d605e40c9f372ab52828f7bc1f4d1f95899f49e5ced"
               }
             ]
           },
           "route": {
             "name": "greece.route",
-            "size": 45349768,
-            "sha256": "fc66ee84cbb3966f1172a446c3f1e9234cd24524739af5d3ad496958d74d992e",
+            "size": 45373448,
+            "sha256": "e6fc5c688c37caa05e993f39940ddae8c5c36cf80845d6aff3e01d15752e3bed",
             "patches": [
               {
-                "name": "greece.20261218T1200Z.route.from-65242cb7e508.patch",
-                "size": 771157,
-                "sha256": "cdb253321195aded6b98f5a368bf28d57a92fa19e8db66e7cf6aaef9e2fb1228",
+                "name": "greece.20261218T1800Z.route.from-fc66ee84cbb3.patch",
+                "size": 238869,
+                "sha256": "8ab3b9fdc8a67e2cd7f57308f7eac1649c721489333e6fbf163b504dd0485670",
+                "base_sha256": "fc66ee84cbb3966f1172a446c3f1e9234cd24524739af5d3ad496958d74d992e"
+              },
+              {
+                "name": "greece.20261218T1800Z.route.from-65242cb7e508.patch",
+                "size": 267997,
+                "sha256": "885575a7a9dd70a113bbaf6852d38703977a1e3fd9793d0b4ad0b9bd35977c13",
                 "base_sha256": "65242cb7e508c645856fd4ae469c9bb9ab05df0d06e8d2c06ee4f0ca8180c118"
               }
             ]
@@ -4469,25 +4481,37 @@
           "areas": {
             "name": "greece.areas",
             "size": 214411,
-            "sha256": "248cd198d461358d795c47fea77eb7901abae5e91b08821353cdd241369ce6a3",
+            "sha256": "ab9f3d5d0756f4f682f0444780bf5471b01eabff78b242c278f897f91834c567",
             "patches": [
               {
-                "name": "greece.20261218T1200Z.areas.from-4c0d75832986.patch",
-                "size": 165,
-                "sha256": "fd58f9904ea7885491df79e029fe3259cea648a921937b5227c3f3a8ccf56baf",
+                "name": "greece.20261218T1800Z.areas.from-248cd198d461.patch",
+                "size": 185,
+                "sha256": "680eaf158b287a0aa6cb37ba2e893967383edf359589f8ab038b36ba97b712ff",
+                "base_sha256": "248cd198d461358d795c47fea77eb7901abae5e91b08821353cdd241369ce6a3"
+              },
+              {
+                "name": "greece.20261218T1800Z.areas.from-4c0d75832986.patch",
+                "size": 202,
+                "sha256": "5aa8a3f21af59ff4d02a2f4d794f8fc2eb11107c45eb23ce91a38718335054f3",
                 "base_sha256": "4c0d7583298639006ad4b7f6577f95d11b0bed6459cb8860946319c82e6faea4"
               }
             ]
           },
           "search": {
             "name": "greece.search",
-            "size": 27179575,
-            "sha256": "4b2c48dec1f41c72ab78a7f5ccdcb07dc8c6a5b73d493c055dfaa377646e82da",
+            "size": 27179882,
+            "sha256": "07f827a2a27dc847d1facbba010102651049128ac5e7ca4626bb1b1ddffc8aec",
             "patches": [
               {
-                "name": "greece.20261218T1200Z.search.from-624c0837a86a.patch",
-                "size": 1125,
-                "sha256": "743601ed4b5071af79c56b14577618e300885691c7dd64776fbac8ee06ac92a2",
+                "name": "greece.20261218T1800Z.search.from-4b2c48dec1f4.patch",
+                "size": 1486,
+                "sha256": "937d01c8ef27f3c08736c235313a61b13c790169412c685527c3f7ccb2c88f32",
+                "base_sha256": "4b2c48dec1f41c72ab78a7f5ccdcb07dc8c6a5b73d493c055dfaa377646e82da"
+              },
+              {
+                "name": "greece.20261218T1800Z.search.from-624c0837a86a.patch",
+                "size": 1965,
+                "sha256": "63dcd08f5a865a7d879679d44f5a35311cf5b15ab47a97d0682b6e2ac3f8ccdf",
                 "base_sha256": "624c0837a86a92b90053cab0f6d49960cee5d22b90373ac1072d3bd438c098e9"
               }
             ]
@@ -12275,6 +12299,6 @@
       }
     }
   },
-  "updated": "2026-12-18T18:29:39Z",
+  "updated": "2026-12-18T18:29:48Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
