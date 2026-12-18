@@ -3030,39 +3030,51 @@
         "source": "openstreetmap.fr-europe"
       },
       "head": {
-        "build": "20261218T1200Z",
+        "build": "20261218T1800Z",
         "release": "patches-2026-12-18",
         "full": false,
         "level": 0,
-        "timestamp": "2026-12-18T12:00:00Z",
-        "sequenceNumber": 125045,
-        "built": "2026-12-18T13:17:00Z",
+        "timestamp": "2026-12-18T18:00:00Z",
+        "sequenceNumber": 125051,
+        "built": "2026-12-18T18:34:26Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "628c4336e7475db5",
         "epoch_started": "2026-12-11T23:04:43Z",
         "files": {
           "hxb": {
             "name": "estonia.1m.hxb",
-            "size": 34778296,
-            "sha256": "dbc7ef67f92c8e38faad1f255358716893ebb3794aa2ac3a33b3a6cd4f37f471",
+            "size": 34969502,
+            "sha256": "c2268493f0d50d06b9c23597b367b0b0d4bb4c71267d4d9a4695bab2ebbca9de",
             "patches": [
               {
-                "name": "estonia.20261218T1200Z.1m.from-71d81a24e3d0.patch",
-                "size": 315040,
-                "sha256": "e717d6aed1bb23922be4640338711cccbecca4e58da10ad2efbb5f5ac494b980",
+                "name": "estonia.20261218T1800Z.1m.from-dbc7ef67f92c.patch",
+                "size": 24849477,
+                "sha256": "a9c59ae759d00524f8be7c0113f2a352e6804543634bf7f552a3ad73b022177c",
+                "base_sha256": "dbc7ef67f92c8e38faad1f255358716893ebb3794aa2ac3a33b3a6cd4f37f471"
+              },
+              {
+                "name": "estonia.20261218T1800Z.1m.from-71d81a24e3d0.patch",
+                "size": 24860952,
+                "sha256": "96597e0902c94e9d11fa52be4ff218671ddebad2831e13b020135f7c4ad9467e",
                 "base_sha256": "71d81a24e3d091da6ab54e5bb1925abacbf203094227e88f1db84d0189d831f2"
               }
             ]
           },
           "route": {
             "name": "estonia.route",
-            "size": 10504776,
-            "sha256": "a586725d15ab9c93760e8d0f099ad8e74aedd7702f8b0775083ce77b2500a17c",
+            "size": 10507656,
+            "sha256": "b3d31febf6cac07c2b18a38474322fb3e7e9b58c2a811bb8f43bae8668c2921c",
             "patches": [
               {
-                "name": "estonia.20261218T1200Z.route.from-05ddfaa24aeb.patch",
-                "size": 12382,
-                "sha256": "9dd733c7ec918af7cb87bad9fb6ed5b9cc6c8cdbc2583948c0a21489e47244d8",
+                "name": "estonia.20261218T1800Z.route.from-a586725d15ab.patch",
+                "size": 33051,
+                "sha256": "406469901bf03e074e93c3040e2678395841d4ea480fbc1b62e1325328a71419",
+                "base_sha256": "a586725d15ab9c93760e8d0f099ad8e74aedd7702f8b0775083ce77b2500a17c"
+              },
+              {
+                "name": "estonia.20261218T1800Z.route.from-05ddfaa24aeb.patch",
+                "size": 36808,
+                "sha256": "22cfb9765ae0587f776d0f9a296398613c24faccc2ff2447dab206afbd4c1e0a",
                 "base_sha256": "05ddfaa24aebfa01f26502e6b7bfcb14dbe0054e914c3eac5cdabe636ba146cd"
               }
             ]
@@ -3070,25 +3082,37 @@
           "areas": {
             "name": "estonia.areas",
             "size": 287262,
-            "sha256": "09d367b9bfa0e79d783f92006076bf89dfc424f7aa33159e86b86f316a6dff32",
+            "sha256": "ef21c0a1afdffef83a911edb0ed208c7839ad46ad419f84ba4680eb81826d856",
             "patches": [
               {
-                "name": "estonia.20261218T1200Z.areas.from-608a0974dd4a.patch",
-                "size": 245,
-                "sha256": "241aa4160bf09fd5b270934cf40a7687ae179921010fe3b2293ab710eafe5fa4",
+                "name": "estonia.20261218T1800Z.areas.from-09d367b9bfa0.patch",
+                "size": 348,
+                "sha256": "61198ee804555a5285bf3ff3e071323f4f7fac91fc00ed236fa8541a8c060b59",
+                "base_sha256": "09d367b9bfa0e79d783f92006076bf89dfc424f7aa33159e86b86f316a6dff32"
+              },
+              {
+                "name": "estonia.20261218T1800Z.areas.from-608a0974dd4a.patch",
+                "size": 427,
+                "sha256": "f1d5cbade611b067986e89db85be6f78669bbda1d2bf843eae966d4412611214",
                 "base_sha256": "608a0974dd4aec9f435f88499876b16dbeb2b243e3fdb1ec0933a398a1a74646"
               }
             ]
           },
           "search": {
             "name": "estonia.search",
-            "size": 10257089,
-            "sha256": "26537b06540fce755788e6267dc2503083520070e3ed0dc1a760034c957b77c1",
+            "size": 10257265,
+            "sha256": "8aef5d33e29eac07b48b0264931133fa0575ec37f4d0aea4c4d525ea93d930ff",
             "patches": [
               {
-                "name": "estonia.20261218T1200Z.search.from-1c884ac38670.patch",
-                "size": 729,
-                "sha256": "a491e72a98d84e3cf53b707b43f8311f5858a4ccc422d6754214943df0ef9fa7",
+                "name": "estonia.20261218T1800Z.search.from-26537b06540f.patch",
+                "size": 2125,
+                "sha256": "93483f8fa4f875b5e86116da30c94a86fd52cec141e0d67f9e5766e9287d030b",
+                "base_sha256": "26537b06540fce755788e6267dc2503083520070e3ed0dc1a760034c957b77c1"
+              },
+              {
+                "name": "estonia.20261218T1800Z.search.from-1c884ac38670.patch",
+                "size": 2228,
+                "sha256": "0f872f4a50e4cd0e552ab88cb425e6eaa2a7828d0a6bad84f286e84fefd3950c",
                 "base_sha256": "1c884ac38670f96e7f07e96281c029e9d77857bfd4d7aeedbb0c38f5b0498f6d"
               }
             ]
@@ -12611,6 +12635,6 @@
       }
     }
   },
-  "updated": "2026-12-18T18:34:37Z",
+  "updated": "2026-12-18T18:34:43Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
