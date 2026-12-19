@@ -12972,90 +12972,66 @@
         "source": "openstreetmap.fr"
       },
       "head": {
-        "build": "20261219T0600Z",
-        "release": "data-2026-12-19-r50457486671",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-19T06:00:00Z",
-        "sequenceNumber": 125063,
-        "built": "2026-12-19T07:24:31Z",
+        "build": "20261219T1300Z",
+        "release": "patches-2026-12-19",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-19T13:00:00Z",
+        "sequenceNumber": 125070,
+        "built": "2026-12-19T13:37:48Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "fff9e6e8123751c0",
         "epoch_started": "2026-12-11T23:47:43Z",
         "files": {
           "hxb": {
             "name": "switzerland.1m.hxb",
-            "size": 143062576,
-            "sha256": "62d2022ac9a0acdf70abc70153b067d178f4b3f42ed332a5a71d88f02f992778",
+            "size": 143085262,
+            "sha256": "5308f431884b85419576a08ab6d06bf8422f89ff576fd35ca95cf4c4d9d63196",
             "patches": [
               {
-                "name": "switzerland.1m.from-cd12d23f5f4f.patch",
-                "size": 2330393,
-                "sha256": "6e1555e4c6eb0724569d36d215b669029a5eb0e0ae48d0fc68f780ae743d2378",
-                "base_sha256": "cd12d23f5f4fb17f32c3832b5f37f39c9165e5e14b05b59a64dd83ef1778942c"
-              },
-              {
-                "name": "switzerland.1m.from-bafa4ce862c1.patch",
-                "size": 9787968,
-                "sha256": "449cbbbff84fea2e9baf67fe0d07215f83b3a5032ec72f0af09abc37ef9dcb7e",
-                "base_sha256": "bafa4ce862c1e59f3be808128ce12012bf73bb74ebe11526863762cf59f59c16"
+                "name": "switzerland.20261219T1300Z.1m.from-62d2022ac9a0.patch",
+                "size": 3394545,
+                "sha256": "5bfffddf1465ed9024f068c9cdb0a8c4da130eeec103ffa77418f3507757d2c8",
+                "base_sha256": "62d2022ac9a0acdf70abc70153b067d178f4b3f42ed332a5a71d88f02f992778"
               }
             ]
           },
           "route": {
             "name": "switzerland.route",
-            "size": 68577136,
-            "sha256": "04bf98a5e5d7cb8e98b0586a9b48fb04821fd0790e2ebe5e8d842f25581ed58b",
+            "size": 68583472,
+            "sha256": "36141227f8fcf1f8428e1e3141144614973f59afc102e132c0ac0c12821fb3f5",
             "patches": [
               {
-                "name": "switzerland.route.from-6cf7d23db663.patch",
-                "size": 824457,
-                "sha256": "e23f12ca359e2ff528bf7559e61a81580bf558ad27bdb85c35ec9a9cde14978c",
-                "base_sha256": "6cf7d23db663d96d99c9dd0536606ca2a7442800f8a05b0457d09136b6e9bc07"
-              },
-              {
-                "name": "switzerland.route.from-271d2d1a0b0f.patch",
-                "size": 475304,
-                "sha256": "ccc5acbb0e32e9c995b22b1cdede6c70c8e0f2c892f426f46a0bb998190b1d8f",
-                "base_sha256": "271d2d1a0b0f0ee3f6ac25aca7e62a65b153af4da811bc81d3a134cff3629e73"
+                "name": "switzerland.20261219T1300Z.route.from-04bf98a5e5d7.patch",
+                "size": 530379,
+                "sha256": "c714744c73c52617405675ce98f0a1e8cb22236d8a8403fe8cf431de68303ba2",
+                "base_sha256": "04bf98a5e5d7cb8e98b0586a9b48fb04821fd0790e2ebe5e8d842f25581ed58b"
               }
             ]
           },
           "areas": {
             "name": "switzerland.areas",
             "size": 204121,
-            "sha256": "d85e647b02f4bd4bb128ef3079614da171c572e7dd7d47401d2336ca027dfe68",
+            "sha256": "aa019c3e618851ad72b56706146875d503ab1a0460b1b22620461ba812ad25d9",
             "patches": [
               {
-                "name": "switzerland.areas.from-d8f85213e949.patch",
-                "size": 1120,
-                "sha256": "3470187c00fd1360fa6f5e4e7a9c244e68d28faf612dd33e6990548824fb4f98",
-                "base_sha256": "d8f85213e949ddcaa4426e5169da0d2c07a367582f8ba074b28ecd39e31ba1f1"
-              },
-              {
-                "name": "switzerland.areas.from-0fcad789c2ed.patch",
-                "size": 1478,
-                "sha256": "93e9abfd70e596cb1a163da75da9a32e59491a5fc1f54dcd986221d386cf8b15",
-                "base_sha256": "0fcad789c2ed6549adb0713cd3f0853a028f098e13b40bf3723201257e5fe04b"
+                "name": "switzerland.20261219T1300Z.areas.from-d85e647b02f4.patch",
+                "size": 434,
+                "sha256": "67ba10adf48afd846c65a9a961ce5b87cbe6296100d2297457832da7a89e5fc8",
+                "base_sha256": "d85e647b02f4bd4bb128ef3079614da171c572e7dd7d47401d2336ca027dfe68"
               }
             ]
           },
           "search": {
             "name": "switzerland.search",
-            "size": 63107663,
-            "sha256": "8f079aa5a2b6112e548d25f75ac7c6311ae0057c47be3304c48a650249556c5c",
+            "size": 63111245,
+            "sha256": "a117de00166774b71741d0b99cbbe672c2949aac4b526ac1a6727a74690e9d8c",
             "patches": [
               {
-                "name": "switzerland.search.from-511733a0d59b.patch",
-                "size": 13313,
-                "sha256": "f238c221c0ebfd1a4d7b580553f9ae784bf22e42c3a384a8de939f7a5d3340c2",
-                "base_sha256": "511733a0d59bffec16fce403494359f7673170e938c29f4c5847c7e21838fb2c"
-              },
-              {
-                "name": "switzerland.search.from-acf0883cda01.patch",
-                "size": 21193,
-                "sha256": "369fa22edb2804eb379336440551bd18d1e59be0930629e420372a1dbc96a313",
-                "base_sha256": "acf0883cda0110e90815edc5d6f64f13b1373170cf99d9b93498e0c82657927f"
+                "name": "switzerland.20261219T1300Z.search.from-8f079aa5a2b6.patch",
+                "size": 10219,
+                "sha256": "adb6928cfa19eb29c5592c2482dd5f5229ca8d463aef79b1a2bd2f1b4e104a22",
+                "base_sha256": "8f079aa5a2b6112e548d25f75ac7c6311ae0057c47be3304c48a650249556c5c"
               }
             ]
           }
@@ -13072,38 +13048,6 @@
             "20261217",
             "20261218",
             "20261219"
-          ]
-        },
-        "bundle": {
-          "name": "switzerland.tar.zst",
-          "size": 225764250,
-          "sha256": "6bc3bcb14b108d9794a5ba39683195c7d64949445047a2b4cd100fdb36ecceff",
-          "members": [
-            {
-              "name": "switzerland.1m.hxb",
-              "size": 143062576,
-              "sha256": "62d2022ac9a0acdf70abc70153b067d178f4b3f42ed332a5a71d88f02f992778"
-            },
-            {
-              "name": "switzerland.route",
-              "size": 68577136,
-              "sha256": "04bf98a5e5d7cb8e98b0586a9b48fb04821fd0790e2ebe5e8d842f25581ed58b"
-            },
-            {
-              "name": "switzerland.areas",
-              "size": 204121,
-              "sha256": "d85e647b02f4bd4bb128ef3079614da171c572e7dd7d47401d2336ca027dfe68"
-            },
-            {
-              "name": "switzerland.search",
-              "size": 63107663,
-              "sha256": "8f079aa5a2b6112e548d25f75ac7c6311ae0057c47be3304c48a650249556c5c"
-            },
-            {
-              "name": "switzerland.coverage.geojson",
-              "size": 8229,
-              "sha256": "b973de080d69f7940d487d03af9175cfce5df7a6910a2d56ef261b01e8bfa2a1"
-            }
           ]
         }
       }
@@ -13838,6 +13782,6 @@
       }
     }
   },
-  "updated": "2026-12-19T13:37:59Z",
+  "updated": "2026-12-19T13:38:05Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
