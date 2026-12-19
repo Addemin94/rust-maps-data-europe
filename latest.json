@@ -11638,39 +11638,51 @@
         "source": "openstreetmap.fr"
       },
       "head": {
-        "build": "20261219T1300Z",
+        "build": "20261219T2100Z",
         "release": "patches-2026-12-19",
         "full": false,
         "level": 0,
-        "timestamp": "2026-12-19T13:00:00Z",
-        "sequenceNumber": 125070,
-        "built": "2026-12-19T13:37:48Z",
+        "timestamp": "2026-12-19T21:00:00Z",
+        "sequenceNumber": 125078,
+        "built": "2026-12-19T21:44:09Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "3e07cb5bf2ed8f44",
         "epoch_started": "2026-12-11T23:49:43Z",
         "files": {
           "hxb": {
             "name": "turkey.1m.hxb",
-            "size": 176173469,
-            "sha256": "afe1be69e3e7aeec5d2a0bc6ba3f96cd0c03a5cc52c0d3a15192e85c6ff81a20",
+            "size": 176188093,
+            "sha256": "f99050c2ab35c51ea986885af6c150b44fb69016287090e9f90e96bda7784df8",
             "patches": [
               {
-                "name": "turkey.20261219T1300Z.1m.from-e2dec3cb35a2.patch",
-                "size": 876461,
-                "sha256": "aad0a17a7b877faa1c769b22e2f94926d6066ba55e2f28ed5fb144713c68f147",
+                "name": "turkey.20261219T2100Z.1m.from-afe1be69e3e7.patch",
+                "size": 2029647,
+                "sha256": "199a821c4c5a69824e9931f7da1253a8dd215290aaf7dbad1ef6dc2061cdde2d",
+                "base_sha256": "afe1be69e3e7aeec5d2a0bc6ba3f96cd0c03a5cc52c0d3a15192e85c6ff81a20"
+              },
+              {
+                "name": "turkey.20261219T2100Z.1m.from-e2dec3cb35a2.patch",
+                "size": 2690138,
+                "sha256": "4d4faf7d73734d747399a4dfb65cc55f6f550f218af9a28868b2685b1863c3e6",
                 "base_sha256": "e2dec3cb35a227c5ac41a9d9d55ef09062d66fdaaaf9cc69fa2e00db8746eb44"
               }
             ]
           },
           "route": {
             "name": "turkey.route",
-            "size": 92865704,
-            "sha256": "7c6c6266dd7272b4b9d776f3f43e900e8091c41accc47749de48b1e45849ad86",
+            "size": 93218744,
+            "sha256": "3742d719d37db3098f1b3cb556fe5110e2e65b6a3715b4a1333fb9a6215d743b",
             "patches": [
               {
-                "name": "turkey.20261219T1300Z.route.from-380fb4e9df9b.patch",
-                "size": 62977,
-                "sha256": "8e25c2ab61b5c6cc4694800a94ba186b46a5be30cf4c582447b4751298e914ae",
+                "name": "turkey.20261219T2100Z.route.from-7c6c6266dd72.patch",
+                "size": 1952753,
+                "sha256": "91d47b4a42968015c707d3000ad7a39ef32c984f1aab7f6850a2f9621356b47c",
+                "base_sha256": "7c6c6266dd7272b4b9d776f3f43e900e8091c41accc47749de48b1e45849ad86"
+              },
+              {
+                "name": "turkey.20261219T2100Z.route.from-380fb4e9df9b.patch",
+                "size": 1231397,
+                "sha256": "fc413638756fc7376c8c06282bdde40e5704e21365cc43a6003399cf18d280ff",
                 "base_sha256": "380fb4e9df9b31d678841b409eced7b90bc7d784b6c545ac4fc301e19f185ab1"
               }
             ]
@@ -11678,25 +11690,37 @@
           "areas": {
             "name": "turkey.areas",
             "size": 875461,
-            "sha256": "33be7e156ed390bce6b38c6b9413f842e87d9022e33e888cd6a22933bc50c091",
+            "sha256": "e2c71ad4cf1edee85a645825db9a11ebc5a3ca4186b04cb223324adfc62a50ac",
             "patches": [
               {
-                "name": "turkey.20261219T1300Z.areas.from-452cb767f8f6.patch",
-                "size": 418,
-                "sha256": "d07cd234cbbf25c558133744a5c4a056659cccfbce00c00b56a5d7ea28728ea8",
+                "name": "turkey.20261219T2100Z.areas.from-33be7e156ed3.patch",
+                "size": 5228,
+                "sha256": "3fcd5a4d03869dba257c7540a9fbf9a328cfac1ce299ab544f9ab349b7a92e1d",
+                "base_sha256": "33be7e156ed390bce6b38c6b9413f842e87d9022e33e888cd6a22933bc50c091"
+              },
+              {
+                "name": "turkey.20261219T2100Z.areas.from-452cb767f8f6.patch",
+                "size": 5462,
+                "sha256": "3520925fc9c41149413e764ddab8925c0f464bb09579b1ad8e3cea77467dc032",
                 "base_sha256": "452cb767f8f61df6be2d957d4bec7cf3c315eee0421fadf05ebf686dd929d92a"
               }
             ]
           },
           "search": {
             "name": "turkey.search",
-            "size": 51781694,
-            "sha256": "64988a26b09f09440a397070439964ba22ee5eb87cc8712117692a898a5b781a",
+            "size": 51786985,
+            "sha256": "c437d90f52089964fc10581a9376f98ad14131f4b2740015ab344e0a5f8e33c4",
             "patches": [
               {
-                "name": "turkey.20261219T1300Z.search.from-fe4389dbdb0a.patch",
-                "size": 3157,
-                "sha256": "07cefd7e249a87d5f7afa307ce2484683729ef889f26e5c7c302544ac684c042",
+                "name": "turkey.20261219T2100Z.search.from-64988a26b09f.patch",
+                "size": 5343,
+                "sha256": "ea3e9b1aa9c613adadde7bcc95376b5b613fcdf74d765acfd97252d0fa1bfb13",
+                "base_sha256": "64988a26b09f09440a397070439964ba22ee5eb87cc8712117692a898a5b781a"
+              },
+              {
+                "name": "turkey.20261219T2100Z.search.from-fe4389dbdb0a.patch",
+                "size": 7695,
+                "sha256": "254c466ecf38028037734f02a9b96774c54586e409d4fbbf9d67e1d07ccb56cf",
                 "base_sha256": "fe4389dbdb0addca91c1b47f2c45bfdd01ece624cbf745cb0f115e04249bb580"
               }
             ]
@@ -12252,6 +12276,6 @@
       }
     }
   },
-  "updated": "2026-12-19T21:43:59Z",
+  "updated": "2026-12-19T21:44:23Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
