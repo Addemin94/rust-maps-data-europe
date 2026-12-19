@@ -132,6 +132,79 @@
    "sequenceNumber": 125063,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-19T06:00:00Z"
+  },
+  {
+   "build": "20261219T1300Z",
+   "built": "2026-12-19T13:27:11Z",
+   "epoch": "fe0701631713f975",
+   "epoch_started": "2026-12-11T23:38:35Z",
+   "files": {
+    "areas": {
+     "name": "norway.areas",
+     "sha256": "d0e6e7de75b3f3b78ae7591d75ebccfcef43321aa78f03b62bd0f018526c74c8",
+     "size": 38562
+    },
+    "hxb": {
+     "name": "norway.1m.hxb",
+     "sha256": "06ae7660e9308b155bccd3f3a98621a0211393720f3edaf681270d3f98147dab",
+     "size": 298616882
+    },
+    "route": {
+     "name": "norway.route",
+     "sha256": "69269af64c345b27994cbfc1102560c291fb4387ed8a5c0df82178112d39d321",
+     "size": 55532640
+    },
+    "search": {
+     "name": "norway.search",
+     "sha256": "eab05e546fce31711c8d6367c652413d330df4649b8dddc70ea39a21aa196fb4",
+     "size": 68465914
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "411ad3362ad3a27f117dc097a5af6ad9817f13c4c9c1618d1466b6d779235b1c",
+      "from": "20261219T0600Z",
+      "name": "norway.20261219T1300Z.areas.from-411ad3362ad3.patch",
+      "sha256": "68c9ee0a7c18f8f3cba5acfaebd56d149c296de0b89a04925dedf125a490d34e",
+      "size": 175
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "a16945c918400d5b31a3f6dfba390ffe7486374b4c03c777957b3457ff08e191",
+      "from": "20261219T0600Z",
+      "name": "norway.20261219T1300Z.1m.from-a16945c91840.patch",
+      "sha256": "9292c34f4d23e6af945b587195b2444f77f25f27d14fcdb19750783245e69768",
+      "size": 1152185
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "98f70f664b6182352f4cca5dfb512aaf4140351181bffe196f7c88b6c02ed088",
+      "from": "20261219T0600Z",
+      "name": "norway.20261219T1300Z.route.from-98f70f664b61.patch",
+      "sha256": "56c2fe52fee064f9d7c56987ae9cab5c223b2ead148ce8009aaf4a95bb8c77b4",
+      "size": 27317
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "fcac092dd03eeba6daf729015a2bf6941fb37110141addf4b76fdb39abaafcd1",
+      "from": "20261219T0600Z",
+      "name": "norway.20261219T1300Z.search.from-fcac092dd03e.patch",
+      "sha256": "310984b9974a5e3b5dc0d3d5a8db76ea06cb2973d05968f1e8844247352fff38",
+      "size": 1801
+     }
+    ]
+   },
+   "region": "norway",
+   "release": "patches-2026-12-19",
+   "sequenceNumber": 125070,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-19T13:00:00Z"
   }
  ],
  "day": "20261219",
