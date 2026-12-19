@@ -1701,39 +1701,51 @@
         "source": "openstreetmap.fr-europe"
       },
       "head": {
-        "build": "20261219T1300Z",
+        "build": "20261219T2100Z",
         "release": "patches-2026-12-19",
         "full": false,
         "level": 0,
-        "timestamp": "2026-12-19T13:00:00Z",
-        "sequenceNumber": 125070,
-        "built": "2026-12-19T13:41:25Z",
+        "timestamp": "2026-12-19T21:00:00Z",
+        "sequenceNumber": 125078,
+        "built": "2026-12-19T21:48:21Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "85afe79fee5cceb7",
         "epoch_started": "2026-12-11T23:06:44Z",
         "files": {
           "hxb": {
             "name": "bulgaria.1m.hxb",
-            "size": 50169130,
-            "sha256": "824fdf8439ee9cc28410bd09ea31ac5b5128dd288e61d347d7564eff5a520ea5",
+            "size": 50196666,
+            "sha256": "c05ab0251bf6c01965f6024205d72ace60b3ab15b9ff8d1c28679a4ddeca31a9",
             "patches": [
               {
-                "name": "bulgaria.20261219T1300Z.1m.from-fe3d8c01196a.patch",
-                "size": 1874626,
-                "sha256": "84ba9dff39fe8d5224be29329710dd7a6075ae20b57d74b4e832dc51974df68a",
+                "name": "bulgaria.20261219T2100Z.1m.from-824fdf8439ee.patch",
+                "size": 1843141,
+                "sha256": "628fcc86895449752eec8a0abe73b1213be338d77f05529e3d26aaf932ee4ecc",
+                "base_sha256": "824fdf8439ee9cc28410bd09ea31ac5b5128dd288e61d347d7564eff5a520ea5"
+              },
+              {
+                "name": "bulgaria.20261219T2100Z.1m.from-fe3d8c01196a.patch",
+                "size": 3395046,
+                "sha256": "63b2f2f62b7b50d1e10413469b3f823cb4615b0cff9dd45fb3a6dedb4ed48458",
                 "base_sha256": "fe3d8c01196a5ffc4e71fa37ed139c7f40bbc3590b595197c959bde647a0e9f3"
               }
             ]
           },
           "route": {
             "name": "bulgaria.route",
-            "size": 19347056,
-            "sha256": "33c6b06cbd31312f902594f3b9d941c70027af576288f84010fec935e351480d",
+            "size": 19432240,
+            "sha256": "835a6c68cd0b06fca4bfa85ea53de3b5bc30f02626cac7ce41f6fb322b1de4ed",
             "patches": [
               {
-                "name": "bulgaria.20261219T1300Z.route.from-cdaf0bcd848a.patch",
-                "size": 75585,
-                "sha256": "d1b9e315472734d0c3b1e7936162258123ac0b405d707055b1db24cbc29658b3",
+                "name": "bulgaria.20261219T2100Z.route.from-33c6b06cbd31.patch",
+                "size": 81752,
+                "sha256": "d0a3baddc70e07bc3096ac3108ad30cf62d73cf49d200a318b0f2ef0443b0128",
+                "base_sha256": "33c6b06cbd31312f902594f3b9d941c70027af576288f84010fec935e351480d"
+              },
+              {
+                "name": "bulgaria.20261219T2100Z.route.from-cdaf0bcd848a.patch",
+                "size": 115718,
+                "sha256": "d4ac21c1f62d0966c6df8531704c00f1aea1d4105a46429223e55ccd9ad633fc",
                 "base_sha256": "cdaf0bcd848a32e0e4dac3e29d4bbaf06bdcd848890b6bd4d50a2074dd093be8"
               }
             ]
@@ -1741,25 +1753,37 @@
           "areas": {
             "name": "bulgaria.areas",
             "size": 149840,
-            "sha256": "8d2de64794d8149ea8a8a18b9c67ed65072ded6d59aaf54520450caf9c4a6071",
+            "sha256": "17d6455de982cea028b061934fbd3bf1e6da5f7a47bbf5366af596815222d4d4",
             "patches": [
               {
-                "name": "bulgaria.20261219T1300Z.areas.from-c98c339c1f11.patch",
-                "size": 1206,
-                "sha256": "3845f6a35f4f5ab1f6e5b31a10934195768316a0a257e1c83ea4c26fd53be84e",
+                "name": "bulgaria.20261219T2100Z.areas.from-8d2de64794d8.patch",
+                "size": 291,
+                "sha256": "728f108c70e7017728bc928799da919e3c00947f88b2a01394cfaf04453c8d36",
+                "base_sha256": "8d2de64794d8149ea8a8a18b9c67ed65072ded6d59aaf54520450caf9c4a6071"
+              },
+              {
+                "name": "bulgaria.20261219T2100Z.areas.from-c98c339c1f11.patch",
+                "size": 1331,
+                "sha256": "92505d7bde6cfd9f1af05a22fc8af6f886f0e0e6df10c1191ba839bffe3bdaae",
                 "base_sha256": "c98c339c1f11417d6ed7288462583e470f6d6e82db690edae18928384e7e4623"
               }
             ]
           },
           "search": {
             "name": "bulgaria.search",
-            "size": 12480043,
-            "sha256": "ce9f8a4c810b1f6976b44d7c49da2f538b6ac456ad22967b337459f827e9f7ca",
+            "size": 12481234,
+            "sha256": "a2c8067aca21530c4b64cd32eb004308a750ecce38b9e151b6940cee1dceec2c",
             "patches": [
               {
-                "name": "bulgaria.20261219T1300Z.search.from-a92fd81894a6.patch",
-                "size": 3335,
-                "sha256": "8997037785e7a8ca1e9b5776785e6c9b4f6921957101ddb6f1e880af3c94d1ce",
+                "name": "bulgaria.20261219T2100Z.search.from-ce9f8a4c810b.patch",
+                "size": 2041,
+                "sha256": "ddeb421a5e9973a750db7d51bb8751074a6fe9b8f9d3b50192a823e285f3420d",
+                "base_sha256": "ce9f8a4c810b1f6976b44d7c49da2f538b6ac456ad22967b337459f827e9f7ca"
+              },
+              {
+                "name": "bulgaria.20261219T2100Z.search.from-a92fd81894a6.patch",
+                "size": 4570,
+                "sha256": "e3756593db8e8ef41b96c6ad3939ee611cad47ecdc7241a6b00edf63ecf0544f",
                 "base_sha256": "a92fd81894a6c3959c308b548a17881e660f2f6945c3e69793c1f9742a41a495"
               }
             ]
@@ -12540,6 +12564,6 @@
       }
     }
   },
-  "updated": "2026-12-19T21:48:27Z",
+  "updated": "2026-12-19T21:48:35Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
