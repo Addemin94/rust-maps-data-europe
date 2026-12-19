@@ -5780,90 +5780,66 @@
         "source": "openstreetmap.fr-europe"
       },
       "head": {
-        "build": "20261219T0600Z",
-        "release": "data-2026-12-19-r50457486671",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-19T06:00:00Z",
-        "sequenceNumber": 125063,
-        "built": "2026-12-19T07:34:01Z",
+        "build": "20261219T1300Z",
+        "release": "patches-2026-12-19",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-19T13:00:00Z",
+        "sequenceNumber": 125070,
+        "built": "2026-12-19T13:43:35Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "2987fb927c1e2dff",
         "epoch_started": "2026-12-11T23:18:18Z",
         "files": {
           "hxb": {
             "name": "isle-of-man.1m.hxb",
-            "size": 1875954,
-            "sha256": "ef9d4b1f286399678ac67ee470bdfbc232c3c01914faf15e9fd8c89eef4b8e15",
+            "size": 1878176,
+            "sha256": "e25d1cd9b6fdaab61032705ee1f60efe1e1bfcad747b6d39e4f97924a5e96b28",
             "patches": [
               {
-                "name": "isle-of-man.1m.from-4076799f2b54.patch",
-                "size": 325152,
-                "sha256": "0fe5a096dd1e193ef1d3d0fd32ab4036604b99b6eb9da330072642e838915945",
-                "base_sha256": "4076799f2b54c521e3a49f4ee662aded30582b379dbde85481b9bd92b0c04e77"
-              },
-              {
-                "name": "isle-of-man.1m.from-455618e4942f.patch",
-                "size": 553455,
-                "sha256": "cf1a4c5dbcbe978d2505aa8ebef08589f81c49fb9f2ca5244ed219696a40f7e6",
-                "base_sha256": "455618e4942f76c6264bc3ac7d7e283d3338e78569e74555d63f846d6662cc7b"
+                "name": "isle-of-man.20261219T1300Z.1m.from-ef9d4b1f2863.patch",
+                "size": 148628,
+                "sha256": "8c3493c08e777593a870b9a4a18f0f9e6f784a96a8c4397736d08811fdc09a9f",
+                "base_sha256": "ef9d4b1f286399678ac67ee470bdfbc232c3c01914faf15e9fd8c89eef4b8e15"
               }
             ]
           },
           "route": {
             "name": "isle-of-man.route",
             "size": 509392,
-            "sha256": "9596d634c88fe5782f2ca6774f8136492874b456e69c8154641555880830e22d",
+            "sha256": "62ccedcb6f80058b5422b17a37b72446993b736b1b02cb569911c248d85d65d2",
             "patches": [
               {
-                "name": "isle-of-man.route.from-e169d4e3d2e9.patch",
-                "size": 5849,
-                "sha256": "273f84e117f4f197fe92f1b71b6187cebdeaf8a8e36bd3e87c93729f815cdeea",
-                "base_sha256": "e169d4e3d2e9bc6bd53ab95710e0b8365f70b42021906e6d39c233f4a5788510"
-              },
-              {
-                "name": "isle-of-man.route.from-d225f1407560.patch",
-                "size": 8042,
-                "sha256": "751e40502909a54d4429a062eb8be783d4e4e2abe61bd7b0ecf173d41a6d5d9a",
-                "base_sha256": "d225f140756082bc81e69d6168fe01b1e71cc5617beecb1cdd18dd02da238ed1"
+                "name": "isle-of-man.20261219T1300Z.route.from-9596d634c88f.patch",
+                "size": 2858,
+                "sha256": "5292abc296c083d5203e65aa57a9687e5762036a4e334f6d640316acd79aeb13",
+                "base_sha256": "9596d634c88fe5782f2ca6774f8136492874b456e69c8154641555880830e22d"
               }
             ]
           },
           "areas": {
             "name": "isle-of-man.areas",
             "size": 2274,
-            "sha256": "f966e1cd76ef33933584dab76dd4c9ab7b0529e2dc6cb242d5a3ee4395fd7b07",
+            "sha256": "43243f75a83f096fe617fb96216c81d7ad9f2959737bbcd074a8efdafd73921a",
             "patches": [
               {
-                "name": "isle-of-man.areas.from-025a88701f72.patch",
-                "size": 138,
-                "sha256": "37cc290852b47be73e8642d6ec94ad979694cfb476455f7ea5050fbdd850aae1",
-                "base_sha256": "025a88701f720c5d34957ee4023f123e7565ebbfae4a589de6f7c63484663ef8"
-              },
-              {
-                "name": "isle-of-man.areas.from-deb96b37c532.patch",
-                "size": 151,
-                "sha256": "e68a72eec9b17d9a3be5882e6697befa0e0c15bde1e064e56d35eaa89f1a320b",
-                "base_sha256": "deb96b37c53262e4f018e57341470dc7c002fdd7ff80e76bb39b317e07ae4d0f"
+                "name": "isle-of-man.20261219T1300Z.areas.from-f966e1cd76ef.patch",
+                "size": 141,
+                "sha256": "2acda38947d1b2669a9e7de128b183a62dcf00ab435ecbd095f228b0fd1403ff",
+                "base_sha256": "f966e1cd76ef33933584dab76dd4c9ab7b0529e2dc6cb242d5a3ee4395fd7b07"
               }
             ]
           },
           "search": {
             "name": "isle-of-man.search",
-            "size": 651419,
-            "sha256": "0f3c7f2cac36289a98541f9866f021420b0e841ee615cd55ccbd784344ae1045",
+            "size": 651178,
+            "sha256": "94d6a39186430bff202185117c357621918fc34fb6474fc2ccc363b333c9c7ad",
             "patches": [
               {
-                "name": "isle-of-man.search.from-b12f74ec6811.patch",
-                "size": 1581,
-                "sha256": "1d6b89118aaaf51ddc4ed23b80cf0a7a52b545bf9eab49b52ba7f3549f47cff4",
-                "base_sha256": "b12f74ec6811f6c0c9a62f6b25d83225d082806ffe28445bd1f34eba66117e16"
-              },
-              {
-                "name": "isle-of-man.search.from-d5b977a1b583.patch",
-                "size": 2178,
-                "sha256": "215ff650c72cdb52105ca2162262a76c1f0f49e8449523a28eec97f2278a2a19",
-                "base_sha256": "d5b977a1b5834a18963c3d62e583f4b01202bb2d38c8b7a4f14d84c77cc80b4a"
+                "name": "isle-of-man.20261219T1300Z.search.from-0f3c7f2cac36.patch",
+                "size": 838,
+                "sha256": "ee5698112d4e3a7ea7de85adef5feceb1ca5e95474107239b01ecd56d6652213",
+                "base_sha256": "0f3c7f2cac36289a98541f9866f021420b0e841ee615cd55ccbd784344ae1045"
               }
             ]
           }
@@ -5880,38 +5856,6 @@
             "20261217",
             "20261218",
             "20261219"
-          ]
-        },
-        "bundle": {
-          "name": "isle-of-man.tar.zst",
-          "size": 2577902,
-          "sha256": "ede3343a6f0da5c44860f70b5021af3befebafb8a2ad0327a3225fe1b18b1288",
-          "members": [
-            {
-              "name": "isle-of-man.1m.hxb",
-              "size": 1875954,
-              "sha256": "ef9d4b1f286399678ac67ee470bdfbc232c3c01914faf15e9fd8c89eef4b8e15"
-            },
-            {
-              "name": "isle-of-man.route",
-              "size": 509392,
-              "sha256": "9596d634c88fe5782f2ca6774f8136492874b456e69c8154641555880830e22d"
-            },
-            {
-              "name": "isle-of-man.areas",
-              "size": 2274,
-              "sha256": "f966e1cd76ef33933584dab76dd4c9ab7b0529e2dc6cb242d5a3ee4395fd7b07"
-            },
-            {
-              "name": "isle-of-man.search",
-              "size": 651419,
-              "sha256": "0f3c7f2cac36289a98541f9866f021420b0e841ee615cd55ccbd784344ae1045"
-            },
-            {
-              "name": "isle-of-man.coverage.geojson",
-              "size": 21596,
-              "sha256": "58e47ae6f23d395412a3b79b4dc46517acd9a25961e6953a40722525b2ff588b"
-            }
           ]
         }
       }
@@ -12382,6 +12326,6 @@
       }
     }
   },
-  "updated": "2026-12-19T13:43:43Z",
+  "updated": "2026-12-19T13:43:50Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
