@@ -11714,65 +11714,89 @@
         "source": "openstreetmap.fr-europe"
       },
       "head": {
-        "build": "20261219T1300Z",
+        "build": "20261219T2100Z",
         "release": "patches-2026-12-19",
         "full": false,
         "level": 0,
-        "timestamp": "2026-12-19T13:00:00Z",
-        "sequenceNumber": 125070,
-        "built": "2026-12-19T13:34:35Z",
+        "timestamp": "2026-12-19T21:00:00Z",
+        "sequenceNumber": 125078,
+        "built": "2026-12-19T21:39:48Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "4e3eaa10440a5a8f",
         "epoch_started": "2026-12-14T11:01:15Z",
         "files": {
           "hxb": {
             "name": "ukraine.1m.hxb",
-            "size": 245800561,
-            "sha256": "ff110495971816dd9ad94a5258d3b429b673b04516d4f2ed10d17bafdf29808d",
+            "size": 245812218,
+            "sha256": "09815fb99effad3d23b73f55ba01c84ea2fcdf4f2d759e272648e03a99ce1e99",
             "patches": [
               {
-                "name": "ukraine.20261219T1300Z.1m.from-644d2961d444.patch",
-                "size": 2020864,
-                "sha256": "18e710c08d4c2e41f531b7b776c1b40ea01c35e91563644e6fe1eacd79a58799",
+                "name": "ukraine.20261219T2100Z.1m.from-ff1104959718.patch",
+                "size": 2464729,
+                "sha256": "7dae5a33d34fa0238172ed6dc155b8fab3cc182143e7890ef2f6ca16aee4716e",
+                "base_sha256": "ff110495971816dd9ad94a5258d3b429b673b04516d4f2ed10d17bafdf29808d"
+              },
+              {
+                "name": "ukraine.20261219T2100Z.1m.from-644d2961d444.patch",
+                "size": 4116915,
+                "sha256": "7f6df2108f1eb573aa0abe70bd6aeea301db323dec85292a19359ab085d2427a",
                 "base_sha256": "644d2961d444e7ec10570323663c128d9c1aafe40cd14ba9d206e13ef527c60b"
               }
             ]
           },
           "route": {
             "name": "ukraine.route",
-            "size": 91548888,
-            "sha256": "8edaf80becf557933a0ae7bdd5e4ec050455d9741bea257dbb25398f51e98ac3",
+            "size": 91567880,
+            "sha256": "276c938480a4acf2ac5a8eb9c488852f125002cab6f9ef20c37679e68f3b0d6e",
             "patches": [
               {
-                "name": "ukraine.20261219T1300Z.route.from-077be9942451.patch",
-                "size": 182650,
-                "sha256": "8db4a2d128105a6bc781b14f31184ccac5b01a647f75232315caa027abf8064f",
+                "name": "ukraine.20261219T2100Z.route.from-8edaf80becf5.patch",
+                "size": 240987,
+                "sha256": "7054c275ef2c1977a09e4bece4054d02e436927406b381bdbc05b36f6bb1a4ca",
+                "base_sha256": "8edaf80becf557933a0ae7bdd5e4ec050455d9741bea257dbb25398f51e98ac3"
+              },
+              {
+                "name": "ukraine.20261219T2100Z.route.from-077be9942451.patch",
+                "size": 300016,
+                "sha256": "fb332acf74222b77e4a0405133b085f951cbe43fe3e57ba70afba2f3d7c54fd3",
                 "base_sha256": "077be99424517147e176033e64b894be3b91cc8862dee85aa2a83db97da01314"
               }
             ]
           },
           "areas": {
             "name": "ukraine.areas",
-            "size": 515533,
-            "sha256": "8e01f405f6005dcc19d952757a10b6832705f24e21e9b032af97d93eefe8b680",
+            "size": 515530,
+            "sha256": "1ffb0af9edd2075cb1a0c1423d93be4ea2eb67380a7cc8a99ff900298820369b",
             "patches": [
               {
-                "name": "ukraine.20261219T1300Z.areas.from-6e7804bbecbd.patch",
-                "size": 402,
-                "sha256": "fc7fe5ad3a40c9c8f25ae76bf4d09a80fac876ce05772143e444d1514f8ab182",
+                "name": "ukraine.20261219T2100Z.areas.from-8e01f405f600.patch",
+                "size": 16256,
+                "sha256": "28ae78632755e3ceb016495b9690a156c01d96eaa1f28d4d957b3f6ab90a1435",
+                "base_sha256": "8e01f405f6005dcc19d952757a10b6832705f24e21e9b032af97d93eefe8b680"
+              },
+              {
+                "name": "ukraine.20261219T2100Z.areas.from-6e7804bbecbd.patch",
+                "size": 16419,
+                "sha256": "91be173e16afd732a979c8f31d526c03ab25511c0ad47b8517e3cbb7bb454763",
                 "base_sha256": "6e7804bbecbda3b4ea647d41da1f72dd186f2261397f3f69fc3099622e2cb1af"
               }
             ]
           },
           "search": {
             "name": "ukraine.search",
-            "size": 76906501,
-            "sha256": "e200830783db6b5ee66beb2bc68abedb3f626c4768af639d0faea3e0cc18c5a7",
+            "size": 76908271,
+            "sha256": "cf1d60e3dd0121395612f15336384b04ce1dc60c05c88e8110f171bc1eb23026",
             "patches": [
               {
-                "name": "ukraine.20261219T1300Z.search.from-60139be67fd4.patch",
-                "size": 2611,
-                "sha256": "bb488f8bb921b04a77bc0b9d5b4bfe827b774a91494b0b99b1a7598dce47bcd4",
+                "name": "ukraine.20261219T2100Z.search.from-e200830783db.patch",
+                "size": 5965,
+                "sha256": "0408f8103d0023d84ada8ee8dcd70aea9f0b383a6dfd30795fdd6811e10ac066",
+                "base_sha256": "e200830783db6b5ee66beb2bc68abedb3f626c4768af639d0faea3e0cc18c5a7"
+              },
+              {
+                "name": "ukraine.20261219T2100Z.search.from-60139be67fd4.patch",
+                "size": 7882,
+                "sha256": "aee85d37150736c62c1ae4d1f480516d713084c70dc299e4423f6b5194977718",
                 "base_sha256": "60139be67fd4209acb032351d8ac13b6f7ee9bbf6b88b99eac5ac8892e00b82c"
               }
             ]
@@ -12060,6 +12084,6 @@
       }
     }
   },
-  "updated": "2026-12-19T21:39:50Z",
+  "updated": "2026-12-19T21:40:05Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
