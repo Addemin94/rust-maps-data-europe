@@ -1,0 +1,141 @@
+{
+ "builds": [
+  {
+   "build": "20261219T0600Z",
+   "built": "2026-12-19T07:33:02Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "montenegro.1m.hxb",
+      "sha256": "06644802a904694127bac04b365aa0a99d81c8aecfe1439d33101df8d3388fda",
+      "size": 8600276
+     },
+     {
+      "name": "montenegro.route",
+      "sha256": "bd5aec83a565cc46ecd3d129d9fb95c1a9428f11b872a482162c00edb91d5538",
+      "size": 2028184
+     },
+     {
+      "name": "montenegro.areas",
+      "sha256": "60d4353f5b51da32206619e3491123cc6046c4d1384a80f3e926ba1c0db6f279",
+      "size": 18675
+     },
+     {
+      "name": "montenegro.search",
+      "sha256": "d4e965a70655f6fead45616936011373e9f778ec9228db9d9d68f55a1a91401d",
+      "size": 2251011
+     },
+     {
+      "name": "montenegro.coverage.geojson",
+      "sha256": "533c2540ac395f4e047628c98f9f8d95bcbfee7797a0edea5ecf78698b35c347",
+      "size": 48027
+     }
+    ],
+    "name": "montenegro.tar.zst",
+    "sha256": "4eda5d2ef6a143e211f6abed455e719dde5134ac890a612ab79e2ed468147c01",
+    "size": 11095988
+   },
+   "epoch": "b9b85c0d6480fe93",
+   "epoch_started": "2026-12-11T23:31:32Z",
+   "files": {
+    "areas": {
+     "name": "montenegro.areas",
+     "sha256": "60d4353f5b51da32206619e3491123cc6046c4d1384a80f3e926ba1c0db6f279",
+     "size": 18675
+    },
+    "hxb": {
+     "name": "montenegro.1m.hxb",
+     "sha256": "06644802a904694127bac04b365aa0a99d81c8aecfe1439d33101df8d3388fda",
+     "size": 8600276
+    },
+    "route": {
+     "name": "montenegro.route",
+     "sha256": "bd5aec83a565cc46ecd3d129d9fb95c1a9428f11b872a482162c00edb91d5538",
+     "size": 2028184
+    },
+    "search": {
+     "name": "montenegro.search",
+     "sha256": "d4e965a70655f6fead45616936011373e9f778ec9228db9d9d68f55a1a91401d",
+     "size": 2251011
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "fb7078f320b08dd94f8b7f9afc7db438003f056659638fdd3539132bbe9edc4a",
+      "from": "20261218T1800Z",
+      "name": "montenegro.areas.from-fb7078f320b0.patch",
+      "sha256": "63fc8a1d47eb0b2036994dbeaa6dca077201be2945564cd3545423073d536676",
+      "size": 156
+     },
+     {
+      "base_sha256": "d888aa97c4ebb3f14d5092f2601fa518f6bee0515e28f722c5f7a00ec92b61e8",
+      "from": "20261218T0000Z",
+      "name": "montenegro.areas.from-d888aa97c4eb.patch",
+      "sha256": "c84012469c56ee09e0f96d669f9fcc86bdf0514e04c30750d8d695cb042903fe",
+      "size": 159
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "0d29ad6966a4caf42673bb68276323824b989563c069815bea1b1d6cf3d82799",
+      "from": "20261218T1800Z",
+      "name": "montenegro.1m.from-0d29ad6966a4.patch",
+      "sha256": "3760847087e2c4f1f5776545f1f3e2f51fdaa926fa5227bef73bd0665017b235",
+      "size": 94398
+     },
+     {
+      "base_sha256": "de7cc5c004fc2ba24dce05b2dfc27da43f80c57140a1b5a7e9b8ec8b835d3355",
+      "from": "20261218T0000Z",
+      "name": "montenegro.1m.from-de7cc5c004fc.patch",
+      "sha256": "e9b84acee52d8971fabf7ad8b2dd3f90bba7b60de917ec8b68f224a1e8fe9976",
+      "size": 271237
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "8977e31fe6dab54f557987b805099eb0734fbae4fb1fb1c5905d4d2048980c91",
+      "from": "20261218T1800Z",
+      "name": "montenegro.route.from-8977e31fe6da.patch",
+      "sha256": "c5f141fe6a28934905e501514091c86d86135caf5875a12d2d61aafe972c59ef",
+      "size": 2403
+     },
+     {
+      "base_sha256": "37c294715bd96b58d287df836c1334d9f6a0fdda5ce265ad4dc0bd4de38ec188",
+      "from": "20261218T0000Z",
+      "name": "montenegro.route.from-37c294715bd9.patch",
+      "sha256": "cfd5b2680351e95e9d46cd0f0046627acf8c0ff4f5123b6b7470e02f9a821a83",
+      "size": 3923
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "c3c22ab062abd28a3eeadc50f22a5d2f93f3dcdbea02b76a1c89e33d442577b9",
+      "from": "20261218T1800Z",
+      "name": "montenegro.search.from-c3c22ab062ab.patch",
+      "sha256": "ec79e09fcc58d0468b89e52ad0f1ad5b955ef872530f603c5774fd882fe4a0dc",
+      "size": 637
+     },
+     {
+      "base_sha256": "f1785924c309ffb06f622bac910cab6337989745adb31510f5de75a19e978e05",
+      "from": "20261218T0000Z",
+      "name": "montenegro.search.from-f1785924c309.patch",
+      "sha256": "01261e444229cb18f8730748579d5f184f936ab4e7c0dc047de8f2cf0824bbaa",
+      "size": 637
+     }
+    ]
+   },
+   "region": "montenegro",
+   "release": "data-2026-12-19-r50457486671",
+   "sequenceNumber": 125063,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-19T06:00:00Z"
+  }
+ ],
+ "day": "20261219",
+ "epoch": "b9b85c0d6480fe93",
+ "region": "montenegro",
+ "schema": 1
+}
