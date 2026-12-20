@@ -1,0 +1,141 @@
+{
+ "builds": [
+  {
+   "build": "20261220T0000Z",
+   "built": "2026-12-20T00:17:53Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "netherlands.1m.hxb",
+      "sha256": "fd1ffa0901269bc5fc06c8f9736b5b865e0db7e06d5a925d76723005dff589c0",
+      "size": 380052763
+     },
+     {
+      "name": "netherlands.route",
+      "sha256": "2227f543a5a7655cee8e83742612ea8d1d3d3b8ab98b2897914212d0b5dbe4a4",
+      "size": 94884160
+     },
+     {
+      "name": "netherlands.areas",
+      "sha256": "29ab161b894d00d1e8472227303ef7adc8d8aff2692aaebe7a6f6aa7545f4efe",
+      "size": 208943
+     },
+     {
+      "name": "netherlands.search",
+      "sha256": "8f67ea5f47e929cb342c895f5037e4f3dac4eaee7ac32355e8ab4ad46561e8e5",
+      "size": 193608144
+     },
+     {
+      "name": "netherlands.coverage.geojson",
+      "sha256": "2c16a38a5200ac89c19d9f73319e6eee88f5b877491300a7ce0a7e429f12f739",
+      "size": 3306
+     }
+    ],
+    "name": "netherlands.tar.zst",
+    "sha256": "b068bb0cf4512fb593f06d405b33e5f484b0fd1a9e1e1102f8ec85eaeed10e6f",
+    "size": 542604630
+   },
+   "epoch": "2773d420a4297503",
+   "epoch_started": "2026-12-11T23:38:27Z",
+   "files": {
+    "areas": {
+     "name": "netherlands.areas",
+     "sha256": "29ab161b894d00d1e8472227303ef7adc8d8aff2692aaebe7a6f6aa7545f4efe",
+     "size": 208943
+    },
+    "hxb": {
+     "name": "netherlands.1m.hxb",
+     "sha256": "fd1ffa0901269bc5fc06c8f9736b5b865e0db7e06d5a925d76723005dff589c0",
+     "size": 380052763
+    },
+    "route": {
+     "name": "netherlands.route",
+     "sha256": "2227f543a5a7655cee8e83742612ea8d1d3d3b8ab98b2897914212d0b5dbe4a4",
+     "size": 94884160
+    },
+    "search": {
+     "name": "netherlands.search",
+     "sha256": "8f67ea5f47e929cb342c895f5037e4f3dac4eaee7ac32355e8ab4ad46561e8e5",
+     "size": 193608144
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "4d85874677befd23e7c3eaa584962948e2671b4d5daacee25017421961af991d",
+      "from": "20261219T2100Z",
+      "name": "netherlands.areas.from-4d85874677be.patch",
+      "sha256": "0ad3712b9105154d1653a7f3b792b713d07e513685762e293daec78e119c3d81",
+      "size": 158
+     },
+     {
+      "base_sha256": "5ee91224a5c9224349330501b43424c8aaca3e0874c14d0f6012d22fa85a46f2",
+      "from": "20261219T0600Z",
+      "name": "netherlands.areas.from-5ee91224a5c9.patch",
+      "sha256": "d150c1f94defacfed9dc857d596d713328436c1c4643598cd3f352a3285a28fc",
+      "size": 3770
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "d5adf10431aa2fc859b8532a19aa668ab52a60d33498254d9080290c3e59217f",
+      "from": "20261219T2100Z",
+      "name": "netherlands.1m.from-d5adf10431aa.patch",
+      "sha256": "e0f41bf3515b5182d554a4c57c2e0b493a6e81d405ce963fe2f0e9fc5288aa2d",
+      "size": 1469717
+     },
+     {
+      "base_sha256": "13975501689eb08260a307b0de88e466b07be9b602a101b5002999039bf9fbab",
+      "from": "20261219T0600Z",
+      "name": "netherlands.1m.from-13975501689e.patch",
+      "sha256": "c3778ebd14bad42f398b79804e05db97223f3f5fd034d302135629294178811f",
+      "size": 11194685
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "8447c967136a7932acc9e05f8cd57148ddb32b4e63f65bad8d87639b30d2c777",
+      "from": "20261219T2100Z",
+      "name": "netherlands.route.from-8447c967136a.patch",
+      "sha256": "52be82b93e6af26fd3d87116ec8629f1a63f435b5a8aef34b963d1e368a8b45c",
+      "size": 120441
+     },
+     {
+      "base_sha256": "9b5d29ddc4309a083b41f7c47ce67c0144b575b570ca79821e965fdd65178873",
+      "from": "20261219T0600Z",
+      "name": "netherlands.route.from-9b5d29ddc430.patch",
+      "sha256": "a064a8961da3ee73aab66513c9dcf54aa86ee55b1b170bf457c017440d4e0e00",
+      "size": 316307
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "6015631e3b9809e267d935f04b3fa171f4d1fbe7f3fd95a0da59362e40cc796e",
+      "from": "20261219T2100Z",
+      "name": "netherlands.search.from-6015631e3b98.patch",
+      "sha256": "1c21d849c258d2a9294bf929ff3104c2fa46fc58275409d0516b18068cce9f1a",
+      "size": 3195
+     },
+     {
+      "base_sha256": "51cdc3581b63a48e247c4254f7b568e31eb13db44e7cc786c71d0413b4813cf9",
+      "from": "20261219T0600Z",
+      "name": "netherlands.search.from-51cdc3581b63.patch",
+      "sha256": "e4b92f67302f025db7bb12ee671cac4e40e22a6c5a7d05e38f578931813d1c7a",
+      "size": 32913
+     }
+    ]
+   },
+   "region": "netherlands",
+   "release": "data-2026-12-20-r50557572911",
+   "sequenceNumber": 125081,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-20T00:00:00Z"
+  }
+ ],
+ "day": "20261220",
+ "epoch": "2773d420a4297503",
+ "region": "netherlands",
+ "schema": 1
+}
