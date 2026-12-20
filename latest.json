@@ -9995,39 +9995,51 @@
         "source": "openstreetmap.fr-europe"
       },
       "head": {
-        "build": "20261220T1000Z",
+        "build": "20261220T1600Z",
         "release": "patches-2026-12-20",
         "full": false,
         "level": 0,
-        "timestamp": "2026-12-20T10:00:00Z",
-        "sequenceNumber": 125091,
-        "built": "2026-12-20T11:12:52Z",
+        "timestamp": "2026-12-20T16:00:00Z",
+        "sequenceNumber": 125097,
+        "built": "2026-12-20T16:49:57Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "05b1f568c3042b9c",
         "epoch_started": "2026-12-11T23:37:00Z",
         "files": {
           "hxb": {
             "name": "romania.1m.hxb",
-            "size": 89091363,
-            "sha256": "52e959d3d1cfe75054580e3106635a8d7bf60e8ec80447e7e5dae1b44fd56b5e",
+            "size": 89104324,
+            "sha256": "5f5d2ca4d63e34db8528f07534ce94178ec087cecc5c5cdef71807a86fa7b508",
             "patches": [
               {
-                "name": "romania.20261220T1000Z.1m.from-d01ba3f82f80.patch",
-                "size": 1531522,
-                "sha256": "f6d6b9946c0a1a3da732cdc4d4177f13852a77577271a8d26881acfe5821ef74",
+                "name": "romania.20261220T1600Z.1m.from-52e959d3d1cf.patch",
+                "size": 1415375,
+                "sha256": "aa8e0d2851363a4046f7be50b8886c6c7766c246876f35271f0b9cc6dd3b5412",
+                "base_sha256": "52e959d3d1cfe75054580e3106635a8d7bf60e8ec80447e7e5dae1b44fd56b5e"
+              },
+              {
+                "name": "romania.20261220T1600Z.1m.from-d01ba3f82f80.patch",
+                "size": 2345304,
+                "sha256": "7ba85675a4d95207ef28ede665b6d2c5ed905b93bd775d857eabda6e27dd1abd",
                 "base_sha256": "d01ba3f82f801bd6855015301cf33ac895e63018a717857926ae0c42bf5d66bf"
               }
             ]
           },
           "route": {
             "name": "romania.route",
-            "size": 31015656,
-            "sha256": "7040a0a5d323bc737f39d6b605bff181ee0d981755f8274e3323d825136e7e83",
+            "size": 31016448,
+            "sha256": "ef8bf4cfd0c7821f69be84fef1e3717d62e821177eac04b0492fe29ecbf9943d",
             "patches": [
               {
-                "name": "romania.20261220T1000Z.route.from-1cbf68370c04.patch",
-                "size": 114792,
-                "sha256": "5e4e50328b7e5f1b20fd5a687351d7f16ac18036b2b9487be06f40e9b2c79138",
+                "name": "romania.20261220T1600Z.route.from-7040a0a5d323.patch",
+                "size": 82722,
+                "sha256": "492fc5250a5f97febe7708f0b0b5762e9347fd16932afed8b5fb4df0708f0b74",
+                "base_sha256": "7040a0a5d323bc737f39d6b605bff181ee0d981755f8274e3323d825136e7e83"
+              },
+              {
+                "name": "romania.20261220T1600Z.route.from-1cbf68370c04.patch",
+                "size": 129097,
+                "sha256": "adfbc10f49911a4ca65dc90dd20de5e02fbb02d4cb1ec0b0cc0a06e0cabf5e9b",
                 "base_sha256": "1cbf68370c044f9a0c3bc3d035447709b7d3064aa5b24e8678f99dfe57b46f36"
               }
             ]
@@ -10035,25 +10047,37 @@
           "areas": {
             "name": "romania.areas",
             "size": 186191,
-            "sha256": "a09d93dc9969eeb41311dbc1647efc323bc1c4c0a3f0cf8de626540a9b736614",
+            "sha256": "880a02db2471c33b99c6535a96a4c2ae4691c4cbbc7875e8a14d67a5dcef7dc5",
             "patches": [
               {
-                "name": "romania.20261220T1000Z.areas.from-0ad0dc3801c3.patch",
-                "size": 229,
-                "sha256": "bb4040d71167387187c9b0a82354120c990e5f62025570ecfe89becbe84da026",
+                "name": "romania.20261220T1600Z.areas.from-a09d93dc9969.patch",
+                "size": 284,
+                "sha256": "f09269a0559fc7081085e072ab830bb9f0a82e52e4f115e67b76c089ba9c0b0d",
+                "base_sha256": "a09d93dc9969eeb41311dbc1647efc323bc1c4c0a3f0cf8de626540a9b736614"
+              },
+              {
+                "name": "romania.20261220T1600Z.areas.from-0ad0dc3801c3.patch",
+                "size": 362,
+                "sha256": "0585fef06f7ab5625a48f5bc2f076cf6b98b1784d1ed170af9479d669ac091bd",
                 "base_sha256": "0ad0dc3801c3e85a3076afca071a18d6e4d7709877eebe869bff2db7fdb97922"
               }
             ]
           },
           "search": {
             "name": "romania.search",
-            "size": 34199270,
-            "sha256": "012b6150237346442bd7d052d82e04f07a6362f8cf55731712e53b2bbde980c1",
+            "size": 34200435,
+            "sha256": "13972120e3f2c6581a95f3144e6cbcac792bf9f11a3700a56391aeb655322576",
             "patches": [
               {
-                "name": "romania.20261220T1000Z.search.from-c69ebf6c7803.patch",
-                "size": 2419,
-                "sha256": "dfbbdd35072f212fe68ac0e28c0c445d4b7473bfc61c3db031b880823b091ff7",
+                "name": "romania.20261220T1600Z.search.from-012b61502373.patch",
+                "size": 5040,
+                "sha256": "5a9687402b936baedf0e4304d75d35eb4bc68a81bbbc64ca2eea89118435ab29",
+                "base_sha256": "012b6150237346442bd7d052d82e04f07a6362f8cf55731712e53b2bbde980c1"
+              },
+              {
+                "name": "romania.20261220T1600Z.search.from-c69ebf6c7803.patch",
+                "size": 6733,
+                "sha256": "2a96af23dc234370c4648284a61a916e20c086bc67253ddd60aa29fc019ba294",
                 "base_sha256": "c69ebf6c78032bee8987f11fa436a5f90d12d6af68e629c0f053d773affacae2"
               }
             ]
@@ -12423,6 +12447,6 @@
       }
     }
   },
-  "updated": "2026-12-20T16:49:51Z",
+  "updated": "2026-12-20T16:50:13Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
