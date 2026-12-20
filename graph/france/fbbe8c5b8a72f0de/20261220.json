@@ -132,6 +132,79 @@
    "sequenceNumber": 125081,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-20T00:00:00Z"
+  },
+  {
+   "build": "20261220T1000Z",
+   "built": "2026-12-20T11:21:30Z",
+   "epoch": "fbbe8c5b8a72f0de",
+   "epoch_started": "2026-12-11T23:50:35Z",
+   "files": {
+    "areas": {
+     "name": "france.areas",
+     "sha256": "248848e522c1ac5d3012db19b43dc5dae40cc67b7381641be12561152dc31cd9",
+     "size": 3352361
+    },
+    "hxb": {
+     "name": "france.1m.hxb",
+     "sha256": "918fb597322c5aff5ce194fcd2f6ea06702158e4d9e2e355bd8b8b1b8c3d432e",
+     "size": 1287838713
+    },
+    "route": {
+     "name": "france.route",
+     "sha256": "1c7b5ccb9847312615daefed7e74dc2344040a642e61f389493db77113283417",
+     "size": 464578440
+    },
+    "search": {
+     "name": "france.search",
+     "sha256": "f72724e04c8bfb932ded1db37788f6966ff10b5f27d1995dd099488fe986d122",
+     "size": 396997051
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "2d85896256e4402f7b2ec3fe7557b9099ad72b93eb74db38f5aa7fb1e87eb7d3",
+      "from": "20261220T0000Z",
+      "name": "france.20261220T1000Z.areas.from-2d85896256e4.patch",
+      "sha256": "33ace41ffd68896191f9a21d4cdcb835dd8b1cdd278e86b000b4a979b3164556",
+      "size": 85774
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "16669887f7435c6cff713594a6c06ae7d2c670d9e06006ed8f7ff1e0fd531b5f",
+      "from": "20261220T0000Z",
+      "name": "france.20261220T1000Z.1m.from-16669887f743.patch",
+      "sha256": "330b086d641099fc3d717b3b3eb47f2915407e9b7f3a513383f8b08a25d114b6",
+      "size": 15346691
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "8cc7cb36b2fc844278dddc260303dd8471c0864a1e9bd7e19f4be7e6763a9b14",
+      "from": "20261220T0000Z",
+      "name": "france.20261220T1000Z.route.from-8cc7cb36b2fc.patch",
+      "sha256": "3342e82d3e57c2c1eb897d7c65683721c5c60f1245cf1a12799f2cd8985ed4e4",
+      "size": 3221633
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "a5261e129594ee1a5d1878204cdf64e817011835243a033900bd43c096cb39a8",
+      "from": "20261220T0000Z",
+      "name": "france.20261220T1000Z.search.from-a5261e129594.patch",
+      "sha256": "c44b263e3a3baa1e22962fb68511c3dcdfc72dba436deba0d4c8ce66ae184cc9",
+      "size": 15638
+     }
+    ]
+   },
+   "region": "france",
+   "release": "patches-2026-12-20",
+   "sequenceNumber": 125091,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-20T10:00:00Z"
   }
  ],
  "day": "20261220",
