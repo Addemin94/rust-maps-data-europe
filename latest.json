@@ -6236,13 +6236,13 @@
         "source": "openstreetmap.fr"
       },
       "head": {
-        "build": "20261220T0000Z",
-        "release": "data-2026-12-20-r50557572911",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-20T00:00:00Z",
-        "sequenceNumber": 125081,
-        "built": "2026-12-20T00:39:07Z",
+        "build": "20261220T1000Z",
+        "release": "patches-2026-12-20",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-20T10:00:00Z",
+        "sequenceNumber": 125091,
+        "built": "2026-12-20T11:17:33Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "ad3333f876efb610",
         "epoch_started": "2026-12-11T23:18:26Z",
@@ -6253,35 +6253,23 @@
             "sha256": "35466bf210edd7bddef3e0579d0f43bd01c544c826337f6a62fc96e41269df21",
             "patches": [
               {
-                "name": "jersey.1m.from-35466bf210ed.patch",
+                "name": "jersey.20261220T1000Z.1m.from-35466bf210ed.patch",
                 "size": 1002,
                 "sha256": "e3154ede65ccfe9dce7928129d29d9354ddb558dad2be458d3daf0685e841de0",
                 "base_sha256": "35466bf210edd7bddef3e0579d0f43bd01c544c826337f6a62fc96e41269df21"
-              },
-              {
-                "name": "jersey.1m.from-e2cec35ad82c.patch",
-                "size": 76073,
-                "sha256": "1618885241497e924fefcfecccfacc6851346f210c77bca4ed0cfdd68b307d38",
-                "base_sha256": "e2cec35ad82c5c6308c0d7bc388c910a95dfcc26aeb69434285f888bd13fdbed"
               }
             ]
           },
           "route": {
             "name": "jersey.route",
             "size": 198328,
-            "sha256": "572a8474ae66f649dc9494be6787b119244a1f20a42558099d69359254fc6fce",
+            "sha256": "be32444ebab35212e09be899eb87be6e9b94a877662ef1e9e4370afb6fc4c85a",
             "patches": [
               {
-                "name": "jersey.route.from-2dd32b36b0ac.patch",
+                "name": "jersey.20261220T1000Z.route.from-572a8474ae66.patch",
                 "size": 1653,
-                "sha256": "bce8842e1b3ff2b4386701d465e6fff83963bd841a9a0d25d48209d8f5e9934c",
-                "base_sha256": "2dd32b36b0ac92a79c39d9ea5b29a81f34d04450f8eeec7d3c5713963c884bca"
-              },
-              {
-                "name": "jersey.route.from-2c4f5c5efbbb.patch",
-                "size": 1653,
-                "sha256": "17b98aa449ed15a368cef4de083d22af2ceb601f3b74a06bb6784b398e2387b7",
-                "base_sha256": "2c4f5c5efbbb75931b64dceaf3b8c84a9db99c73294a72620f620cf21691a662"
+                "sha256": "2a08b96e178afc3a472b7b97bab9e2c67feadd585eee21c84304fa0f5ed0f248",
+                "base_sha256": "572a8474ae66f649dc9494be6787b119244a1f20a42558099d69359254fc6fce"
               }
             ]
           },
@@ -6291,16 +6279,10 @@
             "sha256": "0601dcdd3002120d6be1ea5f18131ad1ae05b852a8470dae1b7d78d5b4615814",
             "patches": [
               {
-                "name": "jersey.areas.from-0601dcdd3002.patch",
+                "name": "jersey.20261220T1000Z.areas.from-0601dcdd3002.patch",
                 "size": 108,
                 "sha256": "e56f40a2e0249385d53daa39d17397d7e86727572d17963c85b3ffe48f8357a3",
                 "base_sha256": "0601dcdd3002120d6be1ea5f18131ad1ae05b852a8470dae1b7d78d5b4615814"
-              },
-              {
-                "name": "jersey.areas.from-80629c419409.patch",
-                "size": 122,
-                "sha256": "75caf5a26c8d423e9a783ef712f327fe575d5b20833c9404148cfb4c43e8ed21",
-                "base_sha256": "80629c419409a0426893780ba88f031a20daf73a3debff21bd50378759d69435"
               }
             ]
           },
@@ -6310,16 +6292,10 @@
             "sha256": "3f195c7d99f8912054c12c33dc6596ac07892eade68af19b8e132f92c4478400",
             "patches": [
               {
-                "name": "jersey.search.from-3f195c7d99f8.patch",
+                "name": "jersey.20261220T1000Z.search.from-3f195c7d99f8.patch",
                 "size": 602,
                 "sha256": "171b0f5f87d27722ad5c5a35494cdb54b877159045429a7e2bd8b60a9139abde",
                 "base_sha256": "3f195c7d99f8912054c12c33dc6596ac07892eade68af19b8e132f92c4478400"
-              },
-              {
-                "name": "jersey.search.from-44cc87df6a3f.patch",
-                "size": 602,
-                "sha256": "2e9cd6cf470750761b6078611082a911f0f9ced552f401aae0dc8fcae236bbcb",
-                "base_sha256": "44cc87df6a3fea2093746a85d6514b0b8d7602fd8e1526d8eba0f7197e57c938"
               }
             ]
           }
@@ -6335,38 +6311,6 @@
             "20261218",
             "20261219",
             "20261220"
-          ]
-        },
-        "bundle": {
-          "name": "jersey.tar.zst",
-          "size": 1138227,
-          "sha256": "0895946182bf9435a30e4f7479d3640b9c8b0759730d5b68ff8c9963bbb9139a",
-          "members": [
-            {
-              "name": "jersey.1m.hxb",
-              "size": 828953,
-              "sha256": "35466bf210edd7bddef3e0579d0f43bd01c544c826337f6a62fc96e41269df21"
-            },
-            {
-              "name": "jersey.route",
-              "size": 198328,
-              "sha256": "572a8474ae66f649dc9494be6787b119244a1f20a42558099d69359254fc6fce"
-            },
-            {
-              "name": "jersey.areas",
-              "size": 4544,
-              "sha256": "0601dcdd3002120d6be1ea5f18131ad1ae05b852a8470dae1b7d78d5b4615814"
-            },
-            {
-              "name": "jersey.search",
-              "size": 358154,
-              "sha256": "3f195c7d99f8912054c12c33dc6596ac07892eade68af19b8e132f92c4478400"
-            },
-            {
-              "name": "jersey.coverage.geojson",
-              "size": 788,
-              "sha256": "11a354a5aac7cd0a4cc2eef8d070e7c155d7c9cb7807c06a0ef4f55e3931b6bb"
-            }
           ]
         }
       }
@@ -12241,6 +12185,6 @@
       }
     }
   },
-  "updated": "2026-12-20T11:17:40Z",
+  "updated": "2026-12-20T11:17:47Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
