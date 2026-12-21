@@ -5500,90 +5500,66 @@
         "source": "openstreetmap.fr-europe"
       },
       "head": {
-        "build": "20261221T0200Z",
-        "release": "data-2026-12-21-r50716237327",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-21T02:00:00Z",
-        "sequenceNumber": 125107,
-        "built": "2026-12-21T03:15:38Z",
+        "build": "20261221T0900Z",
+        "release": "patches-2026-12-21",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-21T09:00:00Z",
+        "sequenceNumber": 125114,
+        "built": "2026-12-21T10:08:13Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "78c0525fb4a735f2",
         "epoch_started": "2026-12-11T23:16:45Z",
         "files": {
           "hxb": {
             "name": "iceland.1m.hxb",
-            "size": 18185704,
-            "sha256": "f0c48c697b1a1ffcb5dcf47feafccde62b5e9373ed26c1bfec690495ec633e9d",
+            "size": 18185776,
+            "sha256": "78cf5f3fc5f510516a97e79cfab099d22807ebda22580d8bf69e411f7a5d8416",
             "patches": [
               {
-                "name": "iceland.1m.from-9ee7bdc82c08.patch",
-                "size": 4890,
-                "sha256": "a06b5cb6562453b01dbc700bfc7d3417eacc909aa91d799a70523261386abf85",
-                "base_sha256": "9ee7bdc82c087b7edd71f00c1c21831c4b9ebe53f390fe2fe21d0663301d6a43"
-              },
-              {
-                "name": "iceland.1m.from-ae1d7fcb6a8e.patch",
-                "size": 197317,
-                "sha256": "2723f3b8d9901fda93d603c67a3f5d76b8981f994bcff64470f08c681d1cec0c",
-                "base_sha256": "ae1d7fcb6a8e67e3898c1a0f209be51172b8e624d6291262b308fcb6bce640ef"
+                "name": "iceland.20261221T0900Z.1m.from-f0c48c697b1a.patch",
+                "size": 69288,
+                "sha256": "aa0190ac33ff9c6ae5b936207bc2551e7f53ec5aaa8d9a9f84a60148c97be18a",
+                "base_sha256": "f0c48c697b1a1ffcb5dcf47feafccde62b5e9373ed26c1bfec690495ec633e9d"
               }
             ]
           },
           "route": {
             "name": "iceland.route",
             "size": 3181200,
-            "sha256": "9b25531fa8e4c29d81be951dc10535cae89f6868e4f0504c5641df74186e0ca1",
+            "sha256": "84b06f37e9caa86226d5d36d398d59f482a711ddb46caa664142927acfc12666",
             "patches": [
               {
-                "name": "iceland.route.from-cde61ac1c304.patch",
-                "size": 2376,
-                "sha256": "20b79085cabab0f4b139d0ad4efddccbffe09f700bd85245cc4bafacd039ad19",
-                "base_sha256": "cde61ac1c3047c247a46978dc209d2e2eaa9970f9f4b5063436e42598c960755"
-              },
-              {
-                "name": "iceland.route.from-65dab714d7eb.patch",
-                "size": 5644,
-                "sha256": "de1ed912bf2a09e887d8f91f6bf90ff32d3beb0bbf69607e9944f295defd10c1",
-                "base_sha256": "65dab714d7ebf67efad0e376ba78b6811c4935be8109b61576fdc2d4f2479499"
+                "name": "iceland.20261221T0900Z.route.from-9b25531fa8e4.patch",
+                "size": 6040,
+                "sha256": "ccda38b8975fb045e37833a858e46c63b89902ba52fd57acbb01ec38fbe6645b",
+                "base_sha256": "9b25531fa8e4c29d81be951dc10535cae89f6868e4f0504c5641df74186e0ca1"
               }
             ]
           },
           "areas": {
             "name": "iceland.areas",
             "size": 25363,
-            "sha256": "1280a152bbe5084858d197421ab0e1df5efc1c6c9887b412c76aa2358072f444",
+            "sha256": "5b5fec08fe44b5b4feec2272d1c316371eb9bcd397c0dd511e1fa6c967aa61a2",
             "patches": [
               {
-                "name": "iceland.areas.from-a611b7359943.patch",
-                "size": 118,
-                "sha256": "038553123afd499f6ecb0ae8466f03633c9cae1c873f80d464f8b0902729c428",
-                "base_sha256": "a611b735994325d540b7ae216ca361673a3d37cdde25129971e635b587e4cf59"
-              },
-              {
-                "name": "iceland.areas.from-e9d79ddf926d.patch",
-                "size": 128,
-                "sha256": "824144272c82b4bb0499b1eb8366c7eee9b592b24d6fb5aea38736ab90f59dce",
-                "base_sha256": "e9d79ddf926d22b5b44abd23fe787e02845bed01854e76abdb80935280b9c54d"
+                "name": "iceland.20261221T0900Z.areas.from-1280a152bbe5.patch",
+                "size": 125,
+                "sha256": "ede19735f0048e7b8083437229690f613064b5820efe74801315e608c3baf85d",
+                "base_sha256": "1280a152bbe5084858d197421ab0e1df5efc1c6c9887b412c76aa2358072f444"
               }
             ]
           },
           "search": {
             "name": "iceland.search",
             "size": 3553097,
-            "sha256": "84090dab6d8b44c2d58225c469b5a39733619ec65b43fc8f5f4014bb01610682",
+            "sha256": "531caed0672b06c56811c0bea0b581ff84d77cfb614cca64b6c47f9d6f7a6c4a",
             "patches": [
               {
-                "name": "iceland.search.from-54247f04ca4d.patch",
-                "size": 611,
-                "sha256": "ca69688abe5195f27c4a50e6aa49a99cbc3fa8446b0b8ee6128db3a1669b6d11",
-                "base_sha256": "54247f04ca4d08f7623fb70adad535f9c1c0898bb91226aad93bbd7a800355ec"
-              },
-              {
-                "name": "iceland.search.from-a8e4f75ef2ed.patch",
-                "size": 679,
-                "sha256": "9f25d730ed41190f744675756dab821dcab0f98a2012ed7c684710899bb4a686",
-                "base_sha256": "a8e4f75ef2ed3a49baa040f2a8b803be52c9bdcbbf7cf04ba117499e01d55d66"
+                "name": "iceland.20261221T0900Z.search.from-84090dab6d8b.patch",
+                "size": 693,
+                "sha256": "a836a40fa0eccca7923986ae3d194f31392a62019986baab7d9fc251b50b987a",
+                "base_sha256": "84090dab6d8b44c2d58225c469b5a39733619ec65b43fc8f5f4014bb01610682"
               }
             ]
           }
@@ -5602,38 +5578,6 @@
             "20261219",
             "20261220",
             "20261221"
-          ]
-        },
-        "bundle": {
-          "name": "iceland.tar.zst",
-          "size": 22325977,
-          "sha256": "4653181e82071c84a2f448539cf58c75465a450d0bcf7ec365089646d87ae022",
-          "members": [
-            {
-              "name": "iceland.1m.hxb",
-              "size": 18185704,
-              "sha256": "f0c48c697b1a1ffcb5dcf47feafccde62b5e9373ed26c1bfec690495ec633e9d"
-            },
-            {
-              "name": "iceland.route",
-              "size": 3181200,
-              "sha256": "9b25531fa8e4c29d81be951dc10535cae89f6868e4f0504c5641df74186e0ca1"
-            },
-            {
-              "name": "iceland.areas",
-              "size": 25363,
-              "sha256": "1280a152bbe5084858d197421ab0e1df5efc1c6c9887b412c76aa2358072f444"
-            },
-            {
-              "name": "iceland.search",
-              "size": 3553097,
-              "sha256": "84090dab6d8b44c2d58225c469b5a39733619ec65b43fc8f5f4014bb01610682"
-            },
-            {
-              "name": "iceland.coverage.geojson",
-              "size": 17806,
-              "sha256": "8108b758fb78bba724a39655ae0fcec8a2ada26dad622d1d6a0d28c63cd33049"
-            }
           ]
         }
       }
@@ -12984,6 +12928,6 @@
       }
     }
   },
-  "updated": "2026-12-21T10:08:30Z",
+  "updated": "2026-12-21T10:08:36Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
