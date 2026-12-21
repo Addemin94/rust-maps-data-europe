@@ -1015,90 +1015,66 @@
         "source": "openstreetmap.fr-europe"
       },
       "head": {
-        "build": "20261221T0200Z",
-        "release": "data-2026-12-21-r50716237327",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-21T02:00:00Z",
-        "sequenceNumber": 125107,
-        "built": "2026-12-21T03:09:39Z",
+        "build": "20261221T0900Z",
+        "release": "patches-2026-12-21",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-21T09:00:00Z",
+        "sequenceNumber": 125114,
+        "built": "2026-12-21T10:05:21Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "21aa57f97430d747",
         "epoch_started": "2026-12-11T23:06:47Z",
         "files": {
           "hxb": {
             "name": "belarus.1m.hxb",
-            "size": 99706107,
-            "sha256": "59a780cfa954b21829a79985a02da0e49d5da5e7c2a8a34c7829ad4d4f6d6db5",
+            "size": 99712963,
+            "sha256": "20cdfdc93e68ae6041f540f551715d7740a9c05343d3872f8e895aeb7e3ea8b7",
             "patches": [
               {
-                "name": "belarus.1m.from-50ece6a3925f.patch",
-                "size": 267963,
-                "sha256": "c7282aec007b2159f0be0bd6fda09c3f1dc48c7061110c3ceab532a25592e5d7",
-                "base_sha256": "50ece6a3925f980b34f8e01d5892fcc4297b80010188fdccbcfd6089cf9fd159"
-              },
-              {
-                "name": "belarus.1m.from-fb5e5c423119.patch",
-                "size": 1611198,
-                "sha256": "c959573481f632c85846cd37ef664cd3bba4a2758651c6be4a8ab8cb9c8d607a",
-                "base_sha256": "fb5e5c423119f0f4a984262a3b81f7eb566bf05da6d77e834e8b49ef1535cffe"
+                "name": "belarus.20261221T0900Z.1m.from-59a780cfa954.patch",
+                "size": 563745,
+                "sha256": "0e976ec003f91a9f03f46bb50e64fa7379af2ae528726322634f8f8e1f9db45a",
+                "base_sha256": "59a780cfa954b21829a79985a02da0e49d5da5e7c2a8a34c7829ad4d4f6d6db5"
               }
             ]
           },
           "route": {
             "name": "belarus.route",
-            "size": 33315624,
-            "sha256": "65ec9224ede5825381b780970df8e7fbf274607b33c7f39a126a48a6dfdf867c",
+            "size": 33316648,
+            "sha256": "430ff1be61153c36c01915de443c335ada18924dbfa3810abe5ae80e1c04edd9",
             "patches": [
               {
-                "name": "belarus.route.from-66795c626478.patch",
-                "size": 21382,
-                "sha256": "931cf7eb23f444f960df30f9e468d08631dbd26be39f72ede8f1726bb395b215",
-                "base_sha256": "66795c626478d2fafc20a96df0a18c71b79e9c1791689d561776483ca30e839a"
-              },
-              {
-                "name": "belarus.route.from-036d62b0b5ea.patch",
-                "size": 491057,
-                "sha256": "9bd9d8f1ec1e2c74f5f3da1e2c74d5ec3520461804fe92b32317ec50dc80cbb8",
-                "base_sha256": "036d62b0b5eadd7b394b9484b9bf29714ce0e9b2010709e9716b3a68c5b8a46c"
+                "name": "belarus.20261221T0900Z.route.from-65ec9224ede5.patch",
+                "size": 35655,
+                "sha256": "8d9017f7b831d6486bd54d7f8e1b95b94a3a11eac2b0a9e018bf40604d6565d1",
+                "base_sha256": "65ec9224ede5825381b780970df8e7fbf274607b33c7f39a126a48a6dfdf867c"
               }
             ]
           },
           "areas": {
             "name": "belarus.areas",
             "size": 985042,
-            "sha256": "77b4fb61c248e1d73cd8e13f2e9219dfb03863a6ea3b6cfe7ca72a2af797145c",
+            "sha256": "39d2a2d2e436257da9009d740bebdf621e2df70e21a99320f68ff49f4e81040e",
             "patches": [
               {
-                "name": "belarus.areas.from-f04741739759.patch",
-                "size": 229,
-                "sha256": "760aac7a9f19d31493e95a2cce267b57994a9707c7694cb46391969e8658b0ce",
-                "base_sha256": "f04741739759d9e45e1c8791b876db2541ed970d31dec5770ade3ae71b13e986"
-              },
-              {
-                "name": "belarus.areas.from-3df8affe0359.patch",
-                "size": 15515,
-                "sha256": "46d6c288f501471639eecf46e5b9ba8b5f3bf749d7df0a37bd9a13c23e8046be",
-                "base_sha256": "3df8affe0359fa7ad55390fd2aecca89dee236fae86529ebbfdb7708948ac91f"
+                "name": "belarus.20261221T0900Z.areas.from-77b4fb61c248.patch",
+                "size": 502,
+                "sha256": "13dd65a51a064139c6bbb2b3522c5d909cbd3ddbc732db5e5c63a31f41821fec",
+                "base_sha256": "77b4fb61c248e1d73cd8e13f2e9219dfb03863a6ea3b6cfe7ca72a2af797145c"
               }
             ]
           },
           "search": {
             "name": "belarus.search",
-            "size": 37195011,
-            "sha256": "55cca0e7e66aa0ea138ee69bae32cad75d7f945a36a9cf53d040a79127549922",
+            "size": 37196137,
+            "sha256": "8e3f11012c1c37e33e41db62e4388df2beb3fb2f87360f86fe52aba0bb53fd76",
             "patches": [
               {
-                "name": "belarus.search.from-ec440b951ee4.patch",
-                "size": 1263,
-                "sha256": "5b660d5938b1a6495b75c79e22634263d99c1942e6644338cf48f16fd048fbe5",
-                "base_sha256": "ec440b951ee4efc62328845b1d2227ef2b2b22bbda1eddf1b611c6ef9dd6b1e8"
-              },
-              {
-                "name": "belarus.search.from-875d940875e5.patch",
-                "size": 3602,
-                "sha256": "3945e977717300b5811b744a02cdbf89355ecc9202e4cce037145fc8f8a2db18",
-                "base_sha256": "875d940875e50799123ecbb1b63c60c802233df67935d8ed5d86107e882c61b0"
+                "name": "belarus.20261221T0900Z.search.from-55cca0e7e66a.patch",
+                "size": 3257,
+                "sha256": "3241acf835fb8cd287be21e5f6064cfa4cb559623ebbb752760efdeeddb2a4de",
+                "base_sha256": "55cca0e7e66aa0ea138ee69bae32cad75d7f945a36a9cf53d040a79127549922"
               }
             ]
           }
@@ -1117,38 +1093,6 @@
             "20261219",
             "20261220",
             "20261221"
-          ]
-        },
-        "bundle": {
-          "name": "belarus.tar.zst",
-          "size": 140743627,
-          "sha256": "c9c6e269f4078e9ec0fca606626cbc58c799ecb6145e11a3ab2f07566f9c8f57",
-          "members": [
-            {
-              "name": "belarus.1m.hxb",
-              "size": 99706107,
-              "sha256": "59a780cfa954b21829a79985a02da0e49d5da5e7c2a8a34c7829ad4d4f6d6db5"
-            },
-            {
-              "name": "belarus.route",
-              "size": 33315624,
-              "sha256": "65ec9224ede5825381b780970df8e7fbf274607b33c7f39a126a48a6dfdf867c"
-            },
-            {
-              "name": "belarus.areas",
-              "size": 985042,
-              "sha256": "77b4fb61c248e1d73cd8e13f2e9219dfb03863a6ea3b6cfe7ca72a2af797145c"
-            },
-            {
-              "name": "belarus.search",
-              "size": 37195011,
-              "sha256": "55cca0e7e66aa0ea138ee69bae32cad75d7f945a36a9cf53d040a79127549922"
-            },
-            {
-              "name": "belarus.coverage.geojson",
-              "size": 47504,
-              "sha256": "23277939d8bb559513f1237c8fa41d7a8833317a31719749cf07b7f11f624e32"
-            }
           ]
         }
       }
@@ -13712,6 +13656,6 @@
       }
     }
   },
-  "updated": "2026-12-21T10:05:34Z",
+  "updated": "2026-12-21T10:05:42Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
