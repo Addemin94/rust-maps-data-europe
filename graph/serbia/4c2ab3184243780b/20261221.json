@@ -1,0 +1,141 @@
+{
+ "builds": [
+  {
+   "build": "20261221T0200Z",
+   "built": "2026-12-21T03:13:18Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "serbia.1m.hxb",
+      "sha256": "77e9de4c002e7396113e921cb37cf3594f04f9cf5e36fc8404b5c253396db525",
+      "size": 65857282
+     },
+     {
+      "name": "serbia.route",
+      "sha256": "29f8750777f123cf42321fc09d10ba6a003762845a8ade2c48e63cd1e1ac6870",
+      "size": 17424664
+     },
+     {
+      "name": "serbia.areas",
+      "sha256": "195bef5f282bb1f6b494fe2e55378585b79e398dd1d374a3e3de0d3162120b95",
+      "size": 298337
+     },
+     {
+      "name": "serbia.search",
+      "sha256": "961bef761704d3c053985f6da3bcea3691830d0094fdfb872cc09bd51d92c517",
+      "size": 39718502
+     },
+     {
+      "name": "serbia.coverage.geojson",
+      "sha256": "f1e9610a2ddd1f0b016ac860d9be64c01df8f40090db3153921b8a6d48745ed2",
+      "size": 47946
+     }
+    ],
+    "name": "serbia.tar.zst",
+    "sha256": "d3c13e62e0f1c66ba01b13b187a97be7bdc08c10b8af45d45899bae65390926b",
+    "size": 102177477
+   },
+   "epoch": "4c2ab3184243780b",
+   "epoch_started": "2026-12-11T23:38:06Z",
+   "files": {
+    "areas": {
+     "name": "serbia.areas",
+     "sha256": "195bef5f282bb1f6b494fe2e55378585b79e398dd1d374a3e3de0d3162120b95",
+     "size": 298337
+    },
+    "hxb": {
+     "name": "serbia.1m.hxb",
+     "sha256": "77e9de4c002e7396113e921cb37cf3594f04f9cf5e36fc8404b5c253396db525",
+     "size": 65857282
+    },
+    "route": {
+     "name": "serbia.route",
+     "sha256": "29f8750777f123cf42321fc09d10ba6a003762845a8ade2c48e63cd1e1ac6870",
+     "size": 17424664
+    },
+    "search": {
+     "name": "serbia.search",
+     "sha256": "961bef761704d3c053985f6da3bcea3691830d0094fdfb872cc09bd51d92c517",
+     "size": 39718502
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "5b7be04d61ae7f891430450b64deec0250d6fc80e355093d762e022c7bcc9f7c",
+      "from": "20261220T2000Z",
+      "name": "serbia.areas.from-5b7be04d61ae.patch",
+      "sha256": "96c180493c89eb387b92282ddf5628a94c3e2665f59f34da3a33020a5c253566",
+      "size": 287
+     },
+     {
+      "base_sha256": "abe4dd9e9a35c396f24cc247ee4620950050667ecda16916b8c886887c137afd",
+      "from": "20261220T0000Z",
+      "name": "serbia.areas.from-abe4dd9e9a35.patch",
+      "sha256": "52be04d5437620c04251688f7c8b534814704a3aa7462bee7c3352f33c52348b",
+      "size": 930
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "6d09a63e57761bd422e8f264f072600ba5a2a9c1c8dc20866cd047cfb7357fba",
+      "from": "20261220T2000Z",
+      "name": "serbia.1m.from-6d09a63e5776.patch",
+      "sha256": "786dd8d537d3213b1b05dbd55fa44420b17fb8559571af7c5292da9711f30eda",
+      "size": 1581181
+     },
+     {
+      "base_sha256": "39ecaf8c517b66947811801c616230ccebb64ce5d41b1812b973bc2b4fc35957",
+      "from": "20261220T0000Z",
+      "name": "serbia.1m.from-39ecaf8c517b.patch",
+      "sha256": "6ddb36a070d51bbbebaa38ca1d5a0127804d58a05b8af085e450189cd7b30986",
+      "size": 2891002
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "70ff481f07092e135d95a83421594d42354972df06f7ebda69a33549811332e3",
+      "from": "20261220T2000Z",
+      "name": "serbia.route.from-70ff481f0709.patch",
+      "sha256": "2b9d4e78f866d5e4165a26609ccada817a1ef063744897afb82183a0a556fa05",
+      "size": 30132
+     },
+     {
+      "base_sha256": "9ac7f7ac051444cb51cf756491205061e557c3c0f11eafd30f5869f70c7badca",
+      "from": "20261220T0000Z",
+      "name": "serbia.route.from-9ac7f7ac0514.patch",
+      "sha256": "adda50224fc994d537ad95a14bfeb9f64e1d401352e913bd0ecf0e1a3b93ead8",
+      "size": 62492
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "85d1c53c420c5dd03a5443d54d2b58942ee979f7adb9e1824d2da5b58a713337",
+      "from": "20261220T2000Z",
+      "name": "serbia.search.from-85d1c53c420c.patch",
+      "sha256": "6f412f6fdce5fa353a549a6bcf6cd6af4f8322ff235ab8d7f846ae591092d64e",
+      "size": 4424
+     },
+     {
+      "base_sha256": "fdc8425fe9097186836459a5d7be4760b087a249a36608409b706b0b05fcc7e2",
+      "from": "20261220T0000Z",
+      "name": "serbia.search.from-fdc8425fe909.patch",
+      "sha256": "ca7b7f077fb37529889b11a4de3a5c5805c107e338fbc4a9d0c37cc3a11dd2cd",
+      "size": 7505
+     }
+    ]
+   },
+   "region": "serbia",
+   "release": "data-2026-12-21-r50716237327",
+   "sequenceNumber": 125107,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-21T02:00:00Z"
+  }
+ ],
+ "day": "20261221",
+ "epoch": "4c2ab3184243780b",
+ "region": "serbia",
+ "schema": 1
+}
