@@ -6688,90 +6688,66 @@
         "source": "openstreetmap.fr-europe"
       },
       "head": {
-        "build": "20261221T0200Z",
-        "release": "data-2026-12-21-r50716237327",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-21T02:00:00Z",
-        "sequenceNumber": 125107,
-        "built": "2026-12-21T03:17:19Z",
+        "build": "20261221T0900Z",
+        "release": "patches-2026-12-21",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-21T09:00:00Z",
+        "sequenceNumber": 125114,
+        "built": "2026-12-21T10:09:05Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "e2ae5cf5142845b4",
         "epoch_started": "2026-12-11T23:23:32Z",
         "files": {
           "hxb": {
             "name": "kosovo.1m.hxb",
-            "size": 8351347,
-            "sha256": "6de9f9925192bb8e81240be30c19c5c988fd78c467ab845d8bd337f8db3943bc",
+            "size": 8351516,
+            "sha256": "56f4d3f242dec1c71b755c1bedbf19f497a615baa814509df31ffac5aea1be1e",
             "patches": [
               {
-                "name": "kosovo.1m.from-af071920da3f.patch",
-                "size": 32216,
-                "sha256": "0025b34514b3e58857f5fc268ba8b0122648c8b8d8cd5944aa871b70900f0285",
-                "base_sha256": "af071920da3feeb93dbea003aba89168f1f5917b5240704b83380a478d4cacfa"
-              },
-              {
-                "name": "kosovo.1m.from-fa7c2232fb6f.patch",
-                "size": 51751,
-                "sha256": "c944b43b7eaf9fc329d560b00161b8eab68154872d30bc6c63489dd4f12afe11",
-                "base_sha256": "fa7c2232fb6fd9069c91154e59ade013df12a11ec14467cee98326dd2dfaf1f1"
+                "name": "kosovo.20261221T0900Z.1m.from-6de9f9925192.patch",
+                "size": 45216,
+                "sha256": "90b14dfbc3f2ecf763b5e350519b549faac5cde69d67c13510fca10ba63f8489",
+                "base_sha256": "6de9f9925192bb8e81240be30c19c5c988fd78c467ab845d8bd337f8db3943bc"
               }
             ]
           },
           "route": {
             "name": "kosovo.route",
-            "size": 2863104,
-            "sha256": "d343c84be96edb9f6262e5dc2c6fbee0789c7dcdb8ebf354615d47344bedd6b6",
+            "size": 2863424,
+            "sha256": "9c6ab5c35bf1554e9c010501a037a63c49e7c6f364e918f77dcbaa389d92eb2a",
             "patches": [
               {
-                "name": "kosovo.route.from-87dc20a3da4c.patch",
-                "size": 3202,
-                "sha256": "13b92b7609448127b65859babf944d86db63046235e02cfd99eabe1b9c663e97",
-                "base_sha256": "87dc20a3da4cf55dc173972245eb83d4b178a7f6890346e7568f00107988f030"
-              },
-              {
-                "name": "kosovo.route.from-72a7c580d07f.patch",
-                "size": 3963,
-                "sha256": "44c48a4287ce9b5242bd0c6579d642a99860a9e98f47ce3a06456660eede5f28",
-                "base_sha256": "72a7c580d07f4f251bc408344f2bd98225740bdd404acd9017022b890fe77bfd"
+                "name": "kosovo.20261221T0900Z.route.from-d343c84be96e.patch",
+                "size": 14423,
+                "sha256": "592dcc304e96fe8b425d360f26577c5ab425ecb0272460d0b9de5a8159af2ffc",
+                "base_sha256": "d343c84be96edb9f6262e5dc2c6fbee0789c7dcdb8ebf354615d47344bedd6b6"
               }
             ]
           },
           "areas": {
             "name": "kosovo.areas",
             "size": 16426,
-            "sha256": "3facc41051108a6871972aa75b637bef3e88210615f560688ce36078ae759c8c",
+            "sha256": "8660719418c9d1ca03ca9c9f1db7203ff7c970f65604da70134c9165b9c95646",
             "patches": [
               {
-                "name": "kosovo.areas.from-284772f43d11.patch",
-                "size": 122,
-                "sha256": "028c2dda8ddfd695699ca444951a704aaffd32a2af2f67acb446f0079271490e",
-                "base_sha256": "284772f43d116f33829a328bdc2e3d837a53797d9ad191484caa60a9feaf46f1"
-              },
-              {
-                "name": "kosovo.areas.from-75eb76a7ebaf.patch",
+                "name": "kosovo.20261221T0900Z.areas.from-3facc4105110.patch",
                 "size": 125,
-                "sha256": "adfe03a60d4eb2316bab08b7021c9c0e9d5dbd77616221f703e56159f8dbd38e",
-                "base_sha256": "75eb76a7ebaff16e2263859e61c24f5d8413c0fa6db08e0f73248453fb9615b6"
+                "sha256": "1fa497b6eeba1380887e107a2f7fc79345c57a4fba5894b1faaf5e4ff5ed1e89",
+                "base_sha256": "3facc41051108a6871972aa75b637bef3e88210615f560688ce36078ae759c8c"
               }
             ]
           },
           "search": {
             "name": "kosovo.search",
             "size": 5745063,
-            "sha256": "01e1af1ad2f406fd53f5691d86cfde205606623b99e057478d2b284a22861713",
+            "sha256": "b07af3c06461489d22ebdd1a355da3b64c1f0945d9bd063bb5e1cc0b611a2b15",
             "patches": [
               {
-                "name": "kosovo.search.from-b1d35acfbeb1.patch",
-                "size": 613,
-                "sha256": "78d6cdcdb8f2702acfe8862e0492757bca59666fb6e598fcb7bfc4ec592fc4e6",
-                "base_sha256": "b1d35acfbeb1be72183969bed5db2ae71fb94ca86029ffe8eae9e3a356c09e42"
-              },
-              {
-                "name": "kosovo.search.from-f31cd71d49fd.patch",
-                "size": 613,
-                "sha256": "aa40ed9b2be8b767b4fb6ab62b9e6fa51b779acdb751a69628e90f1aad61a1bf",
-                "base_sha256": "f31cd71d49fd00369c9e163b555715044bb72dbc917cfea99d6a8cc2ee010496"
+                "name": "kosovo.20261221T0900Z.search.from-01e1af1ad2f4.patch",
+                "size": 656,
+                "sha256": "77f910cc5e38e73a19f09a80655ae30d9f43ea284d4add8cd971d202632d2c6b",
+                "base_sha256": "01e1af1ad2f406fd53f5691d86cfde205606623b99e057478d2b284a22861713"
               }
             ]
           }
@@ -6790,38 +6766,6 @@
             "20261219",
             "20261220",
             "20261221"
-          ]
-        },
-        "bundle": {
-          "name": "kosovo.tar.zst",
-          "size": 13658723,
-          "sha256": "cce5388ebb170032d604b5b23c7af8002dc945fcc6ac6edeafb17a6b47ab07ad",
-          "members": [
-            {
-              "name": "kosovo.1m.hxb",
-              "size": 8351347,
-              "sha256": "6de9f9925192bb8e81240be30c19c5c988fd78c467ab845d8bd337f8db3943bc"
-            },
-            {
-              "name": "kosovo.route",
-              "size": 2863104,
-              "sha256": "d343c84be96edb9f6262e5dc2c6fbee0789c7dcdb8ebf354615d47344bedd6b6"
-            },
-            {
-              "name": "kosovo.areas",
-              "size": 16426,
-              "sha256": "3facc41051108a6871972aa75b637bef3e88210615f560688ce36078ae759c8c"
-            },
-            {
-              "name": "kosovo.search",
-              "size": 5745063,
-              "sha256": "01e1af1ad2f406fd53f5691d86cfde205606623b99e057478d2b284a22861713"
-            },
-            {
-              "name": "kosovo.coverage.geojson",
-              "size": 47999,
-              "sha256": "88c7ac8667418c2cd65fd66f1e9900a759ccee1126e79e8997d73f8889d1a60a"
-            }
           ]
         }
       }
@@ -12704,6 +12648,6 @@
       }
     }
   },
-  "updated": "2026-12-21T10:09:07Z",
+  "updated": "2026-12-21T10:09:15Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
