@@ -4489,66 +4489,90 @@
         "source": "openstreetmap.fr"
       },
       "head": {
-        "build": "20261222T0900Z",
+        "build": "20261222T1600Z",
         "release": "patches-2026-12-22",
         "full": false,
         "level": 0,
-        "timestamp": "2026-12-22T09:00:00Z",
-        "sequenceNumber": 125138,
-        "built": "2026-12-22T09:35:10Z",
+        "timestamp": "2026-12-22T16:00:00Z",
+        "sequenceNumber": 125145,
+        "built": "2026-12-22T17:31:31Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "43ec1b42c7b64e59",
         "epoch_started": "2026-12-11T23:56:23Z",
         "files": {
           "hxb": {
             "name": "germany.1m.hxb",
-            "size": 1297370934,
-            "sha256": "0e4ad05a8dcdf7d21b0ca71d5e887da1f3e421042ac1bd572ea8128794f32a30",
-            "logical_sha256": "b6b0bc3516c646b52aefb5573be930697000b3faba77dd8b1c97c2d2acd3438b",
+            "size": 1297642456,
+            "sha256": "8f422b00bb8b541f44b84c0b63916677a1c4027bac1a5e7c8088fcc7e4282e98",
+            "logical_sha256": "46cd210badec93c331a6f345be2a218065af1c9353c7c3f335bbe04f113ae13b",
             "patches": [
               {
-                "name": "germany.20261222T0900Z.1m.from-cb7e71e89d69.patch",
-                "size": 12693445,
-                "sha256": "0f18d6158c15ba174a14ef92231b0c287a460f8356bdcac5c80713b9a50a4393",
+                "name": "germany.20261222T1600Z.1m.from-0e4ad05a8dcd.patch",
+                "size": 37967792,
+                "sha256": "efee38f0bdc1e3b968dc50ab0b51868ce5b9f1f809b1d491117804a95b548e39",
+                "base_sha256": "0e4ad05a8dcdf7d21b0ca71d5e887da1f3e421042ac1bd572ea8128794f32a30"
+              },
+              {
+                "name": "germany.20261222T1600Z.1m.from-cb7e71e89d69.patch",
+                "size": 48215189,
+                "sha256": "5955f1af8d0e6d54a560225fa888d3919626b075e52d18fb09a6117d29c5b2b7",
                 "base_sha256": "cb7e71e89d69e4e1b675bfc971dccd472a0ef3883623a3667c0f48a28150a387"
               }
             ]
           },
           "route": {
             "name": "germany.route",
-            "size": 594748040,
-            "sha256": "4063d740fc44ecfa687ba8f28eb764ced2dc55fa71da9216071edb75daab45ab",
+            "size": 592922456,
+            "sha256": "2e0a62f5caa1d462499d800ccf07e0674e2f409db401663cbc3fabdc8c316039",
             "patches": [
               {
-                "name": "germany.20261222T0900Z.route.from-ca9c72c9e8d8.patch",
-                "size": 1430463,
-                "sha256": "d04c08752e8b02c285f83f6594831ae2d0f277c641da1f28c2d4dabbb1c915ae",
+                "name": "germany.20261222T1600Z.route.from-4063d740fc44.patch",
+                "size": 10456272,
+                "sha256": "6a03f249b94a8e250f01b009218f1512051852681f338141df246cfaecba6c08",
+                "base_sha256": "4063d740fc44ecfa687ba8f28eb764ced2dc55fa71da9216071edb75daab45ab"
+              },
+              {
+                "name": "germany.20261222T1600Z.route.from-ca9c72c9e8d8.patch",
+                "size": 8163058,
+                "sha256": "e405a9d73a1a12c8c7ea81d03820d2eac8b3b36770521073016ec81e4d0d3569",
                 "base_sha256": "ca9c72c9e8d8b4d623374084ed3359336efef6c41dffd09536e737f6561f63f6"
               }
             ]
           },
           "areas": {
             "name": "germany.areas",
-            "size": 3122072,
-            "sha256": "e0d5b9f15d8b94f821d479c09991244bf9d682e7f51dfe4976434854184440bb",
+            "size": 3122075,
+            "sha256": "db7b92ad2702bc4856bf1b4dc0a35efb0e64f52707854195c27380377b7ef4c3",
             "patches": [
               {
-                "name": "germany.20261222T0900Z.areas.from-013ecfe3ddb2.patch",
-                "size": 30088,
-                "sha256": "3f5769fdc843c0a8c2ef0dd7a382ab55dc4cb658891167e2881ea289a272969e",
+                "name": "germany.20261222T1600Z.areas.from-e0d5b9f15d8b.patch",
+                "size": 67440,
+                "sha256": "d90f70943d4d36dcd724fd85f49fc38ee25797adc6962a8f547019adb97e1a9d",
+                "base_sha256": "e0d5b9f15d8b94f821d479c09991244bf9d682e7f51dfe4976434854184440bb"
+              },
+              {
+                "name": "germany.20261222T1600Z.areas.from-013ecfe3ddb2.patch",
+                "size": 68930,
+                "sha256": "a9d1846c93ad40483c6ec3eaedfba20dec530a771b5d8687bb8390b5a05f48ca",
                 "base_sha256": "013ecfe3ddb2ab99b9ed0858513db1724d2c9daa5c5cb1762395cf501a99f529"
               }
             ]
           },
           "search": {
             "name": "germany.search",
-            "size": 484961701,
-            "sha256": "df10c4b1c789de3b3bdf47dcb1ecbcd890fe2c246046d9544a0593b93d8bf5d6",
+            "size": 484984187,
+            "sha256": "edeebc989d8e95415440cc598cc6f0f89d82276295659d5dc5958f435005ce9f",
             "patches": [
               {
-                "name": "germany.20261222T0900Z.search.from-4a0d41115f89.patch",
-                "size": 12798,
-                "sha256": "db8e944d4ff1a1ea032c7f9f75e339301705ef174821af0acd30d6d2299d8212",
+                "name": "germany.20261222T1600Z.search.from-df10c4b1c789.patch",
+                "size": 47501,
+                "sha256": "8bb1c3a9318f829b20d831145ab9522e1684b822dbc01464a361c634e751d411",
+                "base_sha256": "df10c4b1c789de3b3bdf47dcb1ecbcd890fe2c246046d9544a0593b93d8bf5d6"
+              },
+              {
+                "name": "germany.20261222T1600Z.search.from-4a0d41115f89.patch",
+                "size": 59200,
+                "sha256": "e2b0c7ae8946d14400ce1e133a38a6cd4b882418fc8ada9746ec4b0bdbf8bac7",
                 "base_sha256": "4a0d41115f89e1acd436bdbaa8952a9e49ea6b20e76ac7630538f9636d50c30c"
               }
             ]
@@ -13239,6 +13263,6 @@
       }
     }
   },
-  "updated": "2026-12-22T17:24:21Z",
+  "updated": "2026-12-22T17:37:54Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
