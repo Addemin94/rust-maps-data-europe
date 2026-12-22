@@ -207,6 +207,87 @@
    "sequenceNumber": 125138,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-22T09:00:00Z"
+  },
+  {
+   "build": "20261222T1600Z",
+   "built": "2026-12-22T17:23:25Z",
+   "epoch": "3e1039fef17755a5",
+   "epoch_started": "2026-12-11T23:03:17Z",
+   "files": {
+    "areas": {
+     "name": "andorra.areas",
+     "sha256": "45dcbb9f5ca5e8c63d5ab2156cfb0760ce3f18494bcfc43fa77d3d16c36168bb",
+     "size": 1289
+    },
+    "hxb": {
+     "logical_sha256": "1e3f512c975356ba8a9463510c4a39ab1213057a540ea0979d96c8cff867ab1d",
+     "name": "andorra.1m.hxb",
+     "sha256": "7a0b6fcda8429760d8a433826972d8e2fc75409df1bc11bd35f5a73845e871d7",
+     "size": 1162498
+    },
+    "route": {
+     "name": "andorra.route",
+     "sha256": "0bf1da69d7e0a9a5660dac4c21e9ccbdde582b2a50387431a3755afd5f6146c6",
+     "size": 208472
+    },
+    "search": {
+     "name": "andorra.search",
+     "sha256": "fae410d2984f0ca2d8f1ce84594258b0030413dd2f86ae50f43aa3b5f86b3d1f",
+     "size": 259146
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "45dcbb9f5ca5e8c63d5ab2156cfb0760ce3f18494bcfc43fa77d3d16c36168bb",
+      "from": "20261222T0200Z",
+      "name": "andorra.20261222T1600Z.areas.from-45dcbb9f5ca5.patch",
+      "sha256": "7e83094b8f7a4d973269d86f0d09194efdd813dcc577909af9867d70f025064a",
+      "size": 107
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "7a0b6fcda8429760d8a433826972d8e2fc75409df1bc11bd35f5a73845e871d7",
+      "from": "20261222T0200Z",
+      "name": "andorra.20261222T1600Z.1m.from-7a0b6fcda842.patch",
+      "sha256": "1c86c16e0efb1dab552b45c7556683b98ea46442455114fe384f2371f51261ae",
+      "size": 1002
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "5784c996efd9af2894a428bb333cebcbdd1cc4dfb43f8921fefae396094c765c",
+      "from": "20261222T0900Z",
+      "name": "andorra.20261222T1600Z.route.from-5784c996efd9.patch",
+      "sha256": "81e2edd3fb69e3ec4461e332331078fb7d8a5b17501849055576044d7906f502",
+      "size": 1658
+     },
+     {
+      "base_sha256": "675d084e9c13788db6dadf54262e38160d086f1a3ef613b5cb06cb46578b792b",
+      "from": "20261222T0200Z",
+      "name": "andorra.20261222T1600Z.route.from-675d084e9c13.patch",
+      "sha256": "9325a91e93e852c0d6b5501f3e46b8eeaf35a9f240e9d729404d987f979c371c",
+      "size": 1658
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "776ae17dd643788892276f41cd8285dd4db99fc689bcc3a94d67f6bbc5163ed2",
+      "from": "20261222T0200Z",
+      "name": "andorra.20261222T1600Z.search.from-776ae17dd643.patch",
+      "sha256": "decd9e24a12361fc199977da32475f10a8037b411bf60de6f5e0b2a47cf8db1c",
+      "size": 705
+     }
+    ]
+   },
+   "region": "andorra",
+   "release": "patches-2026-12-22",
+   "sequenceNumber": 125145,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T16:00:00Z"
   }
  ],
  "day": "20261222",
