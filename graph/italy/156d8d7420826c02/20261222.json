@@ -133,6 +133,80 @@
    "sequenceNumber": 125131,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-22T02:00:00Z"
+  },
+  {
+   "build": "20261222T0900Z",
+   "built": "2026-12-22T09:16:51Z",
+   "epoch": "156d8d7420826c02",
+   "epoch_started": "2026-12-11T23:28:27Z",
+   "files": {
+    "areas": {
+     "name": "italy.areas",
+     "sha256": "c15999a4509d843151113188715fbff1c6cbd48cd1623fb8f6d08ca70e01a439",
+     "size": 651181
+    },
+    "hxb": {
+     "logical_sha256": "b30254757be1638f8415c27c196734206b0d67bc410b629e0d4064f7378e7b4b",
+     "name": "italy.1m.hxb",
+     "sha256": "182877b9cc45c9c92db4cde8617e45fb26d54f9a75198d6d2ad69b5acfaf045c",
+     "size": 579458243
+    },
+    "route": {
+     "name": "italy.route",
+     "sha256": "fb717ed23a8a0b123d46f508763a2a2bfd500f1f4ba8b65217c5263dc7855c72",
+     "size": 223667808
+    },
+    "search": {
+     "name": "italy.search",
+     "sha256": "e6ce6fa100c4be01c856e9c611f2db44cd638f063b4241d154e77cd681227db5",
+     "size": 192959669
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "6f048c8e67a2403a418670aed63b9a4af9df6553574526a6aa996bf8189b072b",
+      "from": "20261222T0200Z",
+      "name": "italy.20261222T0900Z.areas.from-6f048c8e67a2.patch",
+      "sha256": "d7e76c560a5a9c5383d92e92266d2b80db13c030d3e5b5a347b74d7837efd17f",
+      "size": 741
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "272fafad10d554489da337ac05e0b12d057d0e22963f3d52ee11a8e6a53bdf1b",
+      "from": "20261222T0200Z",
+      "name": "italy.20261222T0900Z.1m.from-272fafad10d5.patch",
+      "sha256": "9664d0aa588475386c93f8f422eb2a1f834e62cd3796d9b337f89abd7120bd66",
+      "size": 2399048
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "780fdb8bf6dd7a79ec4db351d8f5ef5fcc42f754a4d5f7aa99614fcbdb46d204",
+      "from": "20261222T0200Z",
+      "name": "italy.20261222T0900Z.route.from-780fdb8bf6dd.patch",
+      "sha256": "f9c69d3ca801a2fd9571bcf6b32d0bee2743ac81b7c342ba06e66c95bf8e3407",
+      "size": 1149296
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "c606e29cee2187e863b449dfaa00444cbbec1a9ba0f52df04074904e01eaac0b",
+      "from": "20261222T0200Z",
+      "name": "italy.20261222T0900Z.search.from-c606e29cee21.patch",
+      "sha256": "e9c812be267eeccd6b60bd05a85e602186c34a2194a92e82b898addb5a534a18",
+      "size": 5657
+     }
+    ]
+   },
+   "region": "italy",
+   "release": "patches-2026-12-22",
+   "sequenceNumber": 125138,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T09:00:00Z"
   }
  ],
  "day": "20261222",
