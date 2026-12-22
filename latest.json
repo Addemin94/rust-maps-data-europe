@@ -11045,91 +11045,67 @@
         "source": "openstreetmap.fr"
       },
       "head": {
-        "build": "20261222T0200Z",
-        "release": "data-2026-12-22-r50951739678",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-22T02:00:00Z",
-        "sequenceNumber": 125131,
-        "built": "2026-12-22T02:20:22Z",
+        "build": "20261222T0900Z",
+        "release": "patches-2026-12-22",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-22T09:00:00Z",
+        "sequenceNumber": 125138,
+        "built": "2026-12-22T09:14:20Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "fe0701631713f975",
         "epoch_started": "2026-12-11T23:38:35Z",
         "files": {
           "hxb": {
             "name": "norway.1m.hxb",
-            "size": 298690451,
-            "sha256": "7bdfc35d51013cf4f4fcec2f14beacc10b9919dec07726b4d633ec8193426704",
-            "logical_sha256": "8d718b0a400676beed75a0f85db35bd70659cab106c2f38306586db28f1bbea0",
+            "size": 298694773,
+            "sha256": "8aa116a73a8eb82c21c5eef80d93c68b6f3930ed653d99b8f38f3428cf1b69e6",
+            "logical_sha256": "3c1c3cbf0f26a201f1cd8ee87eeea39d1517a70e8cc45c5321c6dd25589506c9",
             "patches": [
               {
-                "name": "norway.1m.from-55d5174ba239.patch",
-                "size": 809267,
-                "sha256": "921d4489161f8c905583ac5e0f65442d08c575ea461e24025f4057004897a028",
-                "base_sha256": "55d5174ba239f63672ea6b7a4a9dc0d8e31563d7def5d2e6435af8f6cfaec4ab"
-              },
-              {
-                "name": "norway.1m.from-9c413d6a1ad5.patch",
-                "size": 4344532,
-                "sha256": "5b21dadef8affed09f46736e96d842858f430b77f6cf16a345f3f9f579cef483",
-                "base_sha256": "9c413d6a1ad5000393b8ec072c122164894ed1ffc12c68c765369bf0ae1a7452"
+                "name": "norway.20261222T0900Z.1m.from-7bdfc35d5101.patch",
+                "size": 1512459,
+                "sha256": "d325480c830cefdc198d1a2287be84b5468d2bb1dea56861ce7fcc1e35c40a73",
+                "base_sha256": "7bdfc35d51013cf4f4fcec2f14beacc10b9919dec07726b4d633ec8193426704"
               }
             ]
           },
           "route": {
             "name": "norway.route",
-            "size": 55567712,
-            "sha256": "3dafdc5cd254a7d6178ac8ba8ff4bd59d947be3fcb46f21616febbce5e55a349",
+            "size": 55567840,
+            "sha256": "583a1271c4edf4566c0c0d621871341e4e4131b3f8fc653993ec264073351898",
             "patches": [
               {
-                "name": "norway.route.from-2433c48a127a.patch",
-                "size": 12272,
-                "sha256": "a982351ef162b73d3fc7ab627762e24e184db2d472bdb897b7227b851c65b0f5",
-                "base_sha256": "2433c48a127ac1e30622d68a07a705deae63089d02c8c03a2b834c03e89fb695"
-              },
-              {
-                "name": "norway.route.from-5522ddb9b371.patch",
-                "size": 104016,
-                "sha256": "c051603d620f7de3b0584adb0298076bff5dbae8fe55deeb51657b02b0ed3640",
-                "base_sha256": "5522ddb9b371a5ae88ac7bcb186a7c375f7a50841e251ffa4ca89148b436a688"
+                "name": "norway.20261222T0900Z.route.from-3dafdc5cd254.patch",
+                "size": 18721,
+                "sha256": "aa07685127c459de1344df5e3f9ad6fb6ad90dd567741f621893a443824d40ca",
+                "base_sha256": "3dafdc5cd254a7d6178ac8ba8ff4bd59d947be3fcb46f21616febbce5e55a349"
               }
             ]
           },
           "areas": {
             "name": "norway.areas",
             "size": 38562,
-            "sha256": "91828b7b8a72205e363c07d72bdb5ae82a2e05ba03d719a1bdac182aa6939634",
+            "sha256": "e19720372c7f8526861bf0fce64c4c5cba4c3ad044a36cc014dd6f7219eff3ac",
             "patches": [
               {
-                "name": "norway.areas.from-509f577bd8df.patch",
-                "size": 125,
-                "sha256": "82c875905e640a2939f3656aac8827eb443daa1f9224f05599281deebdfee50a",
-                "base_sha256": "509f577bd8df70806896bc27cd0686f0d9ce0658eb5ce6c3b2e4a47a7355e0be"
-              },
-              {
-                "name": "norway.areas.from-666b65c2019a.patch",
-                "size": 385,
-                "sha256": "223b19b29d43cb4142650f838638a23eb415e0651504af0c726a702eff27d688",
-                "base_sha256": "666b65c2019ae96cba149330651f2aeca686c33d2ffc3be95bc9a0b6b4d3d2fc"
+                "name": "norway.20261222T0900Z.areas.from-91828b7b8a72.patch",
+                "size": 164,
+                "sha256": "33796376fb888fc9b577723fb76f52c4a06d47f075a597572a832c83984acc6c",
+                "base_sha256": "91828b7b8a72205e363c07d72bdb5ae82a2e05ba03d719a1bdac182aa6939634"
               }
             ]
           },
           "search": {
             "name": "norway.search",
-            "size": 68474550,
-            "sha256": "2d438533e11e0282930b6223dcb83931c047514550500db57711b78c82d62fb4",
+            "size": 68475041,
+            "sha256": "d96b0541e7c305f8ad79349b6cb0f1320ff96c3518415bb3dbed48c31c4ef666",
             "patches": [
               {
-                "name": "norway.search.from-d355153f6a46.patch",
-                "size": 844,
-                "sha256": "31ee0fec0e1f40be4971b899d59f2c7ecd29fc161e7f49fe8ce9ca570ce038e5",
-                "base_sha256": "d355153f6a460ecbe47cb9a9156e38bf8041c17669073aef9fb81d870394b61e"
-              },
-              {
-                "name": "norway.search.from-479d7d84f55f.patch",
-                "size": 5640,
-                "sha256": "b7839f565fe8ce5c6c4e4a6badabee95b46454a48f53b0adeb4dea9595107de0",
-                "base_sha256": "479d7d84f55fed87133acab1d47b688027f74cea70cd8714215b928b6ca0da29"
+                "name": "norway.20261222T0900Z.search.from-2d438533e11e.patch",
+                "size": 1607,
+                "sha256": "23191f3a2cd482967088b9d35e42f12fc98bcd62d7a087457a96d0123256c972",
+                "base_sha256": "2d438533e11e0282930b6223dcb83931c047514550500db57711b78c82d62fb4"
               }
             ]
           }
@@ -11149,38 +11125,6 @@
             "20261220",
             "20261221",
             "20261222"
-          ]
-        },
-        "bundle": {
-          "name": "norway.tar.zst",
-          "size": 372006156,
-          "sha256": "387b3bc486379c1574a1c28b5305e216ef2fe1e66a7336694c2d5b67f799165d",
-          "members": [
-            {
-              "name": "norway.1m.hxb",
-              "size": 298690451,
-              "sha256": "7bdfc35d51013cf4f4fcec2f14beacc10b9919dec07726b4d633ec8193426704"
-            },
-            {
-              "name": "norway.route",
-              "size": 55567712,
-              "sha256": "3dafdc5cd254a7d6178ac8ba8ff4bd59d947be3fcb46f21616febbce5e55a349"
-            },
-            {
-              "name": "norway.areas",
-              "size": 38562,
-              "sha256": "91828b7b8a72205e363c07d72bdb5ae82a2e05ba03d719a1bdac182aa6939634"
-            },
-            {
-              "name": "norway.search",
-              "size": 68474550,
-              "sha256": "2d438533e11e0282930b6223dcb83931c047514550500db57711b78c82d62fb4"
-            },
-            {
-              "name": "norway.coverage.geojson",
-              "size": 5791,
-              "sha256": "9c6c779e3da64a275ad4b98ba2060643cf3af4269f879dc088b40c336e79f98b"
-            }
           ]
         }
       }
@@ -14843,6 +14787,6 @@
       }
     }
   },
-  "updated": "2026-12-22T03:01:21Z",
+  "updated": "2026-12-22T09:14:39Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
