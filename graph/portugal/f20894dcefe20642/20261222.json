@@ -133,6 +133,80 @@
    "sequenceNumber": 125131,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-22T02:00:00Z"
+  },
+  {
+   "build": "20261222T0900Z",
+   "built": "2026-12-22T09:23:58Z",
+   "epoch": "f20894dcefe20642",
+   "epoch_started": "2026-12-11T23:36:55Z",
+   "files": {
+    "areas": {
+     "name": "portugal.areas",
+     "sha256": "131f6180797437f27f0538f589a91a2ae4ff4e8c05c1b55418a80bc33797461c",
+     "size": 256756
+    },
+    "hxb": {
+     "logical_sha256": "db93d42867fdfbfe91e5a62895415f1f0bdd065fb7e77f471a59e6f3f5daeabe",
+     "name": "portugal.1m.hxb",
+     "sha256": "d1e4affe16b48228eba740561d33ed6d57d277688217968bbf7dbf81acc6cf39",
+     "size": 116097358
+    },
+    "route": {
+     "name": "portugal.route",
+     "sha256": "f60a09e319c9017760d425929d1dcdc3e9d2888c90c8225c648e74d395d5d594",
+     "size": 52595800
+    },
+    "search": {
+     "name": "portugal.search",
+     "sha256": "38bc3b59736c290337edff434a77a01e58b37a586bc2c84d158a1539171acd06",
+     "size": 48089120
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "94457212d79725b442e427848f6618fc623eaa1c16fa5e88fda901c296eb9bd2",
+      "from": "20261222T0200Z",
+      "name": "portugal.20261222T0900Z.areas.from-94457212d797.patch",
+      "sha256": "4db067405d29e74f1be1e016239f92fd1d8844b88cd4cee156f7beeb08837fd0",
+      "size": 168
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "c18ad009bbfa7d1b1e08e39fee503e76f3ac094f5ac817b8f87e48a83c0071a7",
+      "from": "20261222T0200Z",
+      "name": "portugal.20261222T0900Z.1m.from-c18ad009bbfa.patch",
+      "sha256": "f690b79b93e247e02a0de3268c3c9c53eb5ca8f1f05135fba44bb6ad25765c04",
+      "size": 269934
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "d74ffd68670a669b3cb952447cc68c720b9e564661f2f22196ad4d36330ec78a",
+      "from": "20261222T0200Z",
+      "name": "portugal.20261222T0900Z.route.from-d74ffd68670a.patch",
+      "sha256": "ea47b1775bbe2a12ca94902ae05340a41ca1ae3f319606e26893057975f1a24b",
+      "size": 7184
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "3bdebf4f2cc48d8783183555942b59db71b9e75bdb63012a387ffdbec5b14cbd",
+      "from": "20261222T0200Z",
+      "name": "portugal.20261222T0900Z.search.from-3bdebf4f2cc4.patch",
+      "sha256": "e4784ab8c778bd485d6021a2948b7802480668a4c3240fa00172923be1976984",
+      "size": 695
+     }
+    ]
+   },
+   "region": "portugal",
+   "release": "patches-2026-12-22",
+   "sequenceNumber": 125138,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T09:00:00Z"
   }
  ],
  "day": "20261222",
