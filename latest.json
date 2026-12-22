@@ -8045,91 +8045,67 @@
         "source": "openstreetmap.fr-europe"
       },
       "head": {
-        "build": "20261222T0200Z",
-        "release": "data-2026-12-22-r50951739678",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-22T02:00:00Z",
-        "sequenceNumber": 125131,
-        "built": "2026-12-22T02:41:04Z",
+        "build": "20261222T0900Z",
+        "release": "patches-2026-12-22",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-22T09:00:00Z",
+        "sequenceNumber": 125138,
+        "built": "2026-12-22T09:26:58Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "10338ab4b2f62b11",
         "epoch_started": "2026-12-11T23:27:03Z",
         "files": {
           "hxb": {
             "name": "lithuania.1m.hxb",
-            "size": 55172010,
-            "sha256": "c639b80784e09dd221565788831b4ef85007b3d684125062cbf4c92ff74f94ae",
-            "logical_sha256": "008aa7f06d7147667c7d0834871da8bdf4879eaf89d82e51f2ce0ca5e442641f",
+            "size": 55174892,
+            "sha256": "5561041b2efe3d38adc2af9fde37f5e5fad34ed3db045ac24f238429b77b56bc",
+            "logical_sha256": "28dced8f8747a2e3da83c1abf37c1e31025e89fcbfc27c7f4b56850a60d5a7dc",
             "patches": [
               {
-                "name": "lithuania.1m.from-eccaa24ace5d.patch",
-                "size": 186836,
-                "sha256": "bb7a602ccb15392bf4a95a95e9917c03ea401b01b79fb80fa5475ed696c759bd",
-                "base_sha256": "eccaa24ace5d50480524ed62956d31107e6efd2ac09b0313cc39442a8787a59e"
-              },
-              {
-                "name": "lithuania.1m.from-b29d7f0f78fb.patch",
-                "size": 1085208,
-                "sha256": "6f98d7a4b0ffa7187c257780003a498146d80ff6d53c2a7eb4e3740b13287220",
-                "base_sha256": "b29d7f0f78fb5c8ddd80af728f8b6a46238d1687d5e5c84bc7e8dedbd45d00a6"
+                "name": "lithuania.20261222T0900Z.1m.from-c639b80784e0.patch",
+                "size": 231101,
+                "sha256": "3db0ba38306ab74e6e2c497413325ebb77f435dc0f7bd8ca7b443584900f53d1",
+                "base_sha256": "c639b80784e09dd221565788831b4ef85007b3d684125062cbf4c92ff74f94ae"
               }
             ]
           },
           "route": {
             "name": "lithuania.route",
-            "size": 16835064,
-            "sha256": "16cf9e3eff8bda938a5e3786ebbd8f8f88fd0f6e8f91d4025fe3283940f45f24",
+            "size": 16835832,
+            "sha256": "263dffdf33ba99d96e9e8457f2e9d3fa39664c40ff840600aa127f8e76245257",
             "patches": [
               {
-                "name": "lithuania.route.from-2512feb12e78.patch",
-                "size": 2995,
-                "sha256": "d9d3ee9d154c2a359adabf2e6cf4e945fb46732083fa0ed388e5b8809662d541",
-                "base_sha256": "2512feb12e786d2a9c79e0875e7941d7edcd49e0bbc48caf9d77620ed970c58e"
-              },
-              {
-                "name": "lithuania.route.from-aa690cbff485.patch",
-                "size": 41561,
-                "sha256": "9863157dc04a2541743c6d4219f78ad8f0fe0e922f289eb8a8990f398bdd1b73",
-                "base_sha256": "aa690cbff48518fea691f3bfb6dba19e4bd3230a7f1c68c370c2302bd66372a0"
+                "name": "lithuania.20261222T0900Z.route.from-16cf9e3eff8b.patch",
+                "size": 42694,
+                "sha256": "4730f2ec47d5c0d9639065b4a6673cafe227f3dedb38a751e9d4dda688af718f",
+                "base_sha256": "16cf9e3eff8bda938a5e3786ebbd8f8f88fd0f6e8f91d4025fe3283940f45f24"
               }
             ]
           },
           "areas": {
             "name": "lithuania.areas",
             "size": 298217,
-            "sha256": "29d99641eeb11042a9b40b8e6254ea31b6c856cc381bf29a316fdd003a2aad11",
+            "sha256": "2e9a205c566f3b4f3173cb9a58e28620478031fc184054a61ef82af6918cd407",
             "patches": [
               {
-                "name": "lithuania.areas.from-bb5e85af88b2.patch",
-                "size": 159,
-                "sha256": "e103e5e8ede86b361a55d7b9d6f6debff7eacc1b55a8bcda285cda767d1834db",
-                "base_sha256": "bb5e85af88b267b1c46f3e2ca10c80584ed1b184e75f29c5e3927502ad31d9e2"
-              },
-              {
-                "name": "lithuania.areas.from-156fb7b3e3de.patch",
-                "size": 5747,
-                "sha256": "5107833ebd8bfa1aae0690c7497e69d8c7f366c4ed350616fd2e4947d753dc12",
-                "base_sha256": "156fb7b3e3de5db06ba3f8cf333e346503729b33b4022daec358b0de7f19ea21"
+                "name": "lithuania.20261222T0900Z.areas.from-29d99641eeb1.patch",
+                "size": 5459,
+                "sha256": "8bee33db39a459534555ad2759fa13bf9c999315ecf8918546650823df015280",
+                "base_sha256": "29d99641eeb11042a9b40b8e6254ea31b6c856cc381bf29a316fdd003a2aad11"
               }
             ]
           },
           "search": {
             "name": "lithuania.search",
-            "size": 22150413,
-            "sha256": "c866aef474bb8ebf78a584778182914e397794ad382abe291803489006f333a1",
+            "size": 22150421,
+            "sha256": "6c6f62262bac8d7ce1e85a03d6fbb25792ef476430c3020f6987053c7cceb47e",
             "patches": [
               {
-                "name": "lithuania.search.from-73bed9499cbe.patch",
-                "size": 709,
-                "sha256": "e2ce50f09e818ac45b71f1cce74f37c83af34212e57ca3eb070599a470474ffd",
-                "base_sha256": "73bed9499cbef1db235668d0fa7869c042cf92caa78e69511a81990935bb1fdb"
-              },
-              {
-                "name": "lithuania.search.from-2c64e7f38c77.patch",
-                "size": 6791,
-                "sha256": "ea137b3a811746b8890926e8bdbe6ff61da5e44353ccdfc5aabe6c7a0a6696dc",
-                "base_sha256": "2c64e7f38c7724bbb1b6360790c8b7a05b3b6bd0b57b203d55bb4b6fda909442"
+                "name": "lithuania.20261222T0900Z.search.from-c866aef474bb.patch",
+                "size": 813,
+                "sha256": "35c3a34275c36b5799d6cd252a072dedf61a5fac53ad56b2034b2e64de73e72a",
+                "base_sha256": "c866aef474bb8ebf78a584778182914e397794ad382abe291803489006f333a1"
               }
             ]
           }
@@ -8149,38 +8125,6 @@
             "20261220",
             "20261221",
             "20261222"
-          ]
-        },
-        "bundle": {
-          "name": "lithuania.tar.zst",
-          "size": 80185798,
-          "sha256": "b7209e6b3e30eabc6bac98d19c79bbe8775d7949665044a5bed152bb2d403226",
-          "members": [
-            {
-              "name": "lithuania.1m.hxb",
-              "size": 55172010,
-              "sha256": "c639b80784e09dd221565788831b4ef85007b3d684125062cbf4c92ff74f94ae"
-            },
-            {
-              "name": "lithuania.route",
-              "size": 16835064,
-              "sha256": "16cf9e3eff8bda938a5e3786ebbd8f8f88fd0f6e8f91d4025fe3283940f45f24"
-            },
-            {
-              "name": "lithuania.areas",
-              "size": 298217,
-              "sha256": "29d99641eeb11042a9b40b8e6254ea31b6c856cc381bf29a316fdd003a2aad11"
-            },
-            {
-              "name": "lithuania.search",
-              "size": 22150413,
-              "sha256": "c866aef474bb8ebf78a584778182914e397794ad382abe291803489006f333a1"
-            },
-            {
-              "name": "lithuania.coverage.geojson",
-              "size": 47976,
-              "sha256": "4125a85f1584772cdcb8fa55e0a7f3a376e01ce3d15333b6b33f22782de185a8"
-            }
           ]
         }
       }
@@ -13499,6 +13443,6 @@
       }
     }
   },
-  "updated": "2026-12-22T09:26:42Z",
+  "updated": "2026-12-22T09:27:10Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
