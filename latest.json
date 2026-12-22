@@ -10740,91 +10740,67 @@
         "source": "openstreetmap.fr"
       },
       "head": {
-        "build": "20261222T0200Z",
-        "release": "data-2026-12-22-r50951739678",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-22T02:00:00Z",
-        "sequenceNumber": 125131,
-        "built": "2026-12-22T02:22:27Z",
+        "build": "20261222T0900Z",
+        "release": "patches-2026-12-22",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-22T09:00:00Z",
+        "sequenceNumber": 125138,
+        "built": "2026-12-22T09:14:13Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "2773d420a4297503",
         "epoch_started": "2026-12-11T23:38:27Z",
         "files": {
           "hxb": {
             "name": "netherlands.1m.hxb",
-            "size": 380869949,
-            "sha256": "1a5f05345787dc3670dd5afd2c427154845144fab5c509bb85e55706357ff3f4",
-            "logical_sha256": "00313d1c5c37f3d27efafab61dde41cc57d3c1e13ebe36a0491515db5f65cd42",
+            "size": 380905923,
+            "sha256": "156b7740a8af8ee2877dfb05a20195afa7210250ba2cf20ae35d1996d28151bd",
+            "logical_sha256": "3610da5683b98baa0be01d4c61820b30736eb99e62fce294a23d98c18d28eaa8",
             "patches": [
               {
-                "name": "netherlands.1m.from-465f5badb344.patch",
-                "size": 7145352,
-                "sha256": "dcdac06c15cb532521fe6383a41970a571ba1382a5b422498ece238171679e45",
-                "base_sha256": "465f5badb3446572ad7bf831ae027f9cea10884a9ccebd01d025d902c4eec948"
-              },
-              {
-                "name": "netherlands.1m.from-7ceebb8cd48d.patch",
-                "size": 21533007,
-                "sha256": "0cf3844ab9b972fcbe62e4f4898dc20f7df7ccb05d8363377b9d531df853fee1",
-                "base_sha256": "7ceebb8cd48da339e1877b2161e95f0fc5498665d6753a7a35ca307ceca2ddae"
+                "name": "netherlands.20261222T0900Z.1m.from-1a5f05345787.patch",
+                "size": 1771571,
+                "sha256": "d2be3cb1ca4e4b61f43afce536be9d14cd4513793896f5543e1ad5fc624086d3",
+                "base_sha256": "1a5f05345787dc3670dd5afd2c427154845144fab5c509bb85e55706357ff3f4"
               }
             ]
           },
           "route": {
             "name": "netherlands.route",
-            "size": 94929824,
-            "sha256": "697de11874744f31a99a5cd6d820a741f920dc3f39bac66584d0b99011491286",
+            "size": 94930848,
+            "sha256": "6842c58dc6b5fbf3685245372acbe08a72b466e878183530df1c6cf99473e42d",
             "patches": [
               {
-                "name": "netherlands.route.from-1f2dc513f0fb.patch",
-                "size": 166467,
-                "sha256": "7aaf9abc11652f27ab6ad38b6e9f7a56c89857c2fbea1fb0caed312121723383",
-                "base_sha256": "1f2dc513f0fb192d7d17975a98275b3244a8b5bd827927eac8c09cbe4bac25ee"
-              },
-              {
-                "name": "netherlands.route.from-ab7fd47b5a22.patch",
-                "size": 845100,
-                "sha256": "0339c080d809374ef69f272a33c2ab1ccd24b54535191cd3b71bb5f0a770944f",
-                "base_sha256": "ab7fd47b5a2235b81ba9b419025e722728b2a5e230f3aca12321714b3cca18cb"
+                "name": "netherlands.20261222T0900Z.route.from-697de1187474.patch",
+                "size": 109794,
+                "sha256": "8501de32186a28819ad2af2080cdd5125c507281b5e2562e854ca832e4f4b144",
+                "base_sha256": "697de11874744f31a99a5cd6d820a741f920dc3f39bac66584d0b99011491286"
               }
             ]
           },
           "areas": {
             "name": "netherlands.areas",
             "size": 208943,
-            "sha256": "98726b1890e582c24d46ee1338a1587f5fdffd08a72b5603a0d4f44565582a97",
+            "sha256": "c34b8766dc930f0e30c3c3d4771f331245f3950d552cd21225014a9b498aeb2a",
             "patches": [
               {
-                "name": "netherlands.areas.from-c9f357c3f237.patch",
-                "size": 373,
-                "sha256": "52b82b00194bea7b7d20836658c916998c7882fb745d0c9deae5e5a84c7bfcc0",
-                "base_sha256": "c9f357c3f237d2e631aef2f1a3f927b83d984fb4eb7028907bc50837d31e025f"
-              },
-              {
-                "name": "netherlands.areas.from-8c958aa31a8a.patch",
-                "size": 3582,
-                "sha256": "c8a06fc24c8615a32db84f264230892469cde2a2306f8da73d27411ee41a2d6d",
-                "base_sha256": "8c958aa31a8afa7c8a4899b725354e657de9b30dd09bd6400c0525a2a9a0cb0f"
+                "name": "netherlands.20261222T0900Z.areas.from-98726b1890e5.patch",
+                "size": 203,
+                "sha256": "a6bae24cdfe56eb2f2f5f53a5d8919d6c5f875f31a9b3127f5806e7c60c31d05",
+                "base_sha256": "98726b1890e582c24d46ee1338a1587f5fdffd08a72b5603a0d4f44565582a97"
               }
             ]
           },
           "search": {
             "name": "netherlands.search",
-            "size": 193631855,
-            "sha256": "3e24a655663e86322d72fa1dc54a5c4c5b2a4535deeae8412d9bf336be25a1aa",
+            "size": 193631767,
+            "sha256": "aa12a302b6e5a1a38629f23ea8cd73b2c7f962609b4220500d6baea46e242d9d",
             "patches": [
               {
-                "name": "netherlands.search.from-500fdf547dee.patch",
-                "size": 15338,
-                "sha256": "db3c45db34c46587bb3fb762859f0fa3877f0bdf92057a2419908eb9afb8f321",
-                "base_sha256": "500fdf547dee3fb4c987db232127fa700740dfe4a106bcf193af5e1b2dd465ca"
-              },
-              {
-                "name": "netherlands.search.from-1cfa092244e4.patch",
-                "size": 40973,
-                "sha256": "18ff5f78d3e203ac65114f07bd55a66d07d3e1380643f7a7a4908d2b48c0738a",
-                "base_sha256": "1cfa092244e4f00ed6bc00a52b4daf73359adf02b43692a574093c02f8c65f4f"
+                "name": "netherlands.20261222T0900Z.search.from-3e24a655663e.patch",
+                "size": 2184,
+                "sha256": "d3c1f5df9d47114c3f382d21fcc4d16b94ac505f1616fea39e0c8b6e85fc98a2",
+                "base_sha256": "3e24a655663e86322d72fa1dc54a5c4c5b2a4535deeae8412d9bf336be25a1aa"
               }
             ]
           }
@@ -10844,38 +10820,6 @@
             "20261220",
             "20261221",
             "20261222"
-          ]
-        },
-        "bundle": {
-          "name": "netherlands.tar.zst",
-          "size": 543475914,
-          "sha256": "6f57860ba498a6d6d908ac55f647256467b97f0f74c9eb8ea22befcfa57a5647",
-          "members": [
-            {
-              "name": "netherlands.1m.hxb",
-              "size": 380869949,
-              "sha256": "1a5f05345787dc3670dd5afd2c427154845144fab5c509bb85e55706357ff3f4"
-            },
-            {
-              "name": "netherlands.route",
-              "size": 94929824,
-              "sha256": "697de11874744f31a99a5cd6d820a741f920dc3f39bac66584d0b99011491286"
-            },
-            {
-              "name": "netherlands.areas",
-              "size": 208943,
-              "sha256": "98726b1890e582c24d46ee1338a1587f5fdffd08a72b5603a0d4f44565582a97"
-            },
-            {
-              "name": "netherlands.search",
-              "size": 193631855,
-              "sha256": "3e24a655663e86322d72fa1dc54a5c4c5b2a4535deeae8412d9bf336be25a1aa"
-            },
-            {
-              "name": "netherlands.coverage.geojson",
-              "size": 3306,
-              "sha256": "2c16a38a5200ac89c19d9f73319e6eee88f5b877491300a7ce0a7e429f12f739"
-            }
           ]
         }
       }
@@ -14787,6 +14731,6 @@
       }
     }
   },
-  "updated": "2026-12-22T09:14:39Z",
+  "updated": "2026-12-22T09:15:01Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
