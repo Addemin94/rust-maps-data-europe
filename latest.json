@@ -4119,40 +4119,52 @@
         "source": "openstreetmap.fr-europe"
       },
       "head": {
-        "build": "20261222T0900Z",
+        "build": "20261222T1600Z",
         "release": "patches-2026-12-22",
         "full": false,
         "level": 0,
-        "timestamp": "2026-12-22T09:00:00Z",
-        "sequenceNumber": 125138,
-        "built": "2026-12-22T09:28:07Z",
+        "timestamp": "2026-12-22T16:00:00Z",
+        "sequenceNumber": 125145,
+        "built": "2026-12-22T17:20:44Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "4d307cf6a4be9440",
         "epoch_started": "2026-12-11T23:15:37Z",
         "files": {
           "hxb": {
             "name": "georgia.1m.hxb",
-            "size": 27310436,
-            "sha256": "d800bd3adeb0a18d7a8c90f05fa310d218406df7db1c0203253b7bd94f99466a",
-            "logical_sha256": "e8d0411d51050e3affaa3fb38d2f81a16683d7194c70347c9b41678029cfdb96",
+            "size": 27315278,
+            "sha256": "08301c1e58c17059c8fe14b3373e196be8ba6bc34518433436b171793aebbb28",
+            "logical_sha256": "5cb874f5d02da61724a5f4a285e96aefabe43da9423cb12de5b99a1c77e5f4c8",
             "patches": [
               {
-                "name": "georgia.20261222T0900Z.1m.from-73094332358f.patch",
-                "size": 754232,
-                "sha256": "6ed60a6372fd117dc442f30e1b98f8cc8667e91def67462aad52d08e2b510338",
+                "name": "georgia.20261222T1600Z.1m.from-d800bd3adeb0.patch",
+                "size": 521796,
+                "sha256": "5a0b07a143b05ae34ed3af795e4ce7fc94fc72d7aae60bb89c511f8d831c0f87",
+                "base_sha256": "d800bd3adeb0a18d7a8c90f05fa310d218406df7db1c0203253b7bd94f99466a"
+              },
+              {
+                "name": "georgia.20261222T1600Z.1m.from-73094332358f.patch",
+                "size": 1056601,
+                "sha256": "8c21452997ebd55d0b046533d702a703d7ee562b1ce6968fe934ebe8046bdb4f",
                 "base_sha256": "73094332358fc4e4a0ccfdc13209dfbd159906ff36019d1f3e8b4780e6b1c3d0"
               }
             ]
           },
           "route": {
             "name": "georgia.route",
-            "size": 9422584,
-            "sha256": "ef11ed072dbe57975be6ddd49e075f87fe87f21cc25da9397265c789140cbca9",
+            "size": 9427744,
+            "sha256": "67f043d070c3ebf896b4a3505307a44ab788b0a9d8a07937856b46f6c00a4440",
             "patches": [
               {
-                "name": "georgia.20261222T0900Z.route.from-e6323bddaa81.patch",
-                "size": 27946,
-                "sha256": "e38a7ed8f958132edec711956c138ab01f2c76f889868f286ae34c1e7f87d5d9",
+                "name": "georgia.20261222T1600Z.route.from-ef11ed072dbe.patch",
+                "size": 38742,
+                "sha256": "514abcaeb2e8100957ee18227302069a7d6d0b3ecf4b3de2eae23ae7f107b65c",
+                "base_sha256": "ef11ed072dbe57975be6ddd49e075f87fe87f21cc25da9397265c789140cbca9"
+              },
+              {
+                "name": "georgia.20261222T1600Z.route.from-e6323bddaa81.patch",
+                "size": 49154,
+                "sha256": "9284a56863f5e5eb91c962e91d416da3eec03275d7c528df2f05a5d37d1b4ac1",
                 "base_sha256": "e6323bddaa81dd080cdc74b14fff99f4c619a7611688fc362436b9b1f7cd948c"
               }
             ]
@@ -4160,25 +4172,37 @@
           "areas": {
             "name": "georgia.areas",
             "size": 27676,
-            "sha256": "f990fabd9f39abae11932e3cea8735e40ccf8e1cad7dae4e9d33204e7683760f",
+            "sha256": "ae89a8098dcd556b96e4678d1256857bf0332f21ce165e8c637f0a455790098e",
             "patches": [
               {
-                "name": "georgia.20261222T0900Z.areas.from-c43d8d360a73.patch",
-                "size": 451,
-                "sha256": "93e619e17fd0fd2e98f58a38c1ee83bc438c24bfa2aa508969ea80d33aa7b074",
+                "name": "georgia.20261222T1600Z.areas.from-f990fabd9f39.patch",
+                "size": 534,
+                "sha256": "3be3ca36f0eb90a0714344d5e3af65824a5bf2ffeeea6f1efecb34a00593ff62",
+                "base_sha256": "f990fabd9f39abae11932e3cea8735e40ccf8e1cad7dae4e9d33204e7683760f"
+              },
+              {
+                "name": "georgia.20261222T1600Z.areas.from-c43d8d360a73.patch",
+                "size": 558,
+                "sha256": "a82ce4cb8e2e3e07f4613ab18dd1147b654ea46b0ebf60bbbea735482a8487f0",
                 "base_sha256": "c43d8d360a73fde920d1dc76ea4c3603a1d94e8ef501d5401910ca1baa8ac8a0"
               }
             ]
           },
           "search": {
             "name": "georgia.search",
-            "size": 10243222,
-            "sha256": "57621acca9038556678bcf08ae61ab19912efdb12c9ace3b9288f94a7881d42a",
+            "size": 10246472,
+            "sha256": "7140aba5168cfe7e60cbb8e89e584056cb4f217dcd7e9606de3b97c492cf6a12",
             "patches": [
               {
-                "name": "georgia.20261222T0900Z.search.from-18acaddb906c.patch",
-                "size": 1047,
-                "sha256": "07bf11a3d7c3b4bf0107a1949dc14c4c70298e3bf7fec5b2f6d351eaa1fc5923",
+                "name": "georgia.20261222T1600Z.search.from-57621acca903.patch",
+                "size": 4013,
+                "sha256": "8e962f221bbafa49533a1e91dbb85c008ac77db78336040e4fd823181af12cb5",
+                "base_sha256": "57621acca9038556678bcf08ae61ab19912efdb12c9ace3b9288f94a7881d42a"
+              },
+              {
+                "name": "georgia.20261222T1600Z.search.from-18acaddb906c.patch",
+                "size": 4368,
+                "sha256": "29bcca5c8b5cf193df8204203e36c4113af79c9771190d9565092f74be4c415b",
                 "base_sha256": "18acaddb906cdf253a1ad2025fb4a37f9cbd845e57b48040a1d7569aafcc7b09"
               }
             ]
@@ -12861,6 +12885,6 @@
       }
     }
   },
-  "updated": "2026-12-22T17:21:02Z",
+  "updated": "2026-12-22T17:21:06Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
