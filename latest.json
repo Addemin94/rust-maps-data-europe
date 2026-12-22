@@ -12200,66 +12200,90 @@
         "source": "openstreetmap.fr"
       },
       "head": {
-        "build": "20261222T0900Z",
+        "build": "20261222T1600Z",
         "release": "patches-2026-12-22",
         "full": false,
         "level": 0,
-        "timestamp": "2026-12-22T09:00:00Z",
-        "sequenceNumber": 125138,
-        "built": "2026-12-22T09:20:33Z",
+        "timestamp": "2026-12-22T16:00:00Z",
+        "sequenceNumber": 125145,
+        "built": "2026-12-22T17:10:48Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "10ceda60bcf8670d",
         "epoch_started": "2026-12-12T00:02:03Z",
         "files": {
           "hxb": {
             "name": "united-kingdom.1m.hxb",
-            "size": 616408383,
-            "sha256": "db9a3d3ea8306fdeeb665f0f49bec0068157da39661bbfbe3fca6debfbcf4499",
-            "logical_sha256": "57faaeaa5d23519ef1314a69ec43a24a55adc20f66fadcbaae17450244b6cc0e",
+            "size": 616587040,
+            "sha256": "c2ec4206845a9a084e0b4340877ccc9cee61092489b615943738b0c354b2ae4b",
+            "logical_sha256": "445ed8dfec31e12086b0b6384c4d0478abe0faaaf723ee3b7f0696626dda6791",
             "patches": [
               {
-                "name": "united-kingdom.20261222T0900Z.1m.from-9e7e38b4371c.patch",
-                "size": 2906425,
-                "sha256": "70e5b31f4805675f2160f0035fb72390d2ea7261e006b311e98bdfc283cca586",
+                "name": "united-kingdom.20261222T1600Z.1m.from-db9a3d3ea830.patch",
+                "size": 12771896,
+                "sha256": "a8ca904c637e48b52b3b75a35fa4766a7ae216aec45e6e7db703f746e238ec8b",
+                "base_sha256": "db9a3d3ea8306fdeeb665f0f49bec0068157da39661bbfbe3fca6debfbcf4499"
+              },
+              {
+                "name": "united-kingdom.20261222T1600Z.1m.from-9e7e38b4371c.patch",
+                "size": 14869048,
+                "sha256": "9ac316d4ab8d398f88b5d910b4495e6854a8126b7b644118d0ab50dceb7eba7f",
                 "base_sha256": "9e7e38b4371c881186ffaa68360daae50d7e523086b23157e737c00779d676ca"
               }
             ]
           },
           "route": {
             "name": "united-kingdom.route",
-            "size": 278299232,
-            "sha256": "056b100e5e9692dc38f702656cda8d710ded2f0a4fcff4e9744cf1514108d5b2",
+            "size": 278362664,
+            "sha256": "066c77a3b77a5f358dd44d5656243470e8f809a46d74e3e6db7666b535b9f8d8",
             "patches": [
               {
-                "name": "united-kingdom.20261222T0900Z.route.from-b86a6396cd3e.patch",
-                "size": 725977,
-                "sha256": "691ca0f06bb49836dea2bf46af47df85c17148baebc7a89320087f202eb4f079",
+                "name": "united-kingdom.20261222T1600Z.route.from-056b100e5e96.patch",
+                "size": 2066265,
+                "sha256": "3af6b2a5c741c3478eb5c6f3522b9879f663fad966aa342f9d464a54f3c35984",
+                "base_sha256": "056b100e5e9692dc38f702656cda8d710ded2f0a4fcff4e9744cf1514108d5b2"
+              },
+              {
+                "name": "united-kingdom.20261222T1600Z.route.from-b86a6396cd3e.patch",
+                "size": 2547442,
+                "sha256": "5af096286755f27c91d8306dc475cf33adfdb5c1ae8c14175819abb5e96f43b3",
                 "base_sha256": "b86a6396cd3e09f266109c26404448c2e71d799097b7c0e08a18678edcf64727"
               }
             ]
           },
           "areas": {
             "name": "united-kingdom.areas",
-            "size": 1352229,
-            "sha256": "f1ceaa973fb380e9b44307f5af7fac06b15949b60d822425c831cdaa82f27f64",
+            "size": 1352236,
+            "sha256": "fdcb7014dd9b9d25014b9a9f5f091fc79651dab42a039323330631da83b7853a",
             "patches": [
               {
-                "name": "united-kingdom.20261222T0900Z.areas.from-8ba13d8e7b19.patch",
-                "size": 534,
-                "sha256": "fef8cf863ff3c989f9e499f13bb821fcf3911b24d102aa7f39d5e0e0416fc556",
+                "name": "united-kingdom.20261222T1600Z.areas.from-f1ceaa973fb3.patch",
+                "size": 18586,
+                "sha256": "078bfd174f6d7ed58cc164b2d42d76bf4de2f19ce4dfd83056a4868703cc3864",
+                "base_sha256": "f1ceaa973fb380e9b44307f5af7fac06b15949b60d822425c831cdaa82f27f64"
+              },
+              {
+                "name": "united-kingdom.20261222T1600Z.areas.from-8ba13d8e7b19.patch",
+                "size": 18867,
+                "sha256": "6c3fa95a1c67d58a80b5740e9258480bb9af9c0e03ffaceb5f024ac8f0b42578",
                 "base_sha256": "8ba13d8e7b19135397ff5f86611106f2173d26e306f90cf2b6aeeea4900d5cb8"
               }
             ]
           },
           "search": {
             "name": "united-kingdom.search",
-            "size": 233764835,
-            "sha256": "79c569f1d4b626b54e24ddfb296a7037771ed51155a3b03807d3e3469a5f3f2b",
+            "size": 233799780,
+            "sha256": "628a87eb3426326c5aa034fcd507494c6d696840a9f8552443a33ae29db1f9cf",
             "patches": [
               {
-                "name": "united-kingdom.20261222T0900Z.search.from-15eecd2fbe7d.patch",
-                "size": 5378,
-                "sha256": "9658933a4b6b72d166cde4596c2a744b0d0dc2d5e17b0ab440ebe9402f09d341",
+                "name": "united-kingdom.20261222T1600Z.search.from-79c569f1d4b6.patch",
+                "size": 31290,
+                "sha256": "4fce5f610a55c12dbb19c24f2a2c5720eecc60da1079b20896b247259fa96d73",
+                "base_sha256": "79c569f1d4b626b54e24ddfb296a7037771ed51155a3b03807d3e3469a5f3f2b"
+              },
+              {
+                "name": "united-kingdom.20261222T1600Z.search.from-15eecd2fbe7d.patch",
+                "size": 35766,
+                "sha256": "4adb14fc26c171e7fc9cbbd1e65d776c7f51d8fb41cd628a6ea3eb2ca7a126c9",
                 "base_sha256": "15eecd2fbe7d075771fdb64a779c6201e04a177f0ae56dc087148a980f61b539"
               }
             ]
@@ -12285,6 +12309,6 @@
       }
     }
   },
-  "updated": "2026-12-22T17:10:04Z",
+  "updated": "2026-12-22T17:11:22Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
