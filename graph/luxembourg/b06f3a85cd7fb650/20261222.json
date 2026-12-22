@@ -133,6 +133,80 @@
    "sequenceNumber": 125131,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-22T02:00:00Z"
+  },
+  {
+   "build": "20261222T0900Z",
+   "built": "2026-12-22T09:28:31Z",
+   "epoch": "b06f3a85cd7fb650",
+   "epoch_started": "2026-12-11T23:24:38Z",
+   "files": {
+    "areas": {
+     "name": "luxembourg.areas",
+     "sha256": "b067e6b0a2de9f32d6660201236489f97c82a18958b8d40892f43fdde95bb314",
+     "size": 21244
+    },
+    "hxb": {
+     "logical_sha256": "e07bcdda25fbe5eefd64a45903fd3c202236dd984367cce7dad73cec649d2a94",
+     "name": "luxembourg.1m.hxb",
+     "sha256": "11eda5ac89758dacd290b36ad8f0ee1542c65695633a339c74006e21401b259a",
+     "size": 13740849
+    },
+    "route": {
+     "name": "luxembourg.route",
+     "sha256": "0287598edd960bd2bc64dfa91ad993cf976534072d5cd724e28677bfd8a62260",
+     "size": 3597160
+    },
+    "search": {
+     "name": "luxembourg.search",
+     "sha256": "0c0801f83fe1b365e2886473738a3c990822e9ee82e719afdc3022b6d9f93974",
+     "size": 4406027
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "6265a638ff1f1ed4a37ac305a56b4bda569bfb302e132d65be1ab6556f8481f1",
+      "from": "20261222T0200Z",
+      "name": "luxembourg.20261222T0900Z.areas.from-6265a638ff1f.patch",
+      "sha256": "85406bff1175b3eed92bb7162422fcffab0e0fe34b8030f8267f80b5ef43c38f",
+      "size": 121
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "67befdb11fbbb452cd9a79ad1464df63b4c16d771c1a3aad0c636b2b58cf033e",
+      "from": "20261222T0200Z",
+      "name": "luxembourg.20261222T0900Z.1m.from-67befdb11fbb.patch",
+      "sha256": "36358af9ea8e09ca6938582ca4648277c305333312839c6b9699416545673f88",
+      "size": 31851
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "473e639b763026c3ee8f36eff8ad1bdc62312af2ae5dca4dbfb25076d0640a69",
+      "from": "20261222T0200Z",
+      "name": "luxembourg.20261222T0900Z.route.from-473e639b7630.patch",
+      "sha256": "b5531da27721293349c070c2d229989f13e5afbe457a65d64bf0a544af1a8376",
+      "size": 2363
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "149d33f774ba8bd31529267d85ceb9753fc01fb9869a3af90aca218fe55654ba",
+      "from": "20261222T0200Z",
+      "name": "luxembourg.20261222T0900Z.search.from-149d33f774ba.patch",
+      "sha256": "3b167767d76486345206728099aa6852892d4300c58cafaf213367ae90d2387b",
+      "size": 610
+     }
+    ]
+   },
+   "region": "luxembourg",
+   "release": "patches-2026-12-22",
+   "sequenceNumber": 125138,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-22T09:00:00Z"
   }
  ],
  "day": "20261222",
