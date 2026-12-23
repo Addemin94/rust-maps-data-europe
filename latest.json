@@ -3629,91 +3629,67 @@
         "source": "openstreetmap.fr"
       },
       "head": {
-        "build": "20261223T0200Z",
-        "release": "data-2026-12-23-r51229204144",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-23T02:00:00Z",
-        "sequenceNumber": 125155,
-        "built": "2026-12-23T03:06:13Z",
+        "build": "20261223T0900Z",
+        "release": "patches-2026-12-23",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-23T09:00:00Z",
+        "sequenceNumber": 125162,
+        "built": "2026-12-23T09:46:59Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "fbbe8c5b8a72f0de",
         "epoch_started": "2026-12-11T23:50:35Z",
         "files": {
           "hxb": {
             "name": "france.1m.hxb",
-            "size": 1289428690,
-            "sha256": "d99ed529b403134e5e2dba3584838534065391895acfb05c4208ac9946081b21",
-            "logical_sha256": "c869caf3b3b92047690798706a69982db22015bd7cb67307453ab5e92de33e90",
+            "size": 1289494610,
+            "sha256": "79d8885a59b24d99b3fb23b955dd9021ff1fe15f6034510017357b3be3848596",
+            "logical_sha256": "9fe65be1349322fb7edaae8c42f5ccf30d5a409706708e07e3d610dedcf73f16",
             "patches": [
               {
-                "name": "france.1m.from-d69c61023ce1.patch",
-                "size": 24431099,
-                "sha256": "417ac036e6f1625b25c977418e678bf5bd4a19bb91f00c6bff830a953ddbe789",
-                "base_sha256": "d69c61023ce14daaba0b1457af9a21612cf87a1b5eddd466bc9a0199c5969e80"
-              },
-              {
-                "name": "france.1m.from-5170e100a057.patch",
-                "size": 81402629,
-                "sha256": "bd7322f8935ae3969f86c089c7e45ad053b2959746cdaaf2755886b26fb2aa79",
-                "base_sha256": "5170e100a057ea5a6e35009e2e0bb81b8dabde6961966131812e7bbc7ae772d2"
+                "name": "france.20261223T0900Z.1m.from-d99ed529b403.patch",
+                "size": 10586789,
+                "sha256": "8315ae26e722fbcb3e65d858d5b16920ecfc050f56571d043fd11f93be40cae0",
+                "base_sha256": "d99ed529b403134e5e2dba3584838534065391895acfb05c4208ac9946081b21"
               }
             ]
           },
           "route": {
             "name": "france.route",
-            "size": 465651568,
-            "sha256": "23be6b2ed0ea5ead6c35f1a2ec0eb4d141b3940577255118a7300d43a3d866ee",
+            "size": 465662752,
+            "sha256": "39b6c84ebb6ab25120a74f66d8e3ed5dc25b256b07842aa18ba7883ae9102f75",
             "patches": [
               {
-                "name": "france.route.from-9367c3a1f240.patch",
-                "size": 1341569,
-                "sha256": "a430e68869ed4202d5320120bbfe5bf19b7635c5b3c9cd2b7caf37387f4b1e3f",
-                "base_sha256": "9367c3a1f24045e0c552a9f121c48541c0fc70abd2c17c7508459e4e8f2278cd"
-              },
-              {
-                "name": "france.route.from-6e220ccacbb8.patch",
-                "size": 3499258,
-                "sha256": "b3d9abf9102d40824782d25e22a1cf38311181803d6fdc3399fa03fbbf60a997",
-                "base_sha256": "6e220ccacbb8b201d997aec2881be36b56738b1d934ab7f6a1eed4c66cb2f2de"
+                "name": "france.20261223T0900Z.route.from-23be6b2ed0ea.patch",
+                "size": 1574377,
+                "sha256": "a94719d9191b622188b3b7c5ab4081fdd8e0467b9be6995f3a1d5806fc509996",
+                "base_sha256": "23be6b2ed0ea5ead6c35f1a2ec0eb4d141b3940577255118a7300d43a3d866ee"
               }
             ]
           },
           "areas": {
             "name": "france.areas",
-            "size": 3352449,
-            "sha256": "8b6cde9b88fb37a5816b9b80549bf42416cb47dab33cada1ea12480bd9f66b57",
+            "size": 3352451,
+            "sha256": "dcf9b17886c3c7228cbeeeb89800417cc5ded1b483fb1b6644fa6f60070dc7e7",
             "patches": [
               {
-                "name": "france.areas.from-f6e88d6de4a9.patch",
-                "size": 83430,
-                "sha256": "59cddf580ceb6c9e048555f594bbed304236501845b4e041cb88538840af65ce",
-                "base_sha256": "f6e88d6de4a97673081e1001f6db0b242098eb35ab8d59423f83cfddcf67f3df"
-              },
-              {
-                "name": "france.areas.from-f49572e439eb.patch",
-                "size": 113162,
-                "sha256": "fd14c8dfe8187f652a0228702af1760c80250c8c6e3a8e07a94ee39336c82b68",
-                "base_sha256": "f49572e439eba0fa36d6b86d7ec21b0c325a663efc3d157aafc5c28e592eabeb"
+                "name": "france.20261223T0900Z.areas.from-8b6cde9b88fb.patch",
+                "size": 54768,
+                "sha256": "b1360e99dfa1891d59784b9102f7e65fd74db76c3bcc441f24d11744ad0d26db",
+                "base_sha256": "8b6cde9b88fb37a5816b9b80549bf42416cb47dab33cada1ea12480bd9f66b57"
               }
             ]
           },
           "search": {
             "name": "france.search",
-            "size": 397251407,
-            "sha256": "daffadfcfd72f7d1343dc19b0eadbed116d846f4c7a3f47ba9bf4f46ffc33e2c",
+            "size": 397258041,
+            "sha256": "3b53e810405d71f66d362c235d4801ae6c48b815ae3c3e82491b8709387f8116",
             "patches": [
               {
-                "name": "france.search.from-88dd61286661.patch",
-                "size": 19105,
-                "sha256": "b32044da4be07edb128eecac55a411e6f5dcda3a4af82577be7be814a9a0edf3",
-                "base_sha256": "88dd612866615073e75aaf2ae3d5e3a598857fc87559d93c1984f2f05c94128f"
-              },
-              {
-                "name": "france.search.from-b68de0b67ef8.patch",
-                "size": 99377,
-                "sha256": "5b67eb7004db2abdf80cf4721efa5fb1552e632e405850ab89921e878cc09b39",
-                "base_sha256": "b68de0b67ef8ad7aea2d3fe5a6c5b66a22a1ebd0d520c6faab882319d2b51357"
+                "name": "france.20261223T0900Z.search.from-daffadfcfd72.patch",
+                "size": 11183,
+                "sha256": "51e068726f91ed6a937afc4db6310cde9f0b6022f41cabe8aab1579a23442dc3",
+                "base_sha256": "daffadfcfd72f7d1343dc19b0eadbed116d846f4c7a3f47ba9bf4f46ffc33e2c"
               }
             ]
           }
@@ -3734,38 +3710,6 @@
             "20261221",
             "20261222",
             "20261223"
-          ]
-        },
-        "bundle": {
-          "name": "france.tar.zst",
-          "size": 1793327486,
-          "sha256": "c4dec18276d6010356b90a5cd9565ee297db224cb5e13e40f417137f5fc3a047",
-          "members": [
-            {
-              "name": "france.1m.hxb",
-              "size": 1289428690,
-              "sha256": "d99ed529b403134e5e2dba3584838534065391895acfb05c4208ac9946081b21"
-            },
-            {
-              "name": "france.route",
-              "size": 465651568,
-              "sha256": "23be6b2ed0ea5ead6c35f1a2ec0eb4d141b3940577255118a7300d43a3d866ee"
-            },
-            {
-              "name": "france.areas",
-              "size": 3352449,
-              "sha256": "8b6cde9b88fb37a5816b9b80549bf42416cb47dab33cada1ea12480bd9f66b57"
-            },
-            {
-              "name": "france.search",
-              "size": 397251407,
-              "sha256": "daffadfcfd72f7d1343dc19b0eadbed116d846f4c7a3f47ba9bf4f46ffc33e2c"
-            },
-            {
-              "name": "france.coverage.geojson",
-              "size": 7912,
-              "sha256": "9c1cf0cc5e6bd43636985073b11965dfc8a6f145f3018aa047ddf89711dcf859"
-            }
           ]
         }
       }
@@ -12275,6 +12219,6 @@
       }
     }
   },
-  "updated": "2026-12-23T09:36:33Z",
+  "updated": "2026-12-23T09:47:38Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
