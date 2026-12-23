@@ -1,0 +1,142 @@
+{
+ "builds": [
+  {
+   "build": "20261223T0200Z",
+   "built": "2026-12-23T03:06:41Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "macedonia.1m.hxb",
+      "sha256": "7e0aefb3bd8efce2e8871160705a2cd4f2e7ce2b3f57c64ba6577ba8072a49ae",
+      "size": 7774547
+     },
+     {
+      "name": "macedonia.route",
+      "sha256": "0b151de5c1dea9c701c0d0e40760104495db9e41e523d1f907141fab141ac8e5",
+      "size": 2585656
+     },
+     {
+      "name": "macedonia.areas",
+      "sha256": "ebafed3884c1612c4fdf587d7aec9d25f09fd1a2637e83051e748a8f6b20f064",
+      "size": 92129
+     },
+     {
+      "name": "macedonia.search",
+      "sha256": "ffb48860dcbc4c86651897df1c002870462bc40c7aec30ae4ba661b610171879",
+      "size": 2199187
+     },
+     {
+      "name": "macedonia.coverage.geojson",
+      "sha256": "3378777a14505cb5ef2d2edc7bf642636a6456faeb5e212c1196135689341cfb",
+      "size": 47503
+     }
+    ],
+    "name": "macedonia.tar.zst",
+    "sha256": "9ad9cf6c4e0d14d5f30941714f7d5a4d0a2820af76d2a3b7ba47bf11c7d53026",
+    "size": 10697618
+   },
+   "epoch": "1f4bbc888801efc4",
+   "epoch_started": "2026-12-11T23:26:53Z",
+   "files": {
+    "areas": {
+     "name": "macedonia.areas",
+     "sha256": "ebafed3884c1612c4fdf587d7aec9d25f09fd1a2637e83051e748a8f6b20f064",
+     "size": 92129
+    },
+    "hxb": {
+     "logical_sha256": "0afbef0c7a61071029bee0a35e9c5bc27efa3eaf03d4dd8b5bd047006a37ed94",
+     "name": "macedonia.1m.hxb",
+     "sha256": "7e0aefb3bd8efce2e8871160705a2cd4f2e7ce2b3f57c64ba6577ba8072a49ae",
+     "size": 7774547
+    },
+    "route": {
+     "name": "macedonia.route",
+     "sha256": "0b151de5c1dea9c701c0d0e40760104495db9e41e523d1f907141fab141ac8e5",
+     "size": 2585656
+    },
+    "search": {
+     "name": "macedonia.search",
+     "sha256": "ffb48860dcbc4c86651897df1c002870462bc40c7aec30ae4ba661b610171879",
+     "size": 2199187
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "ac4fa4e245311b514255adbed0936517418415d4ebb9dbe2188f734fc42a9f01",
+      "from": "20261222T2200Z",
+      "name": "macedonia.areas.from-ac4fa4e24531.patch",
+      "sha256": "81deb5888cb332c8a9a47a9f3c61738cd2b298ec2723a919f33f13d6cea98f47",
+      "size": 127
+     },
+     {
+      "base_sha256": "fba903d4c6fe20ef03aef6a93c20e2d9421e514bf54550bf9a8a37144803d75f",
+      "from": "20261222T0200Z",
+      "name": "macedonia.areas.from-fba903d4c6fe.patch",
+      "sha256": "77a4470ab4b31f50a5588c5194868c08233e7022d12b1bec0578795a9fdd2fc4",
+      "size": 271
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "756c6fec8fe3551d0b2b6f9dd8c047a6faf87c26deaf1124fdde2033cd5252d2",
+      "from": "20261222T2200Z",
+      "name": "macedonia.1m.from-756c6fec8fe3.patch",
+      "sha256": "84a6fc2f9d14134aa5378f5bdd2e05d82292ac5a69c668c6c583ad6261e7f044",
+      "size": 222625
+     },
+     {
+      "base_sha256": "d898caae7b2169b758bc69be9e8d7401fb133368e787693399bc69c87372faa4",
+      "from": "20261222T0200Z",
+      "name": "macedonia.1m.from-d898caae7b21.patch",
+      "sha256": "c65c76d1724aadfe0dcb82a009e2e59fa2939b8aa227bd88c32f42fc396e95b8",
+      "size": 666380
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "699edbf573e43adfcf7387299bb253114ecf2ccd0ac40204e4aa2077b04a2b83",
+      "from": "20261222T2200Z",
+      "name": "macedonia.route.from-699edbf573e4.patch",
+      "sha256": "891856671113d167a4e3012d26ff84f8a89449a1b2d798f8b9b77b4cbe7cb7a5",
+      "size": 17972
+     },
+     {
+      "base_sha256": "e4cc05500b1a3a6054410555f51db74c3a3837d8d0894d1024caaa66f2681264",
+      "from": "20261222T0200Z",
+      "name": "macedonia.route.from-e4cc05500b1a.patch",
+      "sha256": "9705e069ba572c1b24bb13be539c6ade9e432489e59bb01a6152200eb7fa7bc6",
+      "size": 33410
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "a9f195122a1e1ea4761724a63b738a2d3fe71c6ceb77b847568112b359074332",
+      "from": "20261222T2200Z",
+      "name": "macedonia.search.from-a9f195122a1e.patch",
+      "sha256": "1f61aac9583de32f3a7fe851cac8eb841d145c7397aee79faa8fc04517b8ca53",
+      "size": 643
+     },
+     {
+      "base_sha256": "1b0573bd868bb9668f979be4f3a0808459b8fd8baeefc752de679ea304756709",
+      "from": "20261222T0200Z",
+      "name": "macedonia.search.from-1b0573bd868b.patch",
+      "sha256": "39dd26843b57fe6f64008fff976a7c5cc46d5752283ebfdabc11b738bfd2a727",
+      "size": 1705
+     }
+    ]
+   },
+   "region": "macedonia",
+   "release": "data-2026-12-23-r51229204144",
+   "sequenceNumber": 125155,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-23T02:00:00Z"
+  }
+ ],
+ "day": "20261223",
+ "epoch": "1f4bbc888801efc4",
+ "region": "macedonia",
+ "schema": 1
+}
