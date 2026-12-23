@@ -6264,13 +6264,13 @@
         "source": "openstreetmap.fr"
       },
       "head": {
-        "build": "20261223T0200Z",
-        "release": "data-2026-12-23-r51229204144",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-23T02:00:00Z",
-        "sequenceNumber": 125155,
-        "built": "2026-12-23T03:07:55Z",
+        "build": "20261223T0900Z",
+        "release": "patches-2026-12-23",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-23T09:00:00Z",
+        "sequenceNumber": 125162,
+        "built": "2026-12-23T09:35:23Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "ad3333f876efb610",
         "epoch_started": "2026-12-11T23:18:26Z",
@@ -6282,35 +6282,23 @@
             "logical_sha256": "ed36da4dcb56947ab6ffc52a0da6decfcf5f78928146f77e16d9112cd1a14751",
             "patches": [
               {
-                "name": "jersey.1m.from-f87aa0be8d70.patch",
-                "size": 4723,
-                "sha256": "8facc32ca6f780d8a30ac9a187bd000bf83cd1514116b9270a9fe00e9657ef3f",
-                "base_sha256": "f87aa0be8d70ffae288c18ddaea70eb44d153cbbb1a0275d4401bc72d897cac1"
-              },
-              {
-                "name": "jersey.1m.from-e68dae3d09f1.patch",
-                "size": 35283,
-                "sha256": "f52e8b0911eddf4264a3ad049a21de9ac7caba2d3fdc7f3be3378651cebf0662",
-                "base_sha256": "e68dae3d09f1ae24464d0c94e9404d195ff9efc8c012bc48c43ab1c1ad9d59fa"
+                "name": "jersey.20261223T0900Z.1m.from-f59b887ebc6e.patch",
+                "size": 1002,
+                "sha256": "194469b7b459a7fa3a7a6868f0376fa175da4daa657348048a2aa270dbf30133",
+                "base_sha256": "f59b887ebc6e11d1a865e106d6372d283e07b427c4fdf4eccfbbfb14538c5187"
               }
             ]
           },
           "route": {
             "name": "jersey.route",
             "size": 198328,
-            "sha256": "14526bcf42134d2ac92c2fb68cdac960949f117943f8c0bc79a98b52ba7946e9",
+            "sha256": "b8d3979dacd9b65684c9894a9151d534022a33db2d746c34881285d6e91a34a7",
             "patches": [
               {
-                "name": "jersey.route.from-9394149f3507.patch",
-                "size": 1652,
-                "sha256": "7789a4e4f2d1af650565a498efab038910a9d7037b0ffc305fd36eb899db1c2d",
-                "base_sha256": "9394149f350703b9c7892940e6d3d47477ce5f57a6fc1b294413a532b22c9d5c"
-              },
-              {
-                "name": "jersey.route.from-9361c365af4b.patch",
-                "size": 1652,
-                "sha256": "f356dd85d354809db252be67812e560ea98ec581e6da1925685d16e558ee3c11",
-                "base_sha256": "9361c365af4b16f617ff4dfd836ab8f295c3f4aac424479a3b45b8e4d8e55d7a"
+                "name": "jersey.20261223T0900Z.route.from-14526bcf4213.patch",
+                "size": 1653,
+                "sha256": "2e4d42c0a5b5c556e8675ce57e8603acfdec05ab167534d60113f69ca6e73865",
+                "base_sha256": "14526bcf42134d2ac92c2fb68cdac960949f117943f8c0bc79a98b52ba7946e9"
               }
             ]
           },
@@ -6320,16 +6308,10 @@
             "sha256": "100c7991a9f3106b9e16bcf85fbc2432a2ac74ac9d3f3af1b7f108414d4d2f22",
             "patches": [
               {
-                "name": "jersey.areas.from-d3c24be5408e.patch",
-                "size": 118,
-                "sha256": "ff7a5d67c3a4ab141371ca743ea6f524461806c2a6b719bd504fdf6831197bb8",
-                "base_sha256": "d3c24be5408e1291b77d756ffbcffaa36d2b52da4e74dad713ebec5b2b0e084c"
-              },
-              {
-                "name": "jersey.areas.from-8ceed20f4e7b.patch",
-                "size": 121,
-                "sha256": "085c966440732354f42e212a3ea7eb5cdb2a6a176ce8b23773f385d235b6047b",
-                "base_sha256": "8ceed20f4e7b82f92c085c06a1691e99b3d96178c889305977a8e7b068826e51"
+                "name": "jersey.20261223T0900Z.areas.from-100c7991a9f3.patch",
+                "size": 108,
+                "sha256": "5eb082efebbcd64e15b7af8c7bce8fb9bd7493eb87b4d2ef4fe97ab93acb78ac",
+                "base_sha256": "100c7991a9f3106b9e16bcf85fbc2432a2ac74ac9d3f3af1b7f108414d4d2f22"
               }
             ]
           },
@@ -6339,16 +6321,10 @@
             "sha256": "cdc3cdf6d3d3c4265ba8a3a8d4cc675abc0c8dd7fe29ca9cff0f000719a622a4",
             "patches": [
               {
-                "name": "jersey.search.from-ac7d5e9393c3.patch",
+                "name": "jersey.20261223T0900Z.search.from-cdc3cdf6d3d3.patch",
                 "size": 602,
-                "sha256": "2746632be14241f6fb9cf022e29dfe2d7bf4d88935b9f880c237b8e2e1d389e8",
-                "base_sha256": "ac7d5e9393c35c3e7dbef58da759e85e25d496069ef1cafdcd7a5ff61c9d2e4f"
-              },
-              {
-                "name": "jersey.search.from-f1d459baecb3.patch",
-                "size": 602,
-                "sha256": "dd55eeb7fdeed40b141b2521ad5827723cc46e9651537e51bf5c243df7730d1c",
-                "base_sha256": "f1d459baecb397c5ded389300a94f6758ec01b707b86e4b575ce144cdc863600"
+                "sha256": "f97d8692045bde296f8d2be60810cf2d6062a9826137270ee584cc3040b3f633",
+                "base_sha256": "cdc3cdf6d3d3c4265ba8a3a8d4cc675abc0c8dd7fe29ca9cff0f000719a622a4"
               }
             ]
           }
@@ -6367,38 +6343,6 @@
             "20261221",
             "20261222",
             "20261223"
-          ]
-        },
-        "bundle": {
-          "name": "jersey.tar.zst",
-          "size": 1138127,
-          "sha256": "59f3f88fe8a23fc0da1f9f6e824a59548464d17ee4ac999fc4c4c12f91780a6f",
-          "members": [
-            {
-              "name": "jersey.1m.hxb",
-              "size": 829033,
-              "sha256": "f59b887ebc6e11d1a865e106d6372d283e07b427c4fdf4eccfbbfb14538c5187"
-            },
-            {
-              "name": "jersey.route",
-              "size": 198328,
-              "sha256": "14526bcf42134d2ac92c2fb68cdac960949f117943f8c0bc79a98b52ba7946e9"
-            },
-            {
-              "name": "jersey.areas",
-              "size": 4544,
-              "sha256": "100c7991a9f3106b9e16bcf85fbc2432a2ac74ac9d3f3af1b7f108414d4d2f22"
-            },
-            {
-              "name": "jersey.search",
-              "size": 358154,
-              "sha256": "cdc3cdf6d3d3c4265ba8a3a8d4cc675abc0c8dd7fe29ca9cff0f000719a622a4"
-            },
-            {
-              "name": "jersey.coverage.geojson",
-              "size": 788,
-              "sha256": "11a354a5aac7cd0a4cc2eef8d070e7c155d7c9cb7807c06a0ef4f55e3931b6bb"
-            }
           ]
         }
       }
@@ -12455,6 +12399,6 @@
       }
     }
   },
-  "updated": "2026-12-23T09:35:40Z",
+  "updated": "2026-12-23T09:35:46Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
