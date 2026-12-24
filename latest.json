@@ -3028,91 +3028,67 @@
         "source": "openstreetmap.fr"
       },
       "head": {
-        "build": "20261224T0100Z",
-        "release": "data-2026-12-24-r51487243420",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-24T01:00:00Z",
-        "sequenceNumber": 125178,
-        "built": "2026-12-24T02:21:43Z",
+        "build": "20261224T0800Z",
+        "release": "patches-2026-12-24",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-24T08:00:00Z",
+        "sequenceNumber": 125185,
+        "built": "2026-12-24T09:15:08Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "ee5ed8634522ab1a",
         "epoch_started": "2026-12-11T23:06:43Z",
         "files": {
           "hxb": {
             "name": "denmark.1m.hxb",
-            "size": 128118360,
-            "sha256": "e892faf7800bc3af47b86f9dc4a106d27c48cc54ae6a79d8407e062820018b4c",
-            "logical_sha256": "3d74929833aedd5ff3c357540e62ad82772663fdea100dc73c778de5052a3b52",
+            "size": 128122199,
+            "sha256": "df2413e3564c9714e054786cd474f2ad8c5c9f4cec4d010b1ed130d762765abb",
+            "logical_sha256": "8b93f98a1bde358b02f19ac83eb60d68f9215659a7d290aee087cf507788c15b",
             "patches": [
               {
-                "name": "denmark.1m.from-cf7e89b75bc7.patch",
-                "size": 836750,
-                "sha256": "63b54e404d212852691ba9c69d5c2fa21f3e87aa52c3ace4b5c93b7ee7b78196",
-                "base_sha256": "cf7e89b75bc783605a4446f3c6bed8618d8ed2d0e18853a136a2a8f80c9f9925"
-              },
-              {
-                "name": "denmark.1m.from-2ba5f60e79da.patch",
-                "size": 4088583,
-                "sha256": "d48b8f1c5d418614322870cc26d41980a55b85cf3e65c9a8ef248c0a8f118902",
-                "base_sha256": "2ba5f60e79dade6d630056f64febf6afd053b481b1e60ab5690c7ccefeeb23ad"
+                "name": "denmark.20261224T0800Z.1m.from-e892faf7800b.patch",
+                "size": 442703,
+                "sha256": "c4cf1d49ef4afbf88312fa225e235875483dad3f17e2999945753334d2ff7080",
+                "base_sha256": "e892faf7800bc3af47b86f9dc4a106d27c48cc54ae6a79d8407e062820018b4c"
               }
             ]
           },
           "route": {
             "name": "denmark.route",
-            "size": 46299576,
-            "sha256": "b73b69e798c7f649f7cd1a235bc075cc01348d71cd623f834d5b2fbbc2f82f3f",
+            "size": 46300472,
+            "sha256": "734587300a14b2ef6435e1d84d2de1457017b4720199e59565aa7ae7043dec7d",
             "patches": [
               {
-                "name": "denmark.route.from-cf6ec57d071c.patch",
-                "size": 356190,
-                "sha256": "f65816f3e3257c9656501d2df89201155985d82d446d092ae85e622f618371dc",
-                "base_sha256": "cf6ec57d071c5beb7992aa3a0cb305f26ec2c9cb6f27bb31b3b2ff842c2be3e8"
-              },
-              {
-                "name": "denmark.route.from-f6e16f5100e7.patch",
-                "size": 608200,
-                "sha256": "861205958eeffc3a902dd3d9d7699984e5a7dcdf7bdc55442f7a00776f517989",
-                "base_sha256": "f6e16f5100e74e08b800d84ca9fb1e0354e92a5077dfb1f0392d81b2386a84f1"
+                "name": "denmark.20261224T0800Z.route.from-b73b69e798c7.patch",
+                "size": 127128,
+                "sha256": "87e8d56320b42b99876890e2a9db291ebf6819a9fc80cdd23835e4fce4616ee0",
+                "base_sha256": "b73b69e798c7f649f7cd1a235bc075cc01348d71cd623f834d5b2fbbc2f82f3f"
               }
             ]
           },
           "areas": {
             "name": "denmark.areas",
             "size": 21023,
-            "sha256": "e189aa0e257ff2fca3a5243d4dd0b5cfab138b8e9d4a02bacc3a35b6a093e330",
+            "sha256": "d83d9b040b9c971c3201526be65b9cac9fe4fc9686471127b7de40d2717b69a0",
             "patches": [
               {
-                "name": "denmark.areas.from-4be9c4b794d4.patch",
-                "size": 126,
-                "sha256": "2ce1c7d647abbd7011ae1f617b4c056ffab8f0f89ed197fcd0cf8dfa0d5a9b84",
-                "base_sha256": "4be9c4b794d4164b751996ad6dfd9d83fb8f0442b244749bab3d29a25f04138f"
-              },
-              {
-                "name": "denmark.areas.from-27861c106cdc.patch",
+                "name": "denmark.20261224T0800Z.areas.from-e189aa0e257f.patch",
                 "size": 129,
-                "sha256": "f51f584d5eb42be05344ef287901cb1aa75fa5fc670ae80b16fbdb95d892a604",
-                "base_sha256": "27861c106cdc2b8a0cc2ee6ede46f28dbf68fcdc74359e11a15cdae0e989f80f"
+                "sha256": "d4ff674048cf357ee58eaa3bab9bf3bc0658e7ae146c9d0d8b8b27b5ed7f0169",
+                "base_sha256": "e189aa0e257ff2fca3a5243d4dd0b5cfab138b8e9d4a02bacc3a35b6a093e330"
               }
             ]
           },
           "search": {
             "name": "denmark.search",
-            "size": 43503962,
-            "sha256": "ed67e2429ca9c912664cbbd74126089a521033f166239187bfee8cb22f109510",
+            "size": 43504402,
+            "sha256": "d1b062b7708bb10e46982393d24ae12296fdb3f5c2518a22f39c1521852d3fcf",
             "patches": [
               {
-                "name": "denmark.search.from-e2ec607b92ef.patch",
-                "size": 1910,
-                "sha256": "1fb3848179c5edee715479e22e676e40d274d42399b1abd92d4f9ee4b9bc5176",
-                "base_sha256": "e2ec607b92ef5600009037ab973041a7176f2d8bd70bb0a7514a41846d195cd6"
-              },
-              {
-                "name": "denmark.search.from-7f80ac46172b.patch",
-                "size": 5942,
-                "sha256": "461b65b18deb23444bafa3ab333f1e065a1d57bb1f0fc7cd1efde89fda27ca45",
-                "base_sha256": "7f80ac46172b169965d4fbd0c3b746e978432f19281782376f7bd4ca0c968109"
+                "name": "denmark.20261224T0800Z.search.from-ed67e2429ca9.patch",
+                "size": 1375,
+                "sha256": "c7a63ab8cf11910462d2445215dad3d21b21e5f16732f67d02e96e3126ba37c0",
+                "base_sha256": "ed67e2429ca9c912664cbbd74126089a521033f166239187bfee8cb22f109510"
               }
             ]
           }
@@ -3134,38 +3110,6 @@
             "20261222",
             "20261223",
             "20261224"
-          ]
-        },
-        "bundle": {
-          "name": "denmark.tar.zst",
-          "size": 181139708,
-          "sha256": "26bceff381111eb21ab2ca1431631b9aded5fd9d63280461bcd8636bd80463b3",
-          "members": [
-            {
-              "name": "denmark.1m.hxb",
-              "size": 128118360,
-              "sha256": "e892faf7800bc3af47b86f9dc4a106d27c48cc54ae6a79d8407e062820018b4c"
-            },
-            {
-              "name": "denmark.route",
-              "size": 46299576,
-              "sha256": "b73b69e798c7f649f7cd1a235bc075cc01348d71cd623f834d5b2fbbc2f82f3f"
-            },
-            {
-              "name": "denmark.areas",
-              "size": 21023,
-              "sha256": "e189aa0e257ff2fca3a5243d4dd0b5cfab138b8e9d4a02bacc3a35b6a093e330"
-            },
-            {
-              "name": "denmark.search",
-              "size": 43503962,
-              "sha256": "ed67e2429ca9c912664cbbd74126089a521033f166239187bfee8cb22f109510"
-            },
-            {
-              "name": "denmark.coverage.geojson",
-              "size": 2184,
-              "sha256": "4b4e32285ac37e19b46f253333b44619fe7fc7a0cd3b527586e2a4f01d2e6fd2"
-            }
           ]
         }
       }
@@ -14309,6 +14253,6 @@
       }
     }
   },
-  "updated": "2026-12-24T09:15:01Z",
+  "updated": "2026-12-24T09:15:20Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
