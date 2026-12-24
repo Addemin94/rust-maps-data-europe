@@ -7182,13 +7182,13 @@
         "source": "openstreetmap.fr-europe"
       },
       "head": {
-        "build": "20261224T0100Z",
-        "release": "data-2026-12-24-r51487243420",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-24T01:00:00Z",
-        "sequenceNumber": 125178,
-        "built": "2026-12-24T02:31:41Z",
+        "build": "20261224T0800Z",
+        "release": "patches-2026-12-24",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-24T08:00:00Z",
+        "sequenceNumber": 125185,
+        "built": "2026-12-24T09:23:54Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "fa0406ce78d422fe",
         "epoch_started": "2026-12-11T23:24:36Z",
@@ -7200,7 +7200,7 @@
             "logical_sha256": "1b5229513078e8def64539d642ef125682100c82e6c60382377c4a9bb3212c9a",
             "patches": [
               {
-                "name": "liechtenstein.1m.from-898a6edaff9e.patch",
+                "name": "liechtenstein.20261224T0800Z.1m.from-898a6edaff9e.patch",
                 "size": 1002,
                 "sha256": "28494c2c28b7d66bd9ae20c80819ed0ad3612314beed8426e601271aee0c17f7",
                 "base_sha256": "898a6edaff9e77dff6e11ac92552d980b7b841396c99fc60bd25547c63948908"
@@ -7210,19 +7210,13 @@
           "route": {
             "name": "liechtenstein.route",
             "size": 334824,
-            "sha256": "e58c3af5b86206d324b00e8f20b8b14ac81f27c392fe26749535d1e6b7ae023c",
+            "sha256": "5cee0951acd1676c315c1ba9983c1d36370ed0a7d31914aa4d6291cae00e9b60",
             "patches": [
               {
-                "name": "liechtenstein.route.from-82020bf50943.patch",
+                "name": "liechtenstein.20261224T0800Z.route.from-e58c3af5b862.patch",
                 "size": 1657,
-                "sha256": "37c5e4c9ecf9846b938d94953acaa13cd173d0269b8b2da32cc4a52ea5cfc1a9",
-                "base_sha256": "82020bf509436cbf072d690c923973f16de7e169cf1007a46baaa395b200942c"
-              },
-              {
-                "name": "liechtenstein.route.from-b343cc5fac0b.patch",
-                "size": 1657,
-                "sha256": "5590412c10ae60ea70742ea14ecf084969640021cae2cb773647cd482305197a",
-                "base_sha256": "b343cc5fac0b973e6d85976603ff45b2a022963611a74eb227d0d0b997cf94ef"
+                "sha256": "00ff24e8919afc97382364d84f476afdbb653f15d2adc0311b9f2e03d29649b8",
+                "base_sha256": "e58c3af5b86206d324b00e8f20b8b14ac81f27c392fe26749535d1e6b7ae023c"
               }
             ]
           },
@@ -7232,7 +7226,7 @@
             "sha256": "e0c0347ea79bcce6226a40f4608009a3e2aced85eec5b336976091edf9fa01ba",
             "patches": [
               {
-                "name": "liechtenstein.areas.from-e0c0347ea79b.patch",
+                "name": "liechtenstein.20261224T0800Z.areas.from-e0c0347ea79b.patch",
                 "size": 107,
                 "sha256": "9de5e2c73f20e9a7f201698ce74f6ef18d226bbfd5987be0f28198c0e5bbccf8",
                 "base_sha256": "e0c0347ea79bcce6226a40f4608009a3e2aced85eec5b336976091edf9fa01ba"
@@ -7245,7 +7239,7 @@
             "sha256": "2f8d5ec7e591c9f6be64189c38fb6096b493b0601dd2a20d248c36527119984a",
             "patches": [
               {
-                "name": "liechtenstein.search.from-2f8d5ec7e591.patch",
+                "name": "liechtenstein.20261224T0800Z.search.from-2f8d5ec7e591.patch",
                 "size": 596,
                 "sha256": "447fa9c9364c9927c42339204407adf9d389c684b9d628cefbe721e9b3a00ac0",
                 "base_sha256": "2f8d5ec7e591c9f6be64189c38fb6096b493b0601dd2a20d248c36527119984a"
@@ -7268,38 +7262,6 @@
             "20261222",
             "20261223",
             "20261224"
-          ]
-        },
-        "bundle": {
-          "name": "liechtenstein.tar.zst",
-          "size": 1539845,
-          "sha256": "0d8aaa2e21b2a987635055d12d40c8ad59e1835b8d363a3847d1f889f6c701fc",
-          "members": [
-            {
-              "name": "liechtenstein.1m.hxb",
-              "size": 1106015,
-              "sha256": "898a6edaff9e77dff6e11ac92552d980b7b841396c99fc60bd25547c63948908"
-            },
-            {
-              "name": "liechtenstein.route",
-              "size": 334824,
-              "sha256": "e58c3af5b86206d324b00e8f20b8b14ac81f27c392fe26749535d1e6b7ae023c"
-            },
-            {
-              "name": "liechtenstein.areas",
-              "size": 892,
-              "sha256": "e0c0347ea79bcce6226a40f4608009a3e2aced85eec5b336976091edf9fa01ba"
-            },
-            {
-              "name": "liechtenstein.search",
-              "size": 329790,
-              "sha256": "2f8d5ec7e591c9f6be64189c38fb6096b493b0601dd2a20d248c36527119984a"
-            },
-            {
-              "name": "liechtenstein.coverage.geojson",
-              "size": 45971,
-              "sha256": "8c2eb14e6ae2bb9470f1ae3d0a5892f83cfba41c1f595d5e538c5da9d2d1ba11"
-            }
           ]
         }
       }
@@ -12629,6 +12591,6 @@
       }
     }
   },
-  "updated": "2026-12-24T09:23:45Z",
+  "updated": "2026-12-24T09:24:04Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
