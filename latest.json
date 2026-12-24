@@ -11018,40 +11018,52 @@
         "source": "openstreetmap.fr"
       },
       "head": {
-        "build": "20261224T0800Z",
+        "build": "20261224T1600Z",
         "release": "patches-2026-12-24",
         "full": false,
         "level": 0,
-        "timestamp": "2026-12-24T08:00:00Z",
-        "sequenceNumber": 125185,
-        "built": "2026-12-24T09:06:27Z",
+        "timestamp": "2026-12-24T16:00:00Z",
+        "sequenceNumber": 125193,
+        "built": "2026-12-24T16:47:23Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "66c59fa64ca9b0a0",
         "epoch_started": "2026-12-11T23:48:47Z",
         "files": {
           "hxb": {
             "name": "spain.1m.hxb",
-            "size": 396336713,
-            "sha256": "98bf4a4b2ad1284e677d1a10de7f204164e797726293d2c4988c2f8681e6cfd6",
-            "logical_sha256": "e4b36f5491f083e6a587a0c24bf2a328bf37a91660e530b102cd473730697457",
+            "size": 396460237,
+            "sha256": "053499caf8d435939f3cda57ccc48d4575bebe963bb8742248773036f26bd210",
+            "logical_sha256": "55c5bd3674b2954516a74f6e7d6b3053ceaf614a6552bd07886d815e9850aedc",
             "patches": [
               {
-                "name": "spain.20261224T0800Z.1m.from-1c847c4dc0a9.patch",
-                "size": 1245362,
-                "sha256": "b258e50bee32d5af8ced53c8f759207a3ec529729f3cc66ebf653a4e2763e0ed",
+                "name": "spain.20261224T1600Z.1m.from-98bf4a4b2ad1.patch",
+                "size": 9062307,
+                "sha256": "3fef000ef39858e5921dede47254d995b393ba0fa98dc561d1c4e67385ffed88",
+                "base_sha256": "98bf4a4b2ad1284e677d1a10de7f204164e797726293d2c4988c2f8681e6cfd6"
+              },
+              {
+                "name": "spain.20261224T1600Z.1m.from-1c847c4dc0a9.patch",
+                "size": 9906596,
+                "sha256": "c6a2e6374dc81781740ee963eac0d0c5cb072a312962802b48658b742e6519e6",
                 "base_sha256": "1c847c4dc0a9232e62f28d3349d68c466382939b2cc70cc8cad416b669da81b7"
               }
             ]
           },
           "route": {
             "name": "spain.route",
-            "size": 215360856,
-            "sha256": "aea778019f1e1a9b3947057b0b61ef141222111e4d04c02743ede4c23ef34998",
+            "size": 215405840,
+            "sha256": "58ac7ffe8fdcd789527916757bdca791c53920b93cbbc80ac72850f6f60107ad",
             "patches": [
               {
-                "name": "spain.20261224T0800Z.route.from-c9205afe0b0e.patch",
-                "size": 738032,
-                "sha256": "59d91b51109ef63928838252da2819c400112dcfb0d218bfce88c423dccfc172",
+                "name": "spain.20261224T1600Z.route.from-aea778019f1e.patch",
+                "size": 1094914,
+                "sha256": "d8468ac5b42d7117787d96db5b570c46dc40260bb14c9a2584fbfb87423691ea",
+                "base_sha256": "aea778019f1e1a9b3947057b0b61ef141222111e4d04c02743ede4c23ef34998"
+              },
+              {
+                "name": "spain.20261224T1600Z.route.from-c9205afe0b0e.patch",
+                "size": 1130064,
+                "sha256": "bb3bca80d5acd7a71fc44e56fee679a0c93e6faf9e1ecc1cdb62503c2df06010",
                 "base_sha256": "c9205afe0b0e5077d9e9de17d009c601dbb531f712fab9c300bb323a2d737170"
               }
             ]
@@ -11059,25 +11071,37 @@
           "areas": {
             "name": "spain.areas",
             "size": 1088330,
-            "sha256": "4b83bcbb39902705e6314208dcdb1ae12d357f39f91b4ec34225c5aa1ff021b0",
+            "sha256": "d37594281e13280f1d654532bf93894fe7af1f255c6be9e8f7258d027d21554e",
             "patches": [
               {
-                "name": "spain.20261224T0800Z.areas.from-2258aa5d54e5.patch",
-                "size": 328,
-                "sha256": "9f2911e4fb28013cf09f66121c2fa8bad52b246f5ded0bb13ac8422a0a1af318",
+                "name": "spain.20261224T1600Z.areas.from-4b83bcbb3990.patch",
+                "size": 12365,
+                "sha256": "5c8d67609772a307e38cc1e9cd327512721553160e96dcbc87d3b457eb82f7f2",
+                "base_sha256": "4b83bcbb39902705e6314208dcdb1ae12d357f39f91b4ec34225c5aa1ff021b0"
+              },
+              {
+                "name": "spain.20261224T1600Z.areas.from-2258aa5d54e5.patch",
+                "size": 12509,
+                "sha256": "a790e8aad712296810a8f1fafa48024cea7ddd8dab1347d58fec951a208825e3",
                 "base_sha256": "2258aa5d54e5a0737279f43589fc304de19f4f19a965ebf2c080b9490cbef2e0"
               }
             ]
           },
           "search": {
             "name": "spain.search",
-            "size": 180519376,
-            "sha256": "9b167445170a894fc80cad969dadac65f333fc82b54665ff00a7ce39e45c36f6",
+            "size": 180539752,
+            "sha256": "eeea7064d52002545c90c89417a029c687b4083d2a3e9917109cc2e6b715d24c",
             "patches": [
               {
-                "name": "spain.20261224T0800Z.search.from-7601fa3bc94f.patch",
-                "size": 2311,
-                "sha256": "48542f23918e2c381e18b7b13fd5f2d7076608e6364652b857ece82d454eeaf5",
+                "name": "spain.20261224T1600Z.search.from-9b167445170a.patch",
+                "size": 19019,
+                "sha256": "c888018dd25e953baf84cd1fb277428459a829b2aaa007ff256b5daa1aeac458",
+                "base_sha256": "9b167445170a894fc80cad969dadac65f333fc82b54665ff00a7ce39e45c36f6"
+              },
+              {
+                "name": "spain.20261224T1600Z.search.from-7601fa3bc94f.patch",
+                "size": 20535,
+                "sha256": "8d3cd193017568834a92c980d528646b96c380e051c2a7ec1efc88005227df59",
                 "base_sha256": "7601fa3bc94f14b6b52c6c8209935f140d58ad96051df0d59a859f01fbeb7402"
               }
             ]
@@ -12357,6 +12381,6 @@
       }
     }
   },
-  "updated": "2026-12-24T16:48:01Z",
+  "updated": "2026-12-24T16:48:10Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
