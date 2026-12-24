@@ -1,0 +1,142 @@
+{
+ "builds": [
+  {
+   "build": "20261224T0100Z",
+   "built": "2026-12-24T02:23:08Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "greece.1m.hxb",
+      "sha256": "d219a2b2be4fabc8b3e8f6c0c703dd4b7e11ba153ca9f344328f65e0372224bb",
+      "size": 81148621
+     },
+     {
+      "name": "greece.route",
+      "sha256": "8ec715d4a30b00dc5de8da767de3896215bc5884336775ebee26879eb7c688f5",
+      "size": 45422696
+     },
+     {
+      "name": "greece.areas",
+      "sha256": "71f84b0096f0c1293ed50224d7b153095202a7d37ad1ff83cfac831313057bec",
+      "size": 214412
+     },
+     {
+      "name": "greece.search",
+      "sha256": "aa3dd133b54da37c13b4332273212a9a5a2aff090bc7d2434d7b8d68c55e7f9c",
+      "size": 27202117
+     },
+     {
+      "name": "greece.coverage.geojson",
+      "sha256": "226e3042941c9e1fdfc9ee9d34c98f7c2433137143acb7763dfed27806c89547",
+      "size": 300260
+     }
+    ],
+    "name": "greece.tar.zst",
+    "sha256": "76120765ac4d87f7b2da9149754120bec710b954da72cb461f9eeac1dd052744",
+    "size": 123019583
+   },
+   "epoch": "f14adc8b7690f02e",
+   "epoch_started": "2026-12-11T23:15:58Z",
+   "files": {
+    "areas": {
+     "name": "greece.areas",
+     "sha256": "71f84b0096f0c1293ed50224d7b153095202a7d37ad1ff83cfac831313057bec",
+     "size": 214412
+    },
+    "hxb": {
+     "logical_sha256": "88657c90935a8ef82cade1e61fe15254842ab3a2b2c01a44e7b9cb98c0ea529a",
+     "name": "greece.1m.hxb",
+     "sha256": "d219a2b2be4fabc8b3e8f6c0c703dd4b7e11ba153ca9f344328f65e0372224bb",
+     "size": 81148621
+    },
+    "route": {
+     "name": "greece.route",
+     "sha256": "8ec715d4a30b00dc5de8da767de3896215bc5884336775ebee26879eb7c688f5",
+     "size": 45422696
+    },
+    "search": {
+     "name": "greece.search",
+     "sha256": "aa3dd133b54da37c13b4332273212a9a5a2aff090bc7d2434d7b8d68c55e7f9c",
+     "size": 27202117
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "811c98a96f391dc4a93947620113363ce1b846f1e4a1614eabca07a2a5430100",
+      "from": "20261223T2100Z",
+      "name": "greece.areas.from-811c98a96f39.patch",
+      "sha256": "68fcda625887d2759d72b3d3c637f2fa3a58031513dd01758e0a171be52039be",
+      "size": 158
+     },
+     {
+      "base_sha256": "84d286da9c9fd14ec2bd2447b1705718f0e8912dc5fbb2fe20ae83cc74495b6a",
+      "from": "20261223T0200Z",
+      "name": "greece.areas.from-84d286da9c9f.patch",
+      "sha256": "20d709980b5d68381e987130e9e6dff1e314e531801be2de284c491095795c8a",
+      "size": 354
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "5dcb710bbddab5c1f2c9e00d764b0f20d80f38ca66705b9067f86c08e0d0889a",
+      "from": "20261223T2100Z",
+      "name": "greece.1m.from-5dcb710bbdda.patch",
+      "sha256": "e09123a40af137b5294fd0e024e6807e504eeb64d93068e4b91f4ad6cfd09444",
+      "size": 540649
+     },
+     {
+      "base_sha256": "ecd768ff1b422814cff1d92ed44483e6561d82a99c30a386f4931287cb19603e",
+      "from": "20261223T0200Z",
+      "name": "greece.1m.from-ecd768ff1b42.patch",
+      "sha256": "4f9de5029982596928b7e3977cb37858f926f6c376e724c47f82862064bc0f8c",
+      "size": 2041230
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "19b0e78016b140032f25374f78099c3d05984927944f4bb0cee88886e3794557",
+      "from": "20261223T2100Z",
+      "name": "greece.route.from-19b0e78016b1.patch",
+      "sha256": "d95772abb00caf121a162c0a67da7979349c0c4b2ffd45a3a8fe33976e0fb014",
+      "size": 94166
+     },
+     {
+      "base_sha256": "161de22ebc73a6e134bd7e0bc1411788b7112e5f684adc7f2602e7fe10c69efd",
+      "from": "20261223T0200Z",
+      "name": "greece.route.from-161de22ebc73.patch",
+      "sha256": "b1fde4438072fc994e6607eae3e949fb65f7bd064a8f4bda3cadf3f8893f76e8",
+      "size": 2066120
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "b9c311f3a1e3edcdf695c2c7b2c08da772518700b74178d3f63b8f048c91eecd",
+      "from": "20261223T2100Z",
+      "name": "greece.search.from-b9c311f3a1e3.patch",
+      "sha256": "787d3a74e159c1e9f70d73fa712ecc5c6bec2df6749245cc76201662bc787db2",
+      "size": 1064
+     },
+     {
+      "base_sha256": "b00248b556868d552e8d5663d59ef7219f97c674c9ad89bd21d2eff749d8862e",
+      "from": "20261223T0200Z",
+      "name": "greece.search.from-b00248b55686.patch",
+      "sha256": "3c5cbba73d6bb513b586968873dd8a81b59b4a52a773d9f4effbc6240c5739b4",
+      "size": 5275
+     }
+    ]
+   },
+   "region": "greece",
+   "release": "data-2026-12-24-r51487243420",
+   "sequenceNumber": 125178,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T01:00:00Z"
+  }
+ ],
+ "day": "20261224",
+ "epoch": "f14adc8b7690f02e",
+ "region": "greece",
+ "schema": 1
+}
