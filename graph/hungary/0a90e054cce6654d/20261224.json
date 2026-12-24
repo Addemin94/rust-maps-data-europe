@@ -133,6 +133,80 @@
    "sequenceNumber": 125178,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-24T01:00:00Z"
+  },
+  {
+   "build": "20261224T0800Z",
+   "built": "2026-12-24T09:17:36Z",
+   "epoch": "0a90e054cce6654d",
+   "epoch_started": "2026-12-11T23:19:05Z",
+   "files": {
+    "areas": {
+     "name": "hungary.areas",
+     "sha256": "4f943b120221b11916c02195eb91d58e3c40ba2094a865b1dbb16a9f8641cbf3",
+     "size": 430111
+    },
+    "hxb": {
+     "logical_sha256": "3d819c10098e0c9a54c83fbcb5b370ca632f0fb31b778925429d8d6190c12025",
+     "name": "hungary.1m.hxb",
+     "sha256": "ba5337bc939650fe557ae86a3e830b77222626bf0cb54c69a3334d2f50c1d728",
+     "size": 92510383
+    },
+    "route": {
+     "name": "hungary.route",
+     "sha256": "1b9a8c2a56b491d8e9cc40fedff98c4310a7a3748b6aa767162270734f0fc0cf",
+     "size": 34504072
+    },
+    "search": {
+     "name": "hungary.search",
+     "sha256": "391b83331d1eadedfa88273f3d60c64f4d5c80fe5342886519304c9decc153da",
+     "size": 31441847
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "80efdd591a7ac19cae3654891a3c261f55483909f93c57682d80d0bd0cc230af",
+      "from": "20261224T0100Z",
+      "name": "hungary.20261224T0800Z.areas.from-80efdd591a7a.patch",
+      "sha256": "4613e2486d773e7472a206a2407a6776ce32d1ee1ab8568c4b7ab879854460e0",
+      "size": 231
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "528f0723f44760e5860e708f17f566811743702c9ba8be2885a75775745c94ef",
+      "from": "20261224T0100Z",
+      "name": "hungary.20261224T0800Z.1m.from-528f0723f447.patch",
+      "sha256": "6f84656609d07bc91fe99ba264ab424435e2708f4c9898978289886949d1d2ab",
+      "size": 908749
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "7c768586e89739b7c5e7835de525bf755893fbdee5b989570909963f2aa892ab",
+      "from": "20261224T0100Z",
+      "name": "hungary.20261224T0800Z.route.from-7c768586e897.patch",
+      "sha256": "f4e71bf173260342752462134a9ac41fc7664cb06995e7560ea22eeae8e4e6b6",
+      "size": 108607
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "7e6ded84ee6385c95544244c51d5d0b89eac0a2e0e1eb8dbe4b3351a44507340",
+      "from": "20261224T0100Z",
+      "name": "hungary.20261224T0800Z.search.from-7e6ded84ee63.patch",
+      "sha256": "eb1c3e440e116454cccd55b2a01b30961722ef8792d0af382c9b7409f9fe7b23",
+      "size": 2714
+     }
+    ]
+   },
+   "region": "hungary",
+   "release": "patches-2026-12-24",
+   "sequenceNumber": 125185,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T08:00:00Z"
   }
  ],
  "day": "20261224",
