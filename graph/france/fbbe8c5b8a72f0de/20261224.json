@@ -1,0 +1,142 @@
+{
+ "builds": [
+  {
+   "build": "20261224T0100Z",
+   "built": "2026-12-24T02:30:28Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "france.1m.hxb",
+      "sha256": "fd6f1895b83411c747fe279ad396999b7e58d5fc4c97bf27fafe82765de0587f",
+      "size": 1289915850
+     },
+     {
+      "name": "france.route",
+      "sha256": "84126c7bba9b29c3b7f62e7d8246da238413403abe94bf8e1f5ff1d744e57a7b",
+      "size": 465786224
+     },
+     {
+      "name": "france.areas",
+      "sha256": "29204da13212573aff6b53b4d4e366b417b7e44fdc692725e0ecf7a9b06fb6a6",
+      "size": 3352542
+     },
+     {
+      "name": "france.search",
+      "sha256": "cac4ad4cc7aceb8ebed8ab0d94ce953eaf5fdd6f96ec8f2deb4f4188a4c8d1a1",
+      "size": 397331660
+     },
+     {
+      "name": "france.coverage.geojson",
+      "sha256": "9c1cf0cc5e6bd43636985073b11965dfc8a6f145f3018aa047ddf89711dcf859",
+      "size": 7912
+     }
+    ],
+    "name": "france.tar.zst",
+    "sha256": "47722a13bf6ca8b4949cb1b0c57cf4017a64e13cdde9ccb87d9aef54604a7b34",
+    "size": 1794845174
+   },
+   "epoch": "fbbe8c5b8a72f0de",
+   "epoch_started": "2026-12-11T23:50:35Z",
+   "files": {
+    "areas": {
+     "name": "france.areas",
+     "sha256": "29204da13212573aff6b53b4d4e366b417b7e44fdc692725e0ecf7a9b06fb6a6",
+     "size": 3352542
+    },
+    "hxb": {
+     "logical_sha256": "fc205322ab8b4eabb92cf327665e15331d4cedfe4c27bd5df785d5fe56c3f0e0",
+     "name": "france.1m.hxb",
+     "sha256": "fd6f1895b83411c747fe279ad396999b7e58d5fc4c97bf27fafe82765de0587f",
+     "size": 1289915850
+    },
+    "route": {
+     "name": "france.route",
+     "sha256": "84126c7bba9b29c3b7f62e7d8246da238413403abe94bf8e1f5ff1d744e57a7b",
+     "size": 465786224
+    },
+    "search": {
+     "name": "france.search",
+     "sha256": "cac4ad4cc7aceb8ebed8ab0d94ce953eaf5fdd6f96ec8f2deb4f4188a4c8d1a1",
+     "size": 397331660
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "569378a9c9280859ffe3085d9c650dfec91e73ec732dca10fed79e5efe022300",
+      "from": "20261223T2100Z",
+      "name": "france.areas.from-569378a9c928.patch",
+      "sha256": "82197bb7348522a98122066bbf2000393b99e3a2ef19cd66740ef7a284028641",
+      "size": 174316
+     },
+     {
+      "base_sha256": "8b6cde9b88fb37a5816b9b80549bf42416cb47dab33cada1ea12480bd9f66b57",
+      "from": "20261223T0200Z",
+      "name": "france.areas.from-8b6cde9b88fb.patch",
+      "sha256": "53ecac8c5fcda28e731c4624cc6ad936f3d1ddb7488677c41ba797755181915a",
+      "size": 186130
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "95e8f3047286f2208cba6fc31c711d0807750f4c170ed8dfd88a075e462b4534",
+      "from": "20261223T2100Z",
+      "name": "france.1m.from-95e8f3047286.patch",
+      "sha256": "0ce2ab84b0c7bfb55ec5ea6a5e90d2a54ad87caf7b6f92ffcbac2f3f98993f6a",
+      "size": 10417574
+     },
+     {
+      "base_sha256": "d99ed529b403134e5e2dba3584838534065391895acfb05c4208ac9946081b21",
+      "from": "20261223T0200Z",
+      "name": "france.1m.from-d99ed529b403.patch",
+      "sha256": "290351dbf706f52d3ebf6066f24c734be83a4fa5be49b5d3dcb870f44d2ed3b5",
+      "size": 71203843
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "ac68ea3f6d57975ea88b571cc6ea77d1b942f265556fa476b8f37caa3c5a91c1",
+      "from": "20261223T2100Z",
+      "name": "france.route.from-ac68ea3f6d57.patch",
+      "sha256": "e51fa0b0666e4b1667e90b669916dbbcfee2e6f8814202ff7d58ba03b1962dcf",
+      "size": 824919
+     },
+     {
+      "base_sha256": "23be6b2ed0ea5ead6c35f1a2ec0eb4d141b3940577255118a7300d43a3d866ee",
+      "from": "20261223T0200Z",
+      "name": "france.route.from-23be6b2ed0ea.patch",
+      "sha256": "7a1300ac03851e50691e82bbe814bd8e89fe34635280dc9e3bdfe8983b89330a",
+      "size": 5827706
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "37995d20b8d44e51f8193f81560f2a274085b52effda482fd53bddb26f583c5c",
+      "from": "20261223T2100Z",
+      "name": "france.search.from-37995d20b8d4.patch",
+      "sha256": "7a01e163ab47d9c66596ad5e2f10c9955e5c602297de77c1928b1070e0440325",
+      "size": 13651
+     },
+     {
+      "base_sha256": "daffadfcfd72f7d1343dc19b0eadbed116d846f4c7a3f47ba9bf4f46ffc33e2c",
+      "from": "20261223T0200Z",
+      "name": "france.search.from-daffadfcfd72.patch",
+      "sha256": "559a5cd3ce94bb9f55f548da61c6dfcc2eaae8647650114df355a89a2e8b4db7",
+      "size": 95897
+     }
+    ]
+   },
+   "region": "france",
+   "release": "data-2026-12-24-r51487243420",
+   "sequenceNumber": 125178,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T01:00:00Z"
+  }
+ ],
+ "day": "20261224",
+ "epoch": "fbbe8c5b8a72f0de",
+ "region": "france",
+ "schema": 1
+}
