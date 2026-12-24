@@ -207,6 +207,87 @@
    "sequenceNumber": 125185,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-24T08:00:00Z"
+  },
+  {
+   "build": "20261224T1600Z",
+   "built": "2026-12-24T17:03:44Z",
+   "epoch": "d443d2b866559701",
+   "epoch_started": "2026-12-11T23:14:06Z",
+   "files": {
+    "areas": {
+     "name": "guernsey.areas",
+     "sha256": "63be0f06ee04c1ac1d90570d0ea757205be762cb3e41a2b5e94291b6c4535139",
+     "size": 1645
+    },
+    "hxb": {
+     "logical_sha256": "41dc8af7413d7580ae0e09150f9d7e65b4e63c4bb4a090e7dc6f94799dc49e3d",
+     "name": "guernsey.1m.hxb",
+     "sha256": "63ec1ae98f7f6532831ca9052496f8dad95085df45a2dc1cb108a9456b9a94b4",
+     "size": 600850
+    },
+    "route": {
+     "name": "guernsey.route",
+     "sha256": "48a31993b4f1b4d091b121b542dc753998697af1e4f51d265e5e7a2ab7334621",
+     "size": 186888
+    },
+    "search": {
+     "name": "guernsey.search",
+     "sha256": "59a76a910af41e5f87ffada224a0f4c3d222b17d8572e0b22884cd04e6da6fc9",
+     "size": 306703
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "63be0f06ee04c1ac1d90570d0ea757205be762cb3e41a2b5e94291b6c4535139",
+      "from": "20261224T0100Z",
+      "name": "guernsey.20261224T1600Z.areas.from-63be0f06ee04.patch",
+      "sha256": "8641b912829f6886f5f423289da12665732a212698f85b2744261fd30469fc75",
+      "size": 107
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "63ec1ae98f7f6532831ca9052496f8dad95085df45a2dc1cb108a9456b9a94b4",
+      "from": "20261224T0100Z",
+      "name": "guernsey.20261224T1600Z.1m.from-63ec1ae98f7f.patch",
+      "sha256": "8e0c61ea4b6834a6a5857c1cb56a14df8589f70d510c982b1198f4d46f5cb7a3",
+      "size": 1002
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "1a26267a70f1ed9bbb5d14ab2beed426207766cf2bd7facdafec0c6566e4d33a",
+      "from": "20261224T0800Z",
+      "name": "guernsey.20261224T1600Z.route.from-1a26267a70f1.patch",
+      "sha256": "aea74e0de49ba49abf381cb0cba024d807e1c9cdaa8c9e53cd62eec2c546e279",
+      "size": 1653
+     },
+     {
+      "base_sha256": "da86d61878eb344130b555b0ff095d137145b477cbc11ae1d1415fb28cccdf07",
+      "from": "20261224T0100Z",
+      "name": "guernsey.20261224T1600Z.route.from-da86d61878eb.patch",
+      "sha256": "8383dae7a536e12f1b1f514c9125aadb250303b119591fae22c706b2d109989e",
+      "size": 1653
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "59a76a910af41e5f87ffada224a0f4c3d222b17d8572e0b22884cd04e6da6fc9",
+      "from": "20261224T0100Z",
+      "name": "guernsey.20261224T1600Z.search.from-59a76a910af4.patch",
+      "sha256": "a3b08eeb499b3fe540ad5295072f739cc2a518c16569ec0fcc34177136427cdf",
+      "size": 597
+     }
+    ]
+   },
+   "region": "guernsey",
+   "release": "patches-2026-12-24",
+   "sequenceNumber": 125193,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T16:00:00Z"
   }
  ],
  "day": "20261224",
