@@ -1,0 +1,121 @@
+{
+ "builds": [
+  {
+   "build": "20261224T0100Z",
+   "built": "2026-12-24T02:31:47Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "andorra.1m.hxb",
+      "sha256": "7a0b6fcda8429760d8a433826972d8e2fc75409df1bc11bd35f5a73845e871d7",
+      "size": 1162498
+     },
+     {
+      "name": "andorra.route",
+      "sha256": "4c2797dec39261004e101d9e9f26c5a18dd9093ad37a934a23be55f79bf6208b",
+      "size": 208472
+     },
+     {
+      "name": "andorra.areas",
+      "sha256": "45dcbb9f5ca5e8c63d5ab2156cfb0760ce3f18494bcfc43fa77d3d16c36168bb",
+      "size": 1289
+     },
+     {
+      "name": "andorra.search",
+      "sha256": "ef7959eed269f0ff0dad33c136344a0f100fdf74a7a80b8086156865320c8b8e",
+      "size": 259146
+     },
+     {
+      "name": "andorra.coverage.geojson",
+      "sha256": "d407c44abc1dce3f6b0f98f59674a04075ebcd3243e1c48858c9d9c1352e8ca4",
+      "size": 3227
+     }
+    ],
+    "name": "andorra.tar.zst",
+    "sha256": "ead51c559a8e3e63d8eabbfac6bcd927e42fa8472f9c9b0e549079722451ca47",
+    "size": 1423241
+   },
+   "epoch": "3e1039fef17755a5",
+   "epoch_started": "2026-12-11T23:03:17Z",
+   "files": {
+    "areas": {
+     "name": "andorra.areas",
+     "sha256": "45dcbb9f5ca5e8c63d5ab2156cfb0760ce3f18494bcfc43fa77d3d16c36168bb",
+     "size": 1289
+    },
+    "hxb": {
+     "logical_sha256": "1e3f512c975356ba8a9463510c4a39ab1213057a540ea0979d96c8cff867ab1d",
+     "name": "andorra.1m.hxb",
+     "sha256": "7a0b6fcda8429760d8a433826972d8e2fc75409df1bc11bd35f5a73845e871d7",
+     "size": 1162498
+    },
+    "route": {
+     "name": "andorra.route",
+     "sha256": "4c2797dec39261004e101d9e9f26c5a18dd9093ad37a934a23be55f79bf6208b",
+     "size": 208472
+    },
+    "search": {
+     "name": "andorra.search",
+     "sha256": "ef7959eed269f0ff0dad33c136344a0f100fdf74a7a80b8086156865320c8b8e",
+     "size": 259146
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "45dcbb9f5ca5e8c63d5ab2156cfb0760ce3f18494bcfc43fa77d3d16c36168bb",
+      "from": "20261223T0200Z",
+      "name": "andorra.areas.from-45dcbb9f5ca5.patch",
+      "sha256": "7e83094b8f7a4d973269d86f0d09194efdd813dcc577909af9867d70f025064a",
+      "size": 107
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "7a0b6fcda8429760d8a433826972d8e2fc75409df1bc11bd35f5a73845e871d7",
+      "from": "20261223T0200Z",
+      "name": "andorra.1m.from-7a0b6fcda842.patch",
+      "sha256": "1c86c16e0efb1dab552b45c7556683b98ea46442455114fe384f2371f51261ae",
+      "size": 1002
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "364bcf5e80b732940d245cd87119eb09f421ee8e0c2e5f91e775dd2bf23f8b18",
+      "from": "20261223T2100Z",
+      "name": "andorra.route.from-364bcf5e80b7.patch",
+      "sha256": "0081e6185c1371e21218a5ea0182ec996cd14edf78603b9c891c8169962f0fce",
+      "size": 1658
+     },
+     {
+      "base_sha256": "4f34b5ca76d5ae1566af32176738b474dd92ffb8bfa943ce180886e695bd5a30",
+      "from": "20261223T0200Z",
+      "name": "andorra.route.from-4f34b5ca76d5.patch",
+      "sha256": "cdabb6c36af6620f0d7d75cbc49a4be0c7366d5d9433b868c323333ad894b186",
+      "size": 1658
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "ef7959eed269f0ff0dad33c136344a0f100fdf74a7a80b8086156865320c8b8e",
+      "from": "20261223T0200Z",
+      "name": "andorra.search.from-ef7959eed269.patch",
+      "sha256": "362499a19fd9fc8cb285138897f344074635848bbabd7c73b635b197cdcdb4c8",
+      "size": 595
+     }
+    ]
+   },
+   "region": "andorra",
+   "release": "data-2026-12-24-r51487243420",
+   "sequenceNumber": 125178,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T01:00:00Z"
+  }
+ ],
+ "day": "20261224",
+ "epoch": "3e1039fef17755a5",
+ "region": "andorra",
+ "schema": 1
+}
