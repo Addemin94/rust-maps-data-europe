@@ -145,6 +145,80 @@
    "sequenceNumber": 125178,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-24T01:00:00Z"
+  },
+  {
+   "build": "20261224T0800Z",
+   "built": "2026-12-24T09:27:31Z",
+   "epoch": "43ec1b42c7b64e59",
+   "epoch_started": "2026-12-11T23:56:23Z",
+   "files": {
+    "areas": {
+     "name": "germany.areas",
+     "sha256": "b1d7855a5dae939416bf99bf188fdcc9e83f208d7662999a3115f21296706223",
+     "size": 3122029
+    },
+    "hxb": {
+     "logical_sha256": "866c50675c0dac214ae3c6e471ad93bde724e066dbde9b98562747dc88df4063",
+     "name": "germany.1m.hxb",
+     "sha256": "a19e7e234d748f1e68ee8e942f5837e25949b0ac6eefab23dff1eed872ab4853",
+     "size": 1298600807
+    },
+    "route": {
+     "name": "germany.route",
+     "sha256": "2983c2ffa68592681f0be04c23f6332fab95c9e29b93045d20867cd9f39bd185",
+     "size": 595737280
+    },
+    "search": {
+     "name": "germany.search",
+     "sha256": "c1579b8f366a4c90eca9372a20dea81f37fd8893d095e4bf3dfa628fb0e6050d",
+     "size": 485065632
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "6c7744972c3273f5631af1aeafd28e71cb117fca5f2755adb01d119d86843e10",
+      "from": "20261224T0100Z",
+      "name": "germany.20261224T0800Z.areas.from-6c7744972c32.patch",
+      "sha256": "c4c38495b374f149081f283623fd12b5b2bb738b1154f6e6b45d06f353b8e65b",
+      "size": 24974
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "331b5caf61a225230dd3e7eef4fff9338e2c75a04a2ac1b48fef84c0fde99e6f",
+      "from": "20261224T0100Z",
+      "name": "germany.20261224T0800Z.1m.from-331b5caf61a2.patch",
+      "sha256": "81f60e3833a1fa15ca8ee286e93b33616ed7f1df2e2d136a3bda8be4072d5550",
+      "size": 7576519
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "2a796f6b5f8d9c1f7061b6a95fbec0075c32f96ba21a848827515564ba37ad34",
+      "from": "20261224T0100Z",
+      "name": "germany.20261224T0800Z.route.from-2a796f6b5f8d.patch",
+      "sha256": "b3b9abc370440cfa8b61d8400b20d651a77bda968c84c743843a0c4bbd446dcf",
+      "size": 1020172
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "baa03e8ddf6ee45740ee578705d63892026ee2ad4a1add3684e01f31a982c740",
+      "from": "20261224T0100Z",
+      "name": "germany.20261224T0800Z.search.from-baa03e8ddf6e.patch",
+      "sha256": "8ccf2fb3eb63cde287e5365719922ec9ff6a963f18a345e9e9fe2cfe9e42a6c2",
+      "size": 6214
+     }
+    ]
+   },
+   "region": "germany",
+   "release": "patches-2026-12-24",
+   "sequenceNumber": 125185,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-24T08:00:00Z"
   }
  ],
  "day": "20261224",
