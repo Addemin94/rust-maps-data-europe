@@ -9117,13 +9117,13 @@
         "source": "openstreetmap.fr"
       },
       "head": {
-        "build": "20261225T0900Z",
+        "build": "20261225T1600Z",
         "release": "patches-2026-12-25",
         "full": false,
         "level": 0,
-        "timestamp": "2026-12-25T09:00:00Z",
-        "sequenceNumber": 125210,
-        "built": "2026-12-25T09:33:53Z",
+        "timestamp": "2026-12-25T16:00:00Z",
+        "sequenceNumber": 125217,
+        "built": "2026-12-25T17:05:11Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "68ba512f04dc8880",
         "epoch_started": "2026-12-11T23:24:34Z",
@@ -9131,13 +9131,19 @@
           "hxb": {
             "name": "monaco.1m.hxb",
             "size": 484422,
-            "sha256": "7c4da720717a1058cd2faff0a89d5527c077d90b1001c22c8f8eb996f7860d76",
-            "logical_sha256": "fa3cc8456bcbc062609d9c8bc0ebf60eb3e73ea0c7a8e1fd8f4a8aa792dfe707",
+            "sha256": "ec8785038275b40c76ca4d0a2653bdd115b3b27bb1f58180deefe657b4b2d403",
+            "logical_sha256": "4ad6f1d1d4730a7c5511d742b9efa52d3fa931796fab60f0ac4672f857d9ac95",
             "patches": [
               {
-                "name": "monaco.20261225T0900Z.1m.from-83dc5d9fb941.patch",
+                "name": "monaco.20261225T1600Z.1m.from-7c4da720717a.patch",
+                "size": 4728,
+                "sha256": "7e34bbfaf7bffd7d8dce107ac0618874dab7bc3d299929ddfc2d903097abd5d2",
+                "base_sha256": "7c4da720717a1058cd2faff0a89d5527c077d90b1001c22c8f8eb996f7860d76"
+              },
+              {
+                "name": "monaco.20261225T1600Z.1m.from-83dc5d9fb941.patch",
                 "size": 53563,
-                "sha256": "0d1eceff8a0ef4443b8ae493a5ea3b9c104934a7aea53fa10e0ca7d7e7a073d0",
+                "sha256": "37a809549ce78c9dfffc6938a78a100a88481d00e8b153c1adb7955e51c32728",
                 "base_sha256": "83dc5d9fb941e1f37689ef91935709969f13fe95cb948bb0c249b83bbba7d81b"
               }
             ]
@@ -9145,12 +9151,18 @@
           "route": {
             "name": "monaco.route",
             "size": 90136,
-            "sha256": "eca3181d2dc0185ca45ec7bcc2335176b779fd73fc101a9b6348830adacab4ce",
+            "sha256": "45639ce7ef821acb24bb73adfd71f4bb65523e26b20f981f44e22112a44f5cc0",
             "patches": [
               {
-                "name": "monaco.20261225T0900Z.route.from-8cdb2b5ad88e.patch",
+                "name": "monaco.20261225T1600Z.route.from-eca3181d2dc0.patch",
                 "size": 1462,
-                "sha256": "5bf27bd7cfce73a3a1081fb82a32bd09258fa57e61068a569a3f1f77f545a40a",
+                "sha256": "4360ebe0953438a6fc1622074b5cef34b7ecab16dc306e22e3c53cc2806543ea",
+                "base_sha256": "eca3181d2dc0185ca45ec7bcc2335176b779fd73fc101a9b6348830adacab4ce"
+              },
+              {
+                "name": "monaco.20261225T1600Z.route.from-8cdb2b5ad88e.patch",
+                "size": 1462,
+                "sha256": "6f476c0b1aeaac965635d852fc64aa8e5ca9d98879daa2101cdacb785a1718c2",
                 "base_sha256": "8cdb2b5ad88e35c5d1ff3622af83aa13977bc0375e8b59c4b66e9d46eb8d18ce"
               }
             ]
@@ -9158,12 +9170,18 @@
           "areas": {
             "name": "monaco.areas",
             "size": 772,
-            "sha256": "0842d65dc372127134b0012a86d517b2c8eeadd12a58b17ea9dfe6b38eda5cc0",
+            "sha256": "71eb0439057bf293d99dafe0ee69468c6276e622420b19020eb5d59bdbaa4cf8",
             "patches": [
               {
-                "name": "monaco.20261225T0900Z.areas.from-9f7cedd6b4ba.patch",
+                "name": "monaco.20261225T1600Z.areas.from-0842d65dc372.patch",
+                "size": 117,
+                "sha256": "33b8467dcb6ba4a1d6ee8d0f216b9d1075166f7211ae42a406d10ee813af015e",
+                "base_sha256": "0842d65dc372127134b0012a86d517b2c8eeadd12a58b17ea9dfe6b38eda5cc0"
+              },
+              {
+                "name": "monaco.20261225T1600Z.areas.from-9f7cedd6b4ba.patch",
                 "size": 120,
-                "sha256": "b9b52b03117bcd39675ef1313d3cc15fd12af29c74b3986c430a7352983eb51f",
+                "sha256": "4a50af958b06f25f39a4c4f8491e79628e87350c425336cdb115589a90669149",
                 "base_sha256": "9f7cedd6b4bac8c39112cb27826a2637ec575440c6c05d213158d90d2dee18cf"
               }
             ]
@@ -9171,12 +9189,18 @@
           "search": {
             "name": "monaco.search",
             "size": 139946,
-            "sha256": "801b836a7c646513cec493c10d3e4803397d9d364089f3b48121b9444a39e238",
+            "sha256": "d7f3a620b78f2cebe17599678aeb4112ebc8153098244dc40aaedd7675c2fb98",
             "patches": [
               {
-                "name": "monaco.20261225T0900Z.search.from-05c518e50dca.patch",
+                "name": "monaco.20261225T1600Z.search.from-801b836a7c64.patch",
                 "size": 598,
-                "sha256": "cceb4dc111d1af9346f7c0847a613f63bedcd8a9c4d2f7ec58fadc95a458f224",
+                "sha256": "b6f4ce4f6ab3ad4709cb800ce7153c482f2b5af6a2bac8dc609c3470a63906bd",
+                "base_sha256": "801b836a7c646513cec493c10d3e4803397d9d364089f3b48121b9444a39e238"
+              },
+              {
+                "name": "monaco.20261225T1600Z.search.from-05c518e50dca.patch",
+                "size": 598,
+                "sha256": "e5871f66bf471abf1043e37721c54172242592aa8f4dddf3990bbb8a13a33224",
                 "base_sha256": "05c518e50dcafec3d50d8032bc97c14b4aa78455c52e22311363703ca1f7ae93"
               }
             ]
@@ -13300,6 +13324,6 @@
       }
     }
   },
-  "updated": "2026-12-25T17:05:25Z",
+  "updated": "2026-12-25T17:05:30Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
