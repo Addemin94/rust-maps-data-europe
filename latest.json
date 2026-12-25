@@ -2374,46 +2374,52 @@
         "source": "openstreetmap.fr-europe"
       },
       "head": {
-        "build": "20261225T1600Z",
+        "build": "20261225T2100Z",
         "release": "patches-2026-12-25",
         "full": false,
         "level": 0,
-        "timestamp": "2026-12-25T16:00:00Z",
-        "sequenceNumber": 125217,
-        "built": "2026-12-25T17:03:27Z",
+        "timestamp": "2026-12-25T21:00:00Z",
+        "sequenceNumber": 125222,
+        "built": "2026-12-25T22:04:41Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "35bc71b9ab7d2a6b",
         "epoch_started": "2026-12-11T23:07:56Z",
         "files": {
           "hxb": {
             "name": "cyprus.1m.hxb",
-            "size": 10894397,
-            "sha256": "c6543cacac6cc38af8cbf3e40483c1a641dd8b06b6f90fde4eb50e69f77c3d7c",
-            "logical_sha256": "d8f1240d78eafc2f6715113a3ca4f0b30c0f43c4843cd3d58b4e23c584b81d71",
+            "size": 10895638,
+            "sha256": "61c672331a8665fad9d365cac9a536f5f44dbe0c1c1ce93f7e1e0dfd841f2d57",
+            "logical_sha256": "b90c33efe05b8df212fefce9c779fd58277dbcd52dcca9c5daee14d20aae81cf",
             "patches": [
               {
-                "name": "cyprus.20261225T1600Z.1m.from-8efa36e80845.patch",
-                "size": 71199,
-                "sha256": "a9b7c9a04cf10deb866483fb1cf303ce2caf00685fba53b91c9c4c46c684bc9b",
+                "name": "cyprus.20261225T2100Z.1m.from-c6543cacac6c.patch",
+                "size": 152521,
+                "sha256": "ae9dcb080aad19ace59d2130461a97c4b80f2568e3b230f220af360fb43fcb1d",
+                "base_sha256": "c6543cacac6cc38af8cbf3e40483c1a641dd8b06b6f90fde4eb50e69f77c3d7c"
+              },
+              {
+                "name": "cyprus.20261225T2100Z.1m.from-8efa36e80845.patch",
+                "size": 199805,
+                "sha256": "6d6fa0a478f2d2e381866e75ac1ead89565b922cd0a9734b68fb09e7ba4bd5c9",
                 "base_sha256": "8efa36e808456628a7eb3c3b7fd9de17d5d1214062146e2ed065f3a6d87796c1"
               }
             ]
           },
           "route": {
             "name": "cyprus.route",
-            "size": 5608536,
-            "sha256": "bf623790ec62bbff02b8e878bf4bad9cd367db25a28a5c91270dd931b35ac8ec",
+            "size": 5609944,
+            "sha256": "b47398473db7f010de6c8cd6773ffc7243566dc818f46643b6e3b2be1b1afcb9",
             "patches": [
               {
-                "name": "cyprus.20261225T1600Z.route.from-1e14fe5037e9.patch",
-                "size": 5330,
-                "sha256": "7f25f2eba8291bba538945d74f2e681a69a0664a078e4d899334520890f709e3",
-                "base_sha256": "1e14fe5037e9f4f8cc4d17d1b54b70de1ccf39fd6153eee8bce6459cfd1cfa8c"
+                "name": "cyprus.20261225T2100Z.route.from-bf623790ec62.patch",
+                "size": 18934,
+                "sha256": "af911fa7ca40fce388ff902b156b2507fb0f3f3a5ca32d84bbc9ceeda7b9520c",
+                "base_sha256": "bf623790ec62bbff02b8e878bf4bad9cd367db25a28a5c91270dd931b35ac8ec"
               },
               {
-                "name": "cyprus.20261225T1600Z.route.from-65527214de21.patch",
-                "size": 5330,
-                "sha256": "a7c898d02c677b84e19c48a22ca5dfec43743b1a1521cba5da3c226a915c9d6d",
+                "name": "cyprus.20261225T2100Z.route.from-65527214de21.patch",
+                "size": 21538,
+                "sha256": "7e84419c6cfa1d8f63895d715b31b007fc8a9591312d72e2162e0aa4f67611c4",
                 "base_sha256": "65527214de21b19c734ef698131f50655b46c1e75756de45a25289272cf5f88d"
               }
             ]
@@ -2421,25 +2427,37 @@
           "areas": {
             "name": "cyprus.areas",
             "size": 60991,
-            "sha256": "4ebc7d82054599349927ba794807a95b96d4bb56f635a7a5fcc496ea8736e966",
+            "sha256": "5f93eb40344a4fa7b36db85819736727b2c5b325127e1388e901f85ee767c6ba",
             "patches": [
               {
-                "name": "cyprus.20261225T1600Z.areas.from-73360f07f340.patch",
-                "size": 121,
-                "sha256": "3348b61a657fe45e09b4ed82536b74054d44ba4dcdd2342df9aa51c8e1161776",
+                "name": "cyprus.20261225T2100Z.areas.from-4ebc7d820545.patch",
+                "size": 163,
+                "sha256": "2f2ae3f05ad779b629014716a8f04780f0424c1a676ea0cf0941ea73c74ea690",
+                "base_sha256": "4ebc7d82054599349927ba794807a95b96d4bb56f635a7a5fcc496ea8736e966"
+              },
+              {
+                "name": "cyprus.20261225T2100Z.areas.from-73360f07f340.patch",
+                "size": 163,
+                "sha256": "f1cc96b871973b7729f8415e20377b6665ce494b95c2bd9c0e35f60e84b3e5bc",
                 "base_sha256": "73360f07f340ef398158fb79771bf0e41cdb6fafbd623bcd9ea0a8faa8dca8ed"
               }
             ]
           },
           "search": {
             "name": "cyprus.search",
-            "size": 4463864,
-            "sha256": "a637805e18ec43e897c05fb47574e2f4f9911b82999ff545a3c89dd1e4b25a2b",
+            "size": 4464376,
+            "sha256": "2b2ff046c2ca3cfd1e4e1a52763baee7eabdab9aef35a85d45baa3e0df4156a5",
             "patches": [
               {
-                "name": "cyprus.20261225T1600Z.search.from-bfe55441b748.patch",
-                "size": 711,
-                "sha256": "7655c012bfa72de903166592e4212fae1a5c05c0a11d066ec084cf6a289ffae0",
+                "name": "cyprus.20261225T2100Z.search.from-a637805e18ec.patch",
+                "size": 942,
+                "sha256": "4c892f58bb018832fdb8af96a64aca1da0afb36077220924418156e08030e462",
+                "base_sha256": "a637805e18ec43e897c05fb47574e2f4f9911b82999ff545a3c89dd1e4b25a2b"
+              },
+              {
+                "name": "cyprus.20261225T2100Z.search.from-bfe55441b748.patch",
+                "size": 1031,
+                "sha256": "5201ed68f77cc7acd8f13b50304ff53f7e70a0cc2dee6a5b2ca6dccd38b16490",
                 "base_sha256": "bfe55441b7485c56230e8ed298f4c9cb7d28f8bb6aebd10d51fd904cf1b4286d"
               }
             ]
@@ -13438,6 +13456,6 @@
       }
     }
   },
-  "updated": "2026-12-25T22:04:53Z",
+  "updated": "2026-12-25T22:04:57Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
