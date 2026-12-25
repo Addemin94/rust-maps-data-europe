@@ -133,6 +133,80 @@
    "sequenceNumber": 125202,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-25T01:00:00Z"
+  },
+  {
+   "build": "20261225T0900Z",
+   "built": "2026-12-25T09:27:43Z",
+   "epoch": "ee5ed8634522ab1a",
+   "epoch_started": "2026-12-11T23:06:43Z",
+   "files": {
+    "areas": {
+     "name": "denmark.areas",
+     "sha256": "0eb052e8033514c4da0e90a54e2e8da2142871ad9570bfa96d08f417f347ccdb",
+     "size": 21023
+    },
+    "hxb": {
+     "logical_sha256": "a52d356d2f04f6f77ccc9e455bdc911c79a4c6529d442cc4f6a8a0c9aa796b48",
+     "name": "denmark.1m.hxb",
+     "sha256": "2c7ef6ad3946049d1825ab3640cb9e10176932308dc2d0e66d806152a68a6ef6",
+     "size": 128165271
+    },
+    "route": {
+     "name": "denmark.route",
+     "sha256": "c54ce66d62e066e9516522f1b124f1492eaf5f68803bc1e2d0942fc6d0198299",
+     "size": 46117496
+    },
+    "search": {
+     "name": "denmark.search",
+     "sha256": "04ff8211eeab5dcfad8668f60d72e4d987b0b3b29e4b3656918c50996d5e671d",
+     "size": 43504981
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "9d5f355bc92d91b98965604a2181cc5b275d3832224dc4691dae6c6313f74a49",
+      "from": "20261225T0100Z",
+      "name": "denmark.20261225T0900Z.areas.from-9d5f355bc92d.patch",
+      "sha256": "684f6629baa07a3d820c6fee82838723e50fd037af86fa370312918113f1894c",
+      "size": 128
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "6af333616dd26d96c5951d6039dba29b39d44f3b777b403f888a378c363d85fe",
+      "from": "20261225T0100Z",
+      "name": "denmark.20261225T0900Z.1m.from-6af333616dd2.patch",
+      "sha256": "2eb7e4721ba62e9ee811e76aaba2941e26096ff2a4aad95b4991fa8ee2a28385",
+      "size": 688769
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "7aff7338dd9b3855af31f6ccd058f4cef5216b4906caefbe39871f35c25786cd",
+      "from": "20261225T0100Z",
+      "name": "denmark.20261225T0900Z.route.from-7aff7338dd9b.patch",
+      "sha256": "c99048b41390c484b63266823d24d38bb3e67437393970ad5025b65d2663be20",
+      "size": 49256
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "e0c8dc85d397b53f6862b193ea17c706d12e7b77c7ddfe49eaac6007390be9e1",
+      "from": "20261225T0100Z",
+      "name": "denmark.20261225T0900Z.search.from-e0c8dc85d397.patch",
+      "sha256": "8ed96d79e5bb2eebca91f7e033c0b66a200a88cd28f7e22a1bd4f0d14195ec32",
+      "size": 840
+     }
+    ]
+   },
+   "region": "denmark",
+   "release": "patches-2026-12-25",
+   "sequenceNumber": 125210,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-25T09:00:00Z"
   }
  ],
  "day": "20261225",
