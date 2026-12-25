@@ -133,6 +133,80 @@
    "sequenceNumber": 125202,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-25T01:00:00Z"
+  },
+  {
+   "build": "20261225T0900Z",
+   "built": "2026-12-25T09:32:09Z",
+   "epoch": "78c0525fb4a735f2",
+   "epoch_started": "2026-12-11T23:16:45Z",
+   "files": {
+    "areas": {
+     "name": "iceland.areas",
+     "sha256": "50c2ad7852dc3f21bab6d008f93c27b49f4a93959949d185a8de9e76cca4e87a",
+     "size": 25363
+    },
+    "hxb": {
+     "logical_sha256": "461cc02aa7c8e5f35566954c3c7e8c8a36d6ef3beaa229767260f4ff6d6fb874",
+     "name": "iceland.1m.hxb",
+     "sha256": "2763d73467cd0f76675c78648918ad17a8c9f0967f843033223120ddd852d14c",
+     "size": 18215154
+    },
+    "route": {
+     "name": "iceland.route",
+     "sha256": "a61b52f8f1c9011bfcf53f174278c25d3154eeba22add2c62ccc5a19df066065",
+     "size": 3189568
+    },
+    "search": {
+     "name": "iceland.search",
+     "sha256": "3183f696069b9d128e3c0fc04529aff403aeceb6efe8d5607bf5da27b3a54c2d",
+     "size": 3558645
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "89bb6992f6598480aac40ed63afadad13851a5ff06cdf4fb1f84c1d4266145b9",
+      "from": "20261225T0100Z",
+      "name": "iceland.20261225T0900Z.areas.from-89bb6992f659.patch",
+      "sha256": "e27f5ea2ec4267c35d722c4a2b798c898568fbbecdce3ca8c408deb287f33db3",
+      "size": 121
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "90c728e0b4d302136dc87bb06bf46641cca495d14ee6d97e14ddc71f8e9f8af1",
+      "from": "20261225T0100Z",
+      "name": "iceland.20261225T0900Z.1m.from-90c728e0b4d3.patch",
+      "sha256": "e3798fe8350dc7ddd743cdaafc06d97f35361907edab4a885c8ded41bfaba472",
+      "size": 11487
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "21c57f199382c9be66572a668ee2732f3db6379b618d8f8e8c88e4842cb630b0",
+      "from": "20261225T0100Z",
+      "name": "iceland.20261225T0900Z.route.from-21c57f199382.patch",
+      "sha256": "b5893dfc0ce7bd1c5f0ce4cf3330f0edf825ca8228d50cf812c025b5f72b0d7a",
+      "size": 2375
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "2f8a7d0b5c720092752bc9ae836445e1b74508912687bd3e0ea57cf50650c77f",
+      "from": "20261225T0100Z",
+      "name": "iceland.20261225T0900Z.search.from-2f8a7d0b5c72.patch",
+      "sha256": "e260e1b404048c335fd188823233b5f163868d603bdb02744b1e89734bab9f5f",
+      "size": 610
+     }
+    ]
+   },
+   "region": "iceland",
+   "release": "patches-2026-12-25",
+   "sequenceNumber": 125210,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-25T09:00:00Z"
   }
  ],
  "day": "20261225",
