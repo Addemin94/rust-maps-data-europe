@@ -133,6 +133,80 @@
    "sequenceNumber": 125202,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-25T01:00:00Z"
+  },
+  {
+   "build": "20261225T0900Z",
+   "built": "2026-12-25T09:33:46Z",
+   "epoch": "ad3333f876efb610",
+   "epoch_started": "2026-12-11T23:18:26Z",
+   "files": {
+    "areas": {
+     "name": "jersey.areas",
+     "sha256": "1475c7043fbd39c747a93bab82700130ed6237f8bf0df6e3e3605e0c0321ff81",
+     "size": 4544
+    },
+    "hxb": {
+     "logical_sha256": "87a48bebfc96a1352d0b5aac4039a558a6786c27adba18c409a43ec69b4934aa",
+     "name": "jersey.1m.hxb",
+     "sha256": "b130e5a0fe206fb75aa13b01178c98e2c775afeaca3376ae262a33535a9c71ed",
+     "size": 832636
+    },
+    "route": {
+     "name": "jersey.route",
+     "sha256": "bdf5369912e18ca0acb326d35f955cc333ed505760fef356abb0c76f658c8d5f",
+     "size": 198328
+    },
+    "search": {
+     "name": "jersey.search",
+     "sha256": "dd8a5807c975846b174e35f4b8539ee03b153a220c6ab8a9ad69a681d88cd76c",
+     "size": 358154
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "168f416ea50dad80826d769df6bd1b273b42c4ddf75ff24b22e8ab3a5aeec593",
+      "from": "20261225T0100Z",
+      "name": "jersey.20261225T0900Z.areas.from-168f416ea50d.patch",
+      "sha256": "78d7e36cec5c27cade5b4535e01dad62cb9dfc399e55de4145de346e877ae9b0",
+      "size": 118
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "5fa4b5f54b1611dfc119872dd9f33f8c1c62aa489c9b4649b65937a0d96974d1",
+      "from": "20261225T0100Z",
+      "name": "jersey.20261225T0900Z.1m.from-5fa4b5f54b16.patch",
+      "sha256": "c8caabd9eba1e189b6a87f7d9cc5aec70ed2d6eb04420f71863ea4d89204ac9d",
+      "size": 29804
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "750a5865161ec56659dbbe6988ad61e3bb9df09b301167633ebdf9241b7073ae",
+      "from": "20261225T0100Z",
+      "name": "jersey.20261225T0900Z.route.from-750a5865161e.patch",
+      "sha256": "538ff053e44da140fec894f5f02d21286d26b69d0ccaf3b54ad217b455ce6188",
+      "size": 1653
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "50574aed62e12cd399df5c1d1cf59dcba63e6b6a4083c0958a1da2bff576a735",
+      "from": "20261225T0100Z",
+      "name": "jersey.20261225T0900Z.search.from-50574aed62e1.patch",
+      "sha256": "83ac83f50dcca99788434daf55cc7a0976e75c61addd6a65c79ed69e12f78598",
+      "size": 602
+     }
+    ]
+   },
+   "region": "jersey",
+   "release": "patches-2026-12-25",
+   "sequenceNumber": 125210,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-25T09:00:00Z"
   }
  ],
  "day": "20261225",
