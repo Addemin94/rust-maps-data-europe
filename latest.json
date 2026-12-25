@@ -5111,91 +5111,67 @@
         "source": "openstreetmap.fr-europe"
       },
       "head": {
-        "build": "20261225T0900Z",
-        "release": "data-2026-12-25-r51760645951",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-25T09:00:00Z",
-        "sequenceNumber": 125210,
-        "built": "2026-12-25T09:29:19Z",
+        "build": "20261225T1600Z",
+        "release": "patches-2026-12-25",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-25T16:00:00Z",
+        "sequenceNumber": 125217,
+        "built": "2026-12-25T16:58:54Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "0a90e054cce6654d",
         "epoch_started": "2026-12-11T23:19:05Z",
         "files": {
           "hxb": {
             "name": "hungary.1m.hxb",
-            "size": 92570767,
-            "sha256": "3db7e8f2ec4706f1b8b214f12bb787f87b5be5c5ce6f8fd2ffd4ff02cbe2dc78",
-            "logical_sha256": "1249f72fd882f643e4eab42a1f7930f43f04a7c8d56c43beb4a4756aba2cc010",
+            "size": 92595264,
+            "sha256": "b14703cece9a1266ac0e6c834dad8a32a7b346c179559d07ebf46c55771cabfd",
+            "logical_sha256": "0c02cbb09773d24eb4d3e0e379b83fa594c59015b8ae6b3d9256de302aebc532",
             "patches": [
               {
-                "name": "hungary.1m.from-fd96a5166a24.patch",
-                "size": 1380324,
-                "sha256": "dd15186c51e27a1ea741c25936cadb079e6a6de3d81128bcb1fae9ffcdf9c79a",
-                "base_sha256": "fd96a5166a240c736dcb73a16254a708168f2fb7fdb0ff636fd04d53d03e4a0f"
-              },
-              {
-                "name": "hungary.1m.from-528f0723f447.patch",
-                "size": 8682840,
-                "sha256": "fd79dc0b74ab4cecdedec64186e55036cce2563451ba15dbfd09ac24ef07ac15",
-                "base_sha256": "528f0723f44760e5860e708f17f566811743702c9ba8be2885a75775745c94ef"
+                "name": "hungary.20261225T1600Z.1m.from-3db7e8f2ec47.patch",
+                "size": 4349923,
+                "sha256": "dde2fd10bd0e87b5fd658f517ea1c1767930ccb8cd8ed937148e29d8b4483323",
+                "base_sha256": "3db7e8f2ec4706f1b8b214f12bb787f87b5be5c5ce6f8fd2ffd4ff02cbe2dc78"
               }
             ]
           },
           "route": {
             "name": "hungary.route",
-            "size": 34525280,
-            "sha256": "0b08caf012402d87aebc15d82d5c3936e62bba5c5dec6adf511c2633cd18038c",
+            "size": 34529248,
+            "sha256": "f6bdea21585ebdbad02522bdde8f9aa9f5303091c7b2d5b5812415edbe5ad673",
             "patches": [
               {
-                "name": "hungary.route.from-35f598fcd422.patch",
-                "size": 149918,
-                "sha256": "139b5078b77f6700977bc81f27a002257a48f051803f1dcb8a4759414a7a9fea",
-                "base_sha256": "35f598fcd4225add4f8ca89a6886e2646272422a5c69c14b0ce230518a7d7d58"
-              },
-              {
-                "name": "hungary.route.from-7c768586e897.patch",
-                "size": 256176,
-                "sha256": "be46a23c77c7a0d17d697222720976c74a801df2dc8cd5ce7a46ac21c68ad2d5",
-                "base_sha256": "7c768586e89739b7c5e7835de525bf755893fbdee5b989570909963f2aa892ab"
+                "name": "hungary.20261225T1600Z.route.from-0b08caf01240.patch",
+                "size": 122999,
+                "sha256": "2dee925b698359e1e411710fec207da49ff46999302f9cbc0367959b7fb1bd0f",
+                "base_sha256": "0b08caf012402d87aebc15d82d5c3936e62bba5c5dec6adf511c2633cd18038c"
               }
             ]
           },
           "areas": {
             "name": "hungary.areas",
             "size": 430147,
-            "sha256": "e84d519f8404e119af341c1318aae06266dc22f0f3bb572e5a99f1a775cacd4f",
+            "sha256": "ba61b19ce9381310d79ad63979f45e514bad71cb3dfacc2465b0353a76c359a4",
             "patches": [
               {
-                "name": "hungary.areas.from-a336f4329a35.patch",
-                "size": 413,
-                "sha256": "21829b24e6e6dc7873a74d7efc52ec273e0543551dfbf71917dfde5bc375293c",
-                "base_sha256": "a336f4329a3549533987fb11a3c9a02360eb519587ca31e1b53f1d9751fd3cfd"
-              },
-              {
-                "name": "hungary.areas.from-80efdd591a7a.patch",
-                "size": 11880,
-                "sha256": "db076a1c6100123c65ac85343254578418033461277b3232dfe06a00ce570134",
-                "base_sha256": "80efdd591a7ac19cae3654891a3c261f55483909f93c57682d80d0bd0cc230af"
+                "name": "hungary.20261225T1600Z.areas.from-e84d519f8404.patch",
+                "size": 596,
+                "sha256": "f768c73fcdf711009619f65d5fb9bfe88f589fc3c340acfc99a37df8d166e8ef",
+                "base_sha256": "e84d519f8404e119af341c1318aae06266dc22f0f3bb572e5a99f1a775cacd4f"
               }
             ]
           },
           "search": {
             "name": "hungary.search",
-            "size": 31450610,
-            "sha256": "358cc128d3850f9472f1da3ea8e6173657c4609294fbcd2f932b00067ecd935a",
+            "size": 31455569,
+            "sha256": "9edb00720e4a603dcb845c768e8bcf569d0a127ac384611bfcfbe1795511d2b8",
             "patches": [
               {
-                "name": "hungary.search.from-e7df7b304cb2.patch",
-                "size": 6108,
-                "sha256": "0b0ed682cda0db7a8c7b8804bf632662cd7f193e9799ba04793f806d7ee17a6e",
-                "base_sha256": "e7df7b304cb29a5ec6595eb5951200e596dda93d653c4fbfee5df13bda22dc35"
-              },
-              {
-                "name": "hungary.search.from-7e6ded84ee63.patch",
-                "size": 15309,
-                "sha256": "58918ad559734f6491df916144306cfe3fb03ff1be4a90379267cc757754991f",
-                "base_sha256": "7e6ded84ee6385c95544244c51d5d0b89eac0a2e0e1eb8dbe4b3351a44507340"
+                "name": "hungary.20261225T1600Z.search.from-358cc128d385.patch",
+                "size": 8778,
+                "sha256": "1d9b714aee5b656d3f1277c73050080c99154b97de186163a87cb45a31f7d1f6",
+                "base_sha256": "358cc128d3850f9472f1da3ea8e6173657c4609294fbcd2f932b00067ecd935a"
               }
             ]
           }
@@ -5218,38 +5194,6 @@
             "20261223",
             "20261224",
             "20261225"
-          ]
-        },
-        "bundle": {
-          "name": "hungary.tar.zst",
-          "size": 133765063,
-          "sha256": "99bfb32ae838615144637cffc5e0803a63f74562f458b4e9f3259fba67c5f2cf",
-          "members": [
-            {
-              "name": "hungary.1m.hxb",
-              "size": 92570767,
-              "sha256": "3db7e8f2ec4706f1b8b214f12bb787f87b5be5c5ce6f8fd2ffd4ff02cbe2dc78"
-            },
-            {
-              "name": "hungary.route",
-              "size": 34525280,
-              "sha256": "0b08caf012402d87aebc15d82d5c3936e62bba5c5dec6adf511c2633cd18038c"
-            },
-            {
-              "name": "hungary.areas",
-              "size": 430147,
-              "sha256": "e84d519f8404e119af341c1318aae06266dc22f0f3bb572e5a99f1a775cacd4f"
-            },
-            {
-              "name": "hungary.search",
-              "size": 31450610,
-              "sha256": "358cc128d3850f9472f1da3ea8e6173657c4609294fbcd2f932b00067ecd935a"
-            },
-            {
-              "name": "hungary.coverage.geojson",
-              "size": 46591,
-              "sha256": "6584e8c3b3c3d654188f6ac87573c98b2fced8a5f9ea9bba59c80df6e535ded5"
-            }
           ]
         }
       }
@@ -12774,6 +12718,6 @@
       }
     }
   },
-  "updated": "2026-12-25T16:58:40Z",
+  "updated": "2026-12-25T16:59:30Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
