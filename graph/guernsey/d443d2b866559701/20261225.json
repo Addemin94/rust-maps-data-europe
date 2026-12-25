@@ -186,6 +186,108 @@
    "sequenceNumber": 125210,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-25T09:00:00Z"
+  },
+  {
+   "build": "20261225T1600Z",
+   "built": "2026-12-25T17:05:11Z",
+   "epoch": "d443d2b866559701",
+   "epoch_started": "2026-12-11T23:14:06Z",
+   "files": {
+    "areas": {
+     "name": "guernsey.areas",
+     "sha256": "c9cfc9ed8a00750372d3da48ae1cbf758a8ce14f3e392a97035eead372475285",
+     "size": 1645
+    },
+    "hxb": {
+     "logical_sha256": "1af5473f5b8c7c924ac8c4c51be171922b72efb8e04f3ef422b3c3035c0df4c3",
+     "name": "guernsey.1m.hxb",
+     "sha256": "05fba757a744fe1395d69cb0e377d3bae6fe258ec1f7c147722443c564e70399",
+     "size": 600850
+    },
+    "route": {
+     "name": "guernsey.route",
+     "sha256": "b03bdc96e3254c0e8600e98d67dbfcb971453c988f9d77a662545f35d9b40c16",
+     "size": 186888
+    },
+    "search": {
+     "name": "guernsey.search",
+     "sha256": "745fd1470011aa18916d0f8a8703e3e8253a9d07643c1b8ced59765576f02f6e",
+     "size": 306703
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "c9cfc9ed8a00750372d3da48ae1cbf758a8ce14f3e392a97035eead372475285",
+      "from": "20261225T0900Z",
+      "name": "guernsey.20261225T1600Z.areas.from-c9cfc9ed8a00.patch",
+      "sha256": "d35c2dcfb1584bcf910d72f8e996eaaeecfdf9b558ccd5ee7c244a40fb743b33",
+      "size": 107
+     },
+     {
+      "base_sha256": "63be0f06ee04c1ac1d90570d0ea757205be762cb3e41a2b5e94291b6c4535139",
+      "from": "20261225T0100Z",
+      "name": "guernsey.20261225T1600Z.areas.from-63be0f06ee04.patch",
+      "sha256": "0af0e47ca9c96b6da56809f963a8cd3caf64d15534e2369dae6bd34902c645c2",
+      "size": 117
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "05fba757a744fe1395d69cb0e377d3bae6fe258ec1f7c147722443c564e70399",
+      "from": "20261225T0900Z",
+      "name": "guernsey.20261225T1600Z.1m.from-05fba757a744.patch",
+      "sha256": "c3cd6db1d1a717374ed7f2ca27c96b5dc6abb9aba1432f8ea3e18b3f20c1f9c3",
+      "size": 1002
+     },
+     {
+      "base_sha256": "63ec1ae98f7f6532831ca9052496f8dad95085df45a2dc1cb108a9456b9a94b4",
+      "from": "20261225T0100Z",
+      "name": "guernsey.20261225T1600Z.1m.from-63ec1ae98f7f.patch",
+      "sha256": "6fd486d742417e3ec09a2a75ea1ccbfc640dc5fe0420788e63d45d96dc8a5443",
+      "size": 28038
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "3fc6ece695e87de06640145c96416bbf55ca26289b767f9a57be48cb57474a32",
+      "from": "20261225T0900Z",
+      "name": "guernsey.20261225T1600Z.route.from-3fc6ece695e8.patch",
+      "sha256": "e5d382531bb91dbc5b28eaa50124f14ad5da9058740d49c4c67b54c2c654c2dd",
+      "size": 1651
+     },
+     {
+      "base_sha256": "feec94cf17fdcbcb505c31b30668d74fabf601c42b22e1e6e01817dfa60750dd",
+      "from": "20261225T0100Z",
+      "name": "guernsey.20261225T1600Z.route.from-feec94cf17fd.patch",
+      "sha256": "895f6a1b86d759de4488f183123ae230b1baa017905269c862894a6cbddc269d",
+      "size": 1651
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "745fd1470011aa18916d0f8a8703e3e8253a9d07643c1b8ced59765576f02f6e",
+      "from": "20261225T0900Z",
+      "name": "guernsey.20261225T1600Z.search.from-745fd1470011.patch",
+      "sha256": "34216f950c7edfe13f0adcef5d6bc0ea0209d358119c7b00aa71b4504a4557f8",
+      "size": 597
+     },
+     {
+      "base_sha256": "59a76a910af41e5f87ffada224a0f4c3d222b17d8572e0b22884cd04e6da6fc9",
+      "from": "20261225T0100Z",
+      "name": "guernsey.20261225T1600Z.search.from-59a76a910af4.patch",
+      "sha256": "d457822a4fe92ea4bd90613ce6cee8de23109d70deeccce17a0b8a1d49f8d53b",
+      "size": 597
+     }
+    ]
+   },
+   "region": "guernsey",
+   "release": "patches-2026-12-25",
+   "sequenceNumber": 125217,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-25T16:00:00Z"
   }
  ],
  "day": "20261225",
