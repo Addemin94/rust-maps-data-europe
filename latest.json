@@ -8064,91 +8064,67 @@
         "source": "openstreetmap.fr-europe"
       },
       "head": {
-        "build": "20261225T0100Z",
-        "release": "data-2026-12-25-r51705302420",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-25T01:00:00Z",
-        "sequenceNumber": 125202,
-        "built": "2026-12-25T02:28:21Z",
+        "build": "20261225T0900Z",
+        "release": "patches-2026-12-25",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-25T09:00:00Z",
+        "sequenceNumber": 125210,
+        "built": "2026-12-25T09:32:58Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "1f4bbc888801efc4",
         "epoch_started": "2026-12-11T23:26:53Z",
         "files": {
           "hxb": {
             "name": "macedonia.1m.hxb",
-            "size": 7775730,
-            "sha256": "30b5c0d6cf9a0b7bfa0b55d629e6f256aa1ed84e2fa1a831e412fac3b49a91bf",
-            "logical_sha256": "b9d9877cd1bae7ecdf438cf7ef0586fa916d369e22218b03bfd7511d18d01841",
+            "size": 7775729,
+            "sha256": "51a1d27a8aab9c99730fcea52e8a90a593a3ddc1a8802c82170fc35f677d8875",
+            "logical_sha256": "51529bea60355f1d6780cd21d1bc9a31e98e440baa46e793ea4183255d2d20b2",
             "patches": [
               {
-                "name": "macedonia.1m.from-c83aabdf78d6.patch",
-                "size": 91931,
-                "sha256": "96a85a1f0e64600fdbcaa4974e0806ba49d2ddb96a3d76bde26037de3c862dc1",
-                "base_sha256": "c83aabdf78d6f619457245010312152288bec5a40cf3238dd0d3a36e80923c23"
-              },
-              {
-                "name": "macedonia.1m.from-272acbb4d2ab.patch",
-                "size": 239354,
-                "sha256": "dea31edb24d6dec0670b3ef0f5fb6c6f60a1fea3ebf26d7663c620db2ccd5f4a",
-                "base_sha256": "272acbb4d2abdb213c11f80e8d195d230fd36805304326a65d321a4c6a51d151"
+                "name": "macedonia.20261225T0900Z.1m.from-30b5c0d6cf9a.patch",
+                "size": 4851,
+                "sha256": "7fb55cfd7c77005b9b2ce81220621265c769bda0c316b656f7c19b4a88c87fb6",
+                "base_sha256": "30b5c0d6cf9a0b7bfa0b55d629e6f256aa1ed84e2fa1a831e412fac3b49a91bf"
               }
             ]
           },
           "route": {
             "name": "macedonia.route",
             "size": 2586296,
-            "sha256": "91ef165a25265a998616d67679623d98bce28722ff8ce1476664d976fc07884c",
+            "sha256": "e274f647c8384653a057e5e5530d0b78c3bc8d23658ddbd8ecebc8ef63424917",
             "patches": [
               {
-                "name": "macedonia.route.from-4a08d64b5377.patch",
-                "size": 19005,
-                "sha256": "e5f11df2f8affaf0106e88c2823c2c49c7bf9c07fd73b780612264c5c0ad8b45",
-                "base_sha256": "4a08d64b53775feded3205481c79e76307afe90cbe34c1b01d7be9f8a3761e66"
-              },
-              {
-                "name": "macedonia.route.from-a27f4cecfb45.patch",
-                "size": 19305,
-                "sha256": "745bd7d3a61cb1062da4e7ab4b6f1d05a1fd6159522623b186718cdbecf5f5c4",
-                "base_sha256": "a27f4cecfb45aceadf27d80ee479fc969c14975cdd34f142a8857753e2d9a3e2"
+                "name": "macedonia.20261225T0900Z.route.from-91ef165a2526.patch",
+                "size": 2311,
+                "sha256": "9f0bbc970c9872bcf9e1a38dd96a7577237027cbb2534cd9b00e0a28d2bc0970",
+                "base_sha256": "91ef165a25265a998616d67679623d98bce28722ff8ce1476664d976fc07884c"
               }
             ]
           },
           "areas": {
             "name": "macedonia.areas",
             "size": 92129,
-            "sha256": "76415e16e2921c8d08563f45dd9e5a5544b6d0ce85825be28461f133df70bc51",
+            "sha256": "25727f35df85572456cd82e383bca6b7867836b41f0dc0ee7d501d0bcb09ce05",
             "patches": [
               {
-                "name": "macedonia.areas.from-9046e63de182.patch",
-                "size": 127,
-                "sha256": "e2d51de6305899bfdce4b9ec9a51efb892e880dcbc4a0414848eba897936f397",
-                "base_sha256": "9046e63de1824f1a8277134c066899badeb29afa9c7e954e30ed0cbebd837caf"
-              },
-              {
-                "name": "macedonia.areas.from-0234a0a939ae.patch",
-                "size": 127,
-                "sha256": "c8303e706263e4e21914f7e126e666d216604332d89e3bc4635c92061e73ecd7",
-                "base_sha256": "0234a0a939aebb7666abf1b1c3ab35081e10529255bb14481a7cee9e36ca9fc7"
+                "name": "macedonia.20261225T0900Z.areas.from-76415e16e292.patch",
+                "size": 124,
+                "sha256": "4a12a0ff1767122d2893ec290db640f513b0d2750273ab64f84dc5a7d481c1a5",
+                "base_sha256": "76415e16e2921c8d08563f45dd9e5a5544b6d0ce85825be28461f133df70bc51"
               }
             ]
           },
           "search": {
             "name": "macedonia.search",
             "size": 2199315,
-            "sha256": "75a3faa6250f3851fa415c71741dc4acdaca3e15d82e558fd06afd1b84361f4a",
+            "sha256": "2ce1971ac2fcd081374c63d8925f91c82bacf967cf429c02119d612da2efd3d0",
             "patches": [
               {
-                "name": "macedonia.search.from-e469b2b1ed19.patch",
-                "size": 663,
-                "sha256": "f77a3d976cf6d04f71031086290028e50631b4f5019f1bc1517ae5fe300731c8",
-                "base_sha256": "e469b2b1ed19f141fcfa965a55a1412615a0c04109d9a6e9c07713342620868f"
-              },
-              {
-                "name": "macedonia.search.from-07ae5a97cff9.patch",
-                "size": 838,
-                "sha256": "742c6eb1c3de3521316dabfcfadae8fa3a917bf7531bd95f5252cea507fb1a63",
-                "base_sha256": "07ae5a97cff9355b63090ee85d95e04c79c2d8c76bdbcfe44356d78b4fb98b20"
+                "name": "macedonia.20261225T0900Z.search.from-75a3faa6250f.patch",
+                "size": 608,
+                "sha256": "a65588f7e902fdb63621d3e4e371ebcde3e34ab60a87a0cec6c0609d550e6c28",
+                "base_sha256": "75a3faa6250f3851fa415c71741dc4acdaca3e15d82e558fd06afd1b84361f4a"
               }
             ]
           }
@@ -8171,38 +8147,6 @@
             "20261223",
             "20261224",
             "20261225"
-          ]
-        },
-        "bundle": {
-          "name": "macedonia.tar.zst",
-          "size": 10697979,
-          "sha256": "10afe1ba93c6d475043e5a7993844074ab0bf2d02806e42affa662047e9edbd3",
-          "members": [
-            {
-              "name": "macedonia.1m.hxb",
-              "size": 7775730,
-              "sha256": "30b5c0d6cf9a0b7bfa0b55d629e6f256aa1ed84e2fa1a831e412fac3b49a91bf"
-            },
-            {
-              "name": "macedonia.route",
-              "size": 2586296,
-              "sha256": "91ef165a25265a998616d67679623d98bce28722ff8ce1476664d976fc07884c"
-            },
-            {
-              "name": "macedonia.areas",
-              "size": 92129,
-              "sha256": "76415e16e2921c8d08563f45dd9e5a5544b6d0ce85825be28461f133df70bc51"
-            },
-            {
-              "name": "macedonia.search",
-              "size": 2199315,
-              "sha256": "75a3faa6250f3851fa415c71741dc4acdaca3e15d82e558fd06afd1b84361f4a"
-            },
-            {
-              "name": "macedonia.coverage.geojson",
-              "size": 47503,
-              "sha256": "3378777a14505cb5ef2d2edc7bf642636a6456faeb5e212c1196135689341cfb"
-            }
           ]
         }
       }
@@ -12780,6 +12724,6 @@
       }
     }
   },
-  "updated": "2026-12-25T09:33:19Z",
+  "updated": "2026-12-25T09:33:23Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
