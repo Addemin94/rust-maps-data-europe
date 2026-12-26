@@ -133,6 +133,80 @@
    "sequenceNumber": 125226,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-26T01:00:00Z"
+  },
+  {
+   "build": "20261226T1500Z",
+   "built": "2026-12-26T15:34:28Z",
+   "epoch": "b067014a5cf7b6a6",
+   "epoch_started": "2026-12-11T23:07:25Z",
+   "files": {
+    "areas": {
+     "name": "austria.areas",
+     "sha256": "3bcccf9323b59d011a04f92216ce5630e9e276af140d1182d50ef142a9b7f020",
+     "size": 675743
+    },
+    "hxb": {
+     "logical_sha256": "4be07317701ac741beb6ede74326cdde94f645430f0be3ad1733adc684b40906",
+     "name": "austria.1m.hxb",
+     "sha256": "1ec6e1466fffc55296dd21f22b044087bec0243a6758e0c13bd0237c4806c745",
+     "size": 214916640
+    },
+    "route": {
+     "name": "austria.route",
+     "sha256": "2116fc4fe771a049ffdcaab0f646342764ef11132da803b6ea88a22252d60f2c",
+     "size": 82335080
+    },
+    "search": {
+     "name": "austria.search",
+     "sha256": "0d1b9b15845a275753f6ab2e127e3d7115473ba9c7bb02cd371883dc193f5731",
+     "size": 70864793
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "0e017146500209f1a070092cd5c58129b041439b1c9669b5294bd76f1db1031f",
+      "from": "20261226T0100Z",
+      "name": "austria.20261226T1500Z.areas.from-0e0171465002.patch",
+      "sha256": "dbd03b4aa980b1037311be6aa3f94d4fd6039ee80d8e24a394c228cf845aa293",
+      "size": 12232
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "00b49ab470ebd0d1ebe31855f9f9692b152c5361e9effc1de542278e70d59a40",
+      "from": "20261226T0100Z",
+      "name": "austria.20261226T1500Z.1m.from-00b49ab470eb.patch",
+      "sha256": "cee81a87dff65f6a5031d85aae719ebca2fd893c3f53d4701cda59bae516f25d",
+      "size": 5954452
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "520d36535015c023eb8591421f67d0866bbdef5c61d6e6ce729667f15a65fe0f",
+      "from": "20261226T0100Z",
+      "name": "austria.20261226T1500Z.route.from-520d36535015.patch",
+      "sha256": "64053ae7243d53f5f2545713cc609363b5f7e24c1fea957bf98f02b76f49d053",
+      "size": 194986
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "d3e6d4fa5bf29e252b732970484307ff83c2db28d5ba6420d2a6877e75e7276d",
+      "from": "20261226T0100Z",
+      "name": "austria.20261226T1500Z.search.from-d3e6d4fa5bf2.patch",
+      "sha256": "81ea6217b02b604c8c93402e57a8fcdbda401906863508f4ebba8f6564116c83",
+      "size": 9941
+     }
+    ]
+   },
+   "region": "austria",
+   "release": "patches-2026-12-26",
+   "sequenceNumber": 125240,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-26T15:00:00Z"
   }
  ],
  "day": "20261226",
