@@ -2914,91 +2914,67 @@
         "source": "openstreetmap.fr"
       },
       "head": {
-        "build": "20261226T0100Z",
-        "release": "data-2026-12-26-r51880022995",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-26T01:00:00Z",
-        "sequenceNumber": 125226,
-        "built": "2026-12-26T02:07:42Z",
+        "build": "20261226T1500Z",
+        "release": "patches-2026-12-26",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-26T15:00:00Z",
+        "sequenceNumber": 125240,
+        "built": "2026-12-26T15:33:32Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "7bc4a9b84cd36754",
         "epoch_started": "2026-12-11T23:07:46Z",
         "files": {
           "hxb": {
             "name": "czech-republic.1m.hxb",
-            "size": 250063063,
-            "sha256": "1db61f617ec5a854da425565a13a76ee3a7f65424321b4038038f51f27f0f51a",
-            "logical_sha256": "d023e6f67d11cb0367f4d2637e50f43be9990f6b4ca635e04e2c010fda7002e0",
+            "size": 250110682,
+            "sha256": "b2a73fd95510248256276888bbb443d71f968fef004471bd0fe95bff16d887f4",
+            "logical_sha256": "dfdfd4df5e02c2ec66b49d57631d52cd827899d3818b59913f834c7e5c7563f8",
             "patches": [
               {
-                "name": "czech-republic.1m.from-0918b2f4f53b.patch",
-                "size": 2185343,
-                "sha256": "83ec4fbf1113df2ccf18d86b8216a66f203638bdfbb061940c589dc243296ba0",
-                "base_sha256": "0918b2f4f53bfdb1363936f6be11812c9962b66d5b0b81c1c60bc30c6d5c97d9"
-              },
-              {
-                "name": "czech-republic.1m.from-df0df2a7a183.patch",
-                "size": 180377848,
-                "sha256": "ed1c821f7915d6c41d269d64dbf54b70ae2a560079d896fdd713d13ce7498b71",
-                "base_sha256": "df0df2a7a183c6e0fa78c592d66ebaeb722a601d3844454a2cdb51904cfbc28e"
+                "name": "czech-republic.20261226T1500Z.1m.from-1db61f617ec5.patch",
+                "size": 9228516,
+                "sha256": "5451158c83b49ee76bae5220b7484f273deff85f871bfac6a9cc49f2693fa214",
+                "base_sha256": "1db61f617ec5a854da425565a13a76ee3a7f65424321b4038038f51f27f0f51a"
               }
             ]
           },
           "route": {
             "name": "czech-republic.route",
-            "size": 67738256,
-            "sha256": "23a4b4a1eb3218da6df7c5ed5d094a4dc560b14aa5c350bb4504f090bc72a21e",
+            "size": 67759312,
+            "sha256": "19e56b2152aaf23d8b9d1a9d064cb059f8d21f558f24655727055f715f52773b",
             "patches": [
               {
-                "name": "czech-republic.route.from-df7fd3d9b920.patch",
-                "size": 126270,
-                "sha256": "b846856c1ff51abe4ab95f342c5f9479b69e2ed7815e221e6c3bbf08a2940710",
-                "base_sha256": "df7fd3d9b920d497eb63aeb8c30449ca52af8fb282e850dcc89d5c84b312644d"
-              },
-              {
-                "name": "czech-republic.route.from-b2a05cfe8179.patch",
-                "size": 281966,
-                "sha256": "b5f9608c040bfef402595b98bd11788f4dfa23426b17d301f80bbe433ec5c8f0",
-                "base_sha256": "b2a05cfe8179c0d8f543f81cd692f4d6e47056b38d5c8c97a183fbbef8442b9a"
+                "name": "czech-republic.20261226T1500Z.route.from-23a4b4a1eb32.patch",
+                "size": 187050,
+                "sha256": "c28e907e7887228db347dda3f3bfb07ae7bcfc47c97b28cfa0b9ea4435586639",
+                "base_sha256": "23a4b4a1eb3218da6df7c5ed5d094a4dc560b14aa5c350bb4504f090bc72a21e"
               }
             ]
           },
           "areas": {
             "name": "czech-republic.areas",
             "size": 657465,
-            "sha256": "602f2675441fdece31e00566d37350aba516cfbbca3c32349008d279cc7b3281",
+            "sha256": "52eeb0282ac39ea8ce0c11b23ebafe1650121c4786170801f4ed17ae44621039",
             "patches": [
               {
-                "name": "czech-republic.areas.from-c1360a19798e.patch",
-                "size": 443,
-                "sha256": "732c623a9700a01e544a9ba187a0acbe1db353d9c6398e1cf964c0629a5dc8d8",
-                "base_sha256": "c1360a19798efa4e56d3ff95e7f99fc5d260bc6dfa8b34e4a68134669e15e546"
-              },
-              {
-                "name": "czech-republic.areas.from-45ff85aa39a0.patch",
-                "size": 5339,
-                "sha256": "405247e94b1b49c0dde2a7c59de01ab6b07f4766bd0932054e33919fe8d1dc2a",
-                "base_sha256": "45ff85aa39a0cd28ecd23be9d9783e41ee81fc372f16b1ca0e3fe059c87f692a"
+                "name": "czech-republic.20261226T1500Z.areas.from-602f2675441f.patch",
+                "size": 4902,
+                "sha256": "bc61e67bd77e6aca76bc7feaf27ebcd5598ea79a2d7a4c3b2231f1d592047ce3",
+                "base_sha256": "602f2675441fdece31e00566d37350aba516cfbbca3c32349008d279cc7b3281"
               }
             ]
           },
           "search": {
             "name": "czech-republic.search",
-            "size": 65708305,
-            "sha256": "4485c1567a0047b7e6d5063a51db21151a1fc189d5a7e8f13b903d22bfb6a8aa",
+            "size": 65715182,
+            "sha256": "0d9a76e6679fefab4361752003eb7445bf1ce5072e6b4b268f794bb9afe780f9",
             "patches": [
               {
-                "name": "czech-republic.search.from-546e5ca38ac3.patch",
-                "size": 1816,
-                "sha256": "b2a9d657c95628f6f1914993f2aad368efc58f1b071122cb4e006598fdb5976c",
-                "base_sha256": "546e5ca38ac3d4d08106a3283cb35b268e15fc0fa626c10d3126615dba48035a"
-              },
-              {
-                "name": "czech-republic.search.from-b8ce2cb15f1a.patch",
-                "size": 269914,
-                "sha256": "daa4358a32277bbd48068e8dc7e437d394c36a59fbef90625481b78a02748497",
-                "base_sha256": "b8ce2cb15f1abb603f1ecabd90f271f93b1b90904e13f33d5afce63f61919070"
+                "name": "czech-republic.20261226T1500Z.search.from-4485c1567a00.patch",
+                "size": 7724,
+                "sha256": "37f083baa6604e2b41382f91de5f417fb71e1c799a860d81077204bd6a964592",
+                "base_sha256": "4485c1567a0047b7e6d5063a51db21151a1fc189d5a7e8f13b903d22bfb6a8aa"
               }
             ]
           }
@@ -3022,38 +2998,6 @@
             "20261224",
             "20261225",
             "20261226"
-          ]
-        },
-        "bundle": {
-          "name": "czech-republic.tar.zst",
-          "size": 328367661,
-          "sha256": "d302bf935889f076a3f90ada26a81933b72a945131a5e3c1d76f462ffd5be4f0",
-          "members": [
-            {
-              "name": "czech-republic.1m.hxb",
-              "size": 250063063,
-              "sha256": "1db61f617ec5a854da425565a13a76ee3a7f65424321b4038038f51f27f0f51a"
-            },
-            {
-              "name": "czech-republic.route",
-              "size": 67738256,
-              "sha256": "23a4b4a1eb3218da6df7c5ed5d094a4dc560b14aa5c350bb4504f090bc72a21e"
-            },
-            {
-              "name": "czech-republic.areas",
-              "size": 657465,
-              "sha256": "602f2675441fdece31e00566d37350aba516cfbbca3c32349008d279cc7b3281"
-            },
-            {
-              "name": "czech-republic.search",
-              "size": 65708305,
-              "sha256": "4485c1567a0047b7e6d5063a51db21151a1fc189d5a7e8f13b903d22bfb6a8aa"
-            },
-            {
-              "name": "czech-republic.coverage.geojson",
-              "size": 12298,
-              "sha256": "44ddab00b53db45d8dbdbfa213030d873831913e5159e8939de804fbc8259f82"
-            }
           ]
         }
       }
@@ -14627,6 +14571,6 @@
       }
     }
   },
-  "updated": "2026-12-26T15:30:30Z",
+  "updated": "2026-12-26T15:34:02Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
