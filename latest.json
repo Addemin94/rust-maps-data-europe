@@ -7140,91 +7140,67 @@
         "source": "openstreetmap.fr-europe"
       },
       "head": {
-        "build": "20261226T1500Z",
-        "release": "data-2026-12-26-r51967583618",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-26T15:00:00Z",
-        "sequenceNumber": 125240,
-        "built": "2026-12-26T15:45:59Z",
+        "build": "20261226T1900Z",
+        "release": "patches-2026-12-26",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-26T19:00:00Z",
+        "sequenceNumber": 125244,
+        "built": "2026-12-26T20:07:21Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "409791a05f53e70e",
         "epoch_started": "2026-12-11T23:28:06Z",
         "files": {
           "hxb": {
             "name": "latvia.1m.hxb",
-            "size": 38007656,
-            "sha256": "ad831d25d7190e64a6ae0426471e62b0ced6a266d84de1f9f56e0e71b94252d3",
-            "logical_sha256": "38d5c2db14431463af3f2e1d07526be4fac1a01ccd0b786ea7f2c56d8546e2aa",
+            "size": 38009289,
+            "sha256": "6fa79da77d880812226aa852a1f94c82650673e0df20cd9ce469a1a6f8a9bc5c",
+            "logical_sha256": "819b30f826efc328ab1945c39f3a7281e5cbd436c45a7c342e7328df54a84ce4",
             "patches": [
               {
-                "name": "latvia.1m.from-83561ed7ce80.patch",
-                "size": 876674,
-                "sha256": "c01a78afb2928d0a55a4bd9537ebbe51d4043a9d08e2bc861bb44559d40be77b",
-                "base_sha256": "83561ed7ce8044d37323f31c5d693a58658cb628f501f86554be9203f8758ca2"
-              },
-              {
-                "name": "latvia.1m.from-431547d24c34.patch",
-                "size": 1316988,
-                "sha256": "e2f66d21c67ae77365f8bedd4bfbaf0471c302d5eb1b31ae1b352bb4e7ec4c52",
-                "base_sha256": "431547d24c344ac2db48f5c6d1f75b96f613155ae55ab29d3d7523c00789e8f7"
+                "name": "latvia.20261226T1900Z.1m.from-ad831d25d719.patch",
+                "size": 456220,
+                "sha256": "9036cee0db3fa617e5d4fdafedc5799299180a0d2feb9d9ee10eb676c9e4b565",
+                "base_sha256": "ad831d25d7190e64a6ae0426471e62b0ced6a266d84de1f9f56e0e71b94252d3"
               }
             ]
           },
           "route": {
             "name": "latvia.route",
-            "size": 14869888,
-            "sha256": "60acebebb39723f56b7ebec176e5bd58c6d2ed4eb688635766b82e174d017aa1",
+            "size": 14809792,
+            "sha256": "0ef4ef469b4de2daf8c9be0708d8412df2320c941f54bbd9a51f39c7cf7d9fcd",
             "patches": [
               {
-                "name": "latvia.route.from-56fb0ee8f1ca.patch",
-                "size": 41189,
-                "sha256": "21e843f0436ecf995444da8d7660d4fd55024e260505a372246eb1042a986337",
-                "base_sha256": "56fb0ee8f1ca96e6e8687c049058538f0a45ef38ac509ed345d99fe1027fd268"
-              },
-              {
-                "name": "latvia.route.from-61d167c0098d.patch",
-                "size": 51443,
-                "sha256": "5ac768338b065cdd64e16fcc21e5a967bdc370bf44752f2d0510e4ca5912dafe",
-                "base_sha256": "61d167c0098de9c6e2cd21f9e363f2f9701a2de408ac7bedd752cdd265a3a55f"
+                "name": "latvia.20261226T1900Z.route.from-60acebebb397.patch",
+                "size": 18993,
+                "sha256": "3e9afb4432d6a743657a077fc29a3a764baa75a4405dbe0f39342f5932a5603f",
+                "base_sha256": "60acebebb39723f56b7ebec176e5bd58c6d2ed4eb688635766b82e174d017aa1"
               }
             ]
           },
           "areas": {
             "name": "latvia.areas",
             "size": 106841,
-            "sha256": "64795a54321af26bae8b2836fe11438acd0c98f6b8f7c7eb18bb08b61f13b2b3",
+            "sha256": "173402ee64870503bd4b0fad87abf9a2e44e8bbbf43331c000d0ea068d9a8004",
             "patches": [
               {
-                "name": "latvia.areas.from-bb17672d3135.patch",
-                "size": 131,
-                "sha256": "34aa462471bd3061ad3744816cb3ec26a19c3ccc2525711314a57540ab9bbb08",
-                "base_sha256": "bb17672d3135877f8ddaffd27e5585db3293b5ed39a1db5ec76afef94e8936cc"
-              },
-              {
-                "name": "latvia.areas.from-9d872bad3b26.patch",
-                "size": 145,
-                "sha256": "de5cc6db422aa7928216b22b99d3ed77c4cd0d6f271b10294e29e8f47a0f33e3",
-                "base_sha256": "9d872bad3b267aaf28f06f4e89e11a50b24a38dae5b4c9f8af1c840b0cfbee2b"
+                "name": "latvia.20261226T1900Z.areas.from-64795a54321a.patch",
+                "size": 206,
+                "sha256": "a52a32cf3d7ae5c8be657acdfa2ddee45243d591135508c3c2b0d441f6d09fa1",
+                "base_sha256": "64795a54321af26bae8b2836fe11438acd0c98f6b8f7c7eb18bb08b61f13b2b3"
               }
             ]
           },
           "search": {
             "name": "latvia.search",
-            "size": 12736891,
-            "sha256": "a71e736d5443a27eb15df3b8c5d788bbe7dff84db3e8f9d92766df31dbdf98a9",
+            "size": 12737937,
+            "sha256": "a739938d7451831897de2998ed54912985bc2885765e464f481a6baa7de7a26d",
             "patches": [
               {
-                "name": "latvia.search.from-353b6ed88984.patch",
-                "size": 3127,
-                "sha256": "0a51ca6e7f8c4ca18f733677faec5efa532a2b10b636aa575024ffba88e210bb",
-                "base_sha256": "353b6ed889846d94977f35805af86cbea18c1bfe42611611c61cc804a92e19d0"
-              },
-              {
-                "name": "latvia.search.from-118d74ea95cf.patch",
-                "size": 3658,
-                "sha256": "2dcc356fb8e7c4d007db5d68b46247a9f1e11454b6ac398c64aee7390c8c073a",
-                "base_sha256": "118d74ea95cfc8234ffa1fd3c85b3df94e1a5130f83666334e2fb4912667faf0"
+                "name": "latvia.20261226T1900Z.search.from-a71e736d5443.patch",
+                "size": 3064,
+                "sha256": "bf6e66324a776b5ed14b4e51f6409fe4fdb9bad8ce7fa7eef921843a2f23ad85",
+                "base_sha256": "a71e736d5443a27eb15df3b8c5d788bbe7dff84db3e8f9d92766df31dbdf98a9"
               }
             ]
           }
@@ -7248,38 +7224,6 @@
             "20261224",
             "20261225",
             "20261226"
-          ]
-        },
-        "bundle": {
-          "name": "latvia.tar.zst",
-          "size": 54917682,
-          "sha256": "43b6318b7752e79faa6d2b8e449fed85f366e5e0ca39cdd4370d0b6ed5c59eb1",
-          "members": [
-            {
-              "name": "latvia.1m.hxb",
-              "size": 38007656,
-              "sha256": "ad831d25d7190e64a6ae0426471e62b0ced6a266d84de1f9f56e0e71b94252d3"
-            },
-            {
-              "name": "latvia.route",
-              "size": 14869888,
-              "sha256": "60acebebb39723f56b7ebec176e5bd58c6d2ed4eb688635766b82e174d017aa1"
-            },
-            {
-              "name": "latvia.areas",
-              "size": 106841,
-              "sha256": "64795a54321af26bae8b2836fe11438acd0c98f6b8f7c7eb18bb08b61f13b2b3"
-            },
-            {
-              "name": "latvia.search",
-              "size": 12736891,
-              "sha256": "a71e736d5443a27eb15df3b8c5d788bbe7dff84db3e8f9d92766df31dbdf98a9"
-            },
-            {
-              "name": "latvia.coverage.geojson",
-              "size": 47890,
-              "sha256": "24d59db7522c8afff03c7548aa151441326ec2d8d9955bc238690e3449507162"
-            }
           ]
         }
       }
@@ -13269,6 +13213,6 @@
       }
     }
   },
-  "updated": "2026-12-26T20:07:17Z",
+  "updated": "2026-12-26T20:07:31Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
