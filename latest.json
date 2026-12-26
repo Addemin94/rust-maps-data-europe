@@ -3441,13 +3441,13 @@
         "source": "openstreetmap.fr-europe"
       },
       "head": {
-        "build": "20261226T1500Z",
+        "build": "20261226T1900Z",
         "release": "patches-2026-12-26",
         "full": false,
         "level": 0,
-        "timestamp": "2026-12-26T15:00:00Z",
-        "sequenceNumber": 125240,
-        "built": "2026-12-26T15:48:12Z",
+        "timestamp": "2026-12-26T19:00:00Z",
+        "sequenceNumber": 125244,
+        "built": "2026-12-26T20:09:45Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "42639d003230fb7b",
         "epoch_started": "2026-12-11T23:12:15Z",
@@ -3459,7 +3459,7 @@
             "logical_sha256": "c3be806b55e6ba8874c9263cb6c4d76ddc7dbd534c7cd3eac1879859dd3a1a45",
             "patches": [
               {
-                "name": "faroe-islands.20261226T1500Z.1m.from-f000a684cee2.patch",
+                "name": "faroe-islands.20261226T1900Z.1m.from-f000a684cee2.patch",
                 "size": 1002,
                 "sha256": "8cb6d821e16f752224ee77746dde01dce9f2806430b8f5bf9d7023a5d6bd2b2c",
                 "base_sha256": "f000a684cee2742df6ea324a22c8cbb3396f19844fd6942bee20f483a232da52"
@@ -3469,12 +3469,18 @@
           "route": {
             "name": "faroe-islands.route",
             "size": 535680,
-            "sha256": "e3746d484ae676a6e2b75c31981941cf885e0c82db859bb64e26cfdff184d462",
+            "sha256": "90f5eea75df97040a8945fe78d14c446cd2c7ef0028cf5edfec953922f08d5b3",
             "patches": [
               {
-                "name": "faroe-islands.20261226T1500Z.route.from-344db0c0cd32.patch",
+                "name": "faroe-islands.20261226T1900Z.route.from-e3746d484ae6.patch",
                 "size": 1704,
-                "sha256": "099709a15e6c279bec4a267a810ec1cc472cbad6332681fa1fd1027e8cac72af",
+                "sha256": "1128cabfe3dfc29a01e43cf36249966a228e7d23f1075ee4375cd2800496653b",
+                "base_sha256": "e3746d484ae676a6e2b75c31981941cf885e0c82db859bb64e26cfdff184d462"
+              },
+              {
+                "name": "faroe-islands.20261226T1900Z.route.from-344db0c0cd32.patch",
+                "size": 1704,
+                "sha256": "5878491d574a650c2e866c94f5729749a67b46d49ee7c3e1c97732ce77b853ef",
                 "base_sha256": "344db0c0cd3232196e4b95f1c6a163189bac52c68a51146d3e5a3e8f3ed97387"
               }
             ]
@@ -3485,7 +3491,7 @@
             "sha256": "9d5dd35bfc7275746f106bb07988adb968b1f19976a89bffd897fda1ee13ff09",
             "patches": [
               {
-                "name": "faroe-islands.20261226T1500Z.areas.from-9d5dd35bfc72.patch",
+                "name": "faroe-islands.20261226T1900Z.areas.from-9d5dd35bfc72.patch",
                 "size": 108,
                 "sha256": "56ac39d56a9d92619d5976a12265fecaddfa8ff648267fe255b0ff066e9a9ef7",
                 "base_sha256": "9d5dd35bfc7275746f106bb07988adb968b1f19976a89bffd897fda1ee13ff09"
@@ -3498,7 +3504,7 @@
             "sha256": "43b7e08bc46bc0097aa1f9b03907c60639220bee6eae972ce8df73e7feae458a",
             "patches": [
               {
-                "name": "faroe-islands.20261226T1500Z.search.from-43b7e08bc46b.patch",
+                "name": "faroe-islands.20261226T1900Z.search.from-43b7e08bc46b.patch",
                 "size": 603,
                 "sha256": "c812e836d10f1f9e4d2939a6ae923a325f3d86d02205f407415114b53a53348c",
                 "base_sha256": "43b7e08bc46bc0097aa1f9b03907c60639220bee6eae972ce8df73e7feae458a"
@@ -13373,6 +13379,6 @@
       }
     }
   },
-  "updated": "2026-12-26T20:09:34Z",
+  "updated": "2026-12-26T20:09:57Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
