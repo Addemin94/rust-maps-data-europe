@@ -1,0 +1,142 @@
+{
+ "builds": [
+  {
+   "build": "20261228T0100Z",
+   "built": "2026-12-28T01:49:54Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "cyprus.1m.hxb",
+      "sha256": "0167e507bcd8fa9825f49edf0db3777d8e98bea414ab0f0d1136b2197a803549",
+      "size": 10899389
+     },
+     {
+      "name": "cyprus.route",
+      "sha256": "6a114768b0916b0b8c171de3bd6989de5090b6d3032b838ef10bd815679a81c9",
+      "size": 5610648
+     },
+     {
+      "name": "cyprus.areas",
+      "sha256": "7c9f8901d578352f5ae06934905879c00ba17ce263824746227e3526503cbf28",
+      "size": 60991
+     },
+     {
+      "name": "cyprus.search",
+      "sha256": "6f5ade4efaf27abba11dd369d4a8090f5496474c5e9767637ac0f0b1b8075ea2",
+      "size": 4464548
+     },
+     {
+      "name": "cyprus.coverage.geojson",
+      "sha256": "45fe3dd055c4a3e5d67e50c39d0c4e4ac461af53da113582c181d08137753650",
+      "size": 29763
+     }
+    ],
+    "name": "cyprus.tar.zst",
+    "sha256": "7d688a13cedcaf5c18edc9879df9b0edee815d72c794f810d87c3133d73186b7",
+    "size": 17063484
+   },
+   "epoch": "35bc71b9ab7d2a6b",
+   "epoch_started": "2026-12-11T23:07:56Z",
+   "files": {
+    "areas": {
+     "name": "cyprus.areas",
+     "sha256": "7c9f8901d578352f5ae06934905879c00ba17ce263824746227e3526503cbf28",
+     "size": 60991
+    },
+    "hxb": {
+     "logical_sha256": "7af2c3bc2172ac1b63f6a49fe056d29618e62d925031f1026df1d0e8348c45c0",
+     "name": "cyprus.1m.hxb",
+     "sha256": "0167e507bcd8fa9825f49edf0db3777d8e98bea414ab0f0d1136b2197a803549",
+     "size": 10899389
+    },
+    "route": {
+     "name": "cyprus.route",
+     "sha256": "6a114768b0916b0b8c171de3bd6989de5090b6d3032b838ef10bd815679a81c9",
+     "size": 5610648
+    },
+    "search": {
+     "name": "cyprus.search",
+     "sha256": "6f5ade4efaf27abba11dd369d4a8090f5496474c5e9767637ac0f0b1b8075ea2",
+     "size": 4464548
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "8c1ddbbed55ba221db4b052557a9ad51e7b45df20bb9520a5efde06169ca00e3",
+      "from": "20261227T2100Z",
+      "name": "cyprus.areas.from-8c1ddbbed55b.patch",
+      "sha256": "05f07e4989ab83948d004f3e885998a6bcce6b78255ae5bbe98a9a4711f7ba65",
+      "size": 121
+     },
+     {
+      "base_sha256": "15be46138aba41bdb1514ce2c56cb78b8d0de3f8191ecc5a722c9dbdb7ab11cf",
+      "from": "20261227T0200Z",
+      "name": "cyprus.areas.from-15be46138aba.patch",
+      "sha256": "76c2dc9bd6d0b93d490ae9cf87130c1bf347a9998a5a58640a6e2ca2f240c2ee",
+      "size": 229
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "6ded9ce6be81c24b21b6beec92cffbd0d2dba0a88c2fea281a605342e9ad0a98",
+      "from": "20261227T2100Z",
+      "name": "cyprus.1m.from-6ded9ce6be81.patch",
+      "sha256": "8cd15e3d5bf222cd29745fd7db278225a82d49c8f83d85aef6a41979584e978d",
+      "size": 4879
+     },
+     {
+      "base_sha256": "e02d3cceb92e0dde3e9eb7043693bead897f018f64b667f340110e00cad4c0da",
+      "from": "20261227T0200Z",
+      "name": "cyprus.1m.from-e02d3cceb92e.patch",
+      "sha256": "efe0f4783c7971afc90a623a4aed877623ea60bf95b36822b74bcd84b5fe5e02",
+      "size": 351418
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "ab484e9bb60d78604d6bb1f9d4156ba7ffc8043821211d43d5a011c67ea6bfc2",
+      "from": "20261227T2100Z",
+      "name": "cyprus.route.from-ab484e9bb60d.patch",
+      "sha256": "9726f8699462cc9d9fd115d46be55749cf00e264acdc220728653c6f5a462d54",
+      "size": 2471
+     },
+     {
+      "base_sha256": "a8e5924ae769f45a41f2dcd89bab518c7921e5d5bb774b2966b206ea96d68daa",
+      "from": "20261227T0200Z",
+      "name": "cyprus.route.from-a8e5924ae769.patch",
+      "sha256": "e848c22717fd3f564b3060a93ebba1795ea96d16ac216071be2e6b238f0c4fc4",
+      "size": 22056
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "56910a1781e5bd36e83cb59a206874cf465da0de88ee70932e628ef317c39106",
+      "from": "20261227T2100Z",
+      "name": "cyprus.search.from-56910a1781e5.patch",
+      "sha256": "b998c0815f328941b0b96d93efc97d5328c6e87cb057ac81b31bdd643e8d2e1d",
+      "size": 604
+     },
+     {
+      "base_sha256": "184b9639f81fe0b8ba446d47e5ace956745c6d93fa39ee8724c0f659df6b2550",
+      "from": "20261227T0200Z",
+      "name": "cyprus.search.from-184b9639f81f.patch",
+      "sha256": "cb11b35497e824181e71ac316ad92d501f504f5fc112847b8d0c3ecb88c5e6a1",
+      "size": 903
+     }
+    ]
+   },
+   "region": "cyprus",
+   "release": "data-2026-12-28-r52201339324",
+   "sequenceNumber": 125274,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-28T01:00:00Z"
+  }
+ ],
+ "day": "20261228",
+ "epoch": "35bc71b9ab7d2a6b",
+ "region": "cyprus",
+ "schema": 1
+}
