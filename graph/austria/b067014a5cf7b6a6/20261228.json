@@ -1,0 +1,142 @@
+{
+ "builds": [
+  {
+   "build": "20261228T0100Z",
+   "built": "2026-12-28T01:38:15Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "austria.1m.hxb",
+      "sha256": "fc60c204efe32de7e268dac640eb23dd476c3652ce364a7ab3950f7f6873fa63",
+      "size": 215028397
+     },
+     {
+      "name": "austria.route",
+      "sha256": "1055f91b243742e0b1703060c399edf8d2c436224ab969b3c8f31489151bc5e1",
+      "size": 82069680
+     },
+     {
+      "name": "austria.areas",
+      "sha256": "fa281b5bd9d2776285e53031a5cb88ff6f1e20488afc68b761a93aee68d923ff",
+      "size": 675743
+     },
+     {
+      "name": "austria.search",
+      "sha256": "bafa818e0e2e9c3ad1823b1a491a02fcc2c0c146b883737d85ba111d266d421b",
+      "size": 70876033
+     },
+     {
+      "name": "austria.coverage.geojson",
+      "sha256": "eb0bbe3863ad1474f07e400c98bc840524332b9f2a159de0c11e5c0e0c751d32",
+      "size": 13226
+     }
+    ],
+    "name": "austria.tar.zst",
+    "sha256": "16c484f070a9bc63e8552c0e2ec366e5beb95411b78d3065b7151ec90376acbc",
+    "size": 309458812
+   },
+   "epoch": "b067014a5cf7b6a6",
+   "epoch_started": "2026-12-11T23:07:25Z",
+   "files": {
+    "areas": {
+     "name": "austria.areas",
+     "sha256": "fa281b5bd9d2776285e53031a5cb88ff6f1e20488afc68b761a93aee68d923ff",
+     "size": 675743
+    },
+    "hxb": {
+     "logical_sha256": "ae548394bd08318aaefd9f3f94cf970ee078a8fb2d9da27421df57008d2b46c3",
+     "name": "austria.1m.hxb",
+     "sha256": "fc60c204efe32de7e268dac640eb23dd476c3652ce364a7ab3950f7f6873fa63",
+     "size": 215028397
+    },
+    "route": {
+     "name": "austria.route",
+     "sha256": "1055f91b243742e0b1703060c399edf8d2c436224ab969b3c8f31489151bc5e1",
+     "size": 82069680
+    },
+    "search": {
+     "name": "austria.search",
+     "sha256": "bafa818e0e2e9c3ad1823b1a491a02fcc2c0c146b883737d85ba111d266d421b",
+     "size": 70876033
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "8485ae7d7c405136acbdb2b1a6d2daed996788593054b13924c341bfe40513dd",
+      "from": "20261227T2100Z",
+      "name": "austria.areas.from-8485ae7d7c40.patch",
+      "sha256": "a4274dba9a57d0f0883ddf17b3c44b7e8062852e92164058ceeee7f1f76161ce",
+      "size": 10187
+     },
+     {
+      "base_sha256": "1159b9e8543bbc0442c00f85f20fafb3403523693409a28428ad1b1cf721b9b1",
+      "from": "20261227T0200Z",
+      "name": "austria.areas.from-1159b9e8543b.patch",
+      "sha256": "01773e0d1c4fee9cc360be09702420c9bf8a9be82c172fe4fefd6b8a61c5bfe2",
+      "size": 11149
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "32ad477922001efd9121fa3ab4957bd385eca71c9ac89fd2a20844bf0618bbc1",
+      "from": "20261227T2100Z",
+      "name": "austria.1m.from-32ad47792200.patch",
+      "sha256": "0bf0fcb2dac82311d0aed40ee2d2cd56afa9469cf91593b3a8435097d3bf9738",
+      "size": 12319209
+     },
+     {
+      "base_sha256": "349d799f89f1bdb7a537290e8ec26f966794c8872c3cee3c197ed7509bf53b68",
+      "from": "20261227T0200Z",
+      "name": "austria.1m.from-349d799f89f1.patch",
+      "sha256": "79053c42eb24e1010ff051129d2b9d2b0909ba9293d906af920b690d82eb691c",
+      "size": 20510288
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "da33717513367013d98272daa4fb270f20543ccd651bee88f660cbaa0b91ecd9",
+      "from": "20261227T2100Z",
+      "name": "austria.route.from-da3371751336.patch",
+      "sha256": "e2ccf4542b284cd8069b1c7a2b3be9e99bacef60c470b91a580b5d3933b87283",
+      "size": 82221
+     },
+     {
+      "base_sha256": "5ce1c79e900eef015bc34300cd590491e00aaf3817f303584bd759add1c8dc3e",
+      "from": "20261227T0200Z",
+      "name": "austria.route.from-5ce1c79e900e.patch",
+      "sha256": "4c85799ba2feefb692df44b8efe9fd982fb27c0e08da08e11c95eb0c65f4d2ef",
+      "size": 307358
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "ae83cf89d92c16e9dd009b610187a64a348ec61509b3226281c2d5ecf6fcc1fd",
+      "from": "20261227T2100Z",
+      "name": "austria.search.from-ae83cf89d92c.patch",
+      "sha256": "ec9ebddcac8bedd296174d08ce115dbca579f00e555ee6e66202f6ec7bdb7ef6",
+      "size": 1765
+     },
+     {
+      "base_sha256": "3178505486e0e7b7d53bcb2f037cad098f9422ef69f5f30bbf83dffe6738e95b",
+      "from": "20261227T0200Z",
+      "name": "austria.search.from-3178505486e0.patch",
+      "sha256": "03cfd36e7f614b0f932b17b5a865e733d4d05997ef4b1926418db6babd3e4db6",
+      "size": 17867
+     }
+    ]
+   },
+   "region": "austria",
+   "release": "data-2026-12-28-r52201339324",
+   "sequenceNumber": 125274,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-28T01:00:00Z"
+  }
+ ],
+ "day": "20261228",
+ "epoch": "b067014a5cf7b6a6",
+ "region": "austria",
+ "schema": 1
+}
