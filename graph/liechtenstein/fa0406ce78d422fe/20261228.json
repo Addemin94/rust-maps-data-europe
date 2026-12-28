@@ -133,6 +133,80 @@
    "sequenceNumber": 125274,
    "stream": "https://planet.openstreetmap.org/replication/hour",
    "timestamp": "2026-12-28T01:00:00Z"
+  },
+  {
+   "build": "20261228T0800Z",
+   "built": "2026-12-28T09:19:12Z",
+   "epoch": "fa0406ce78d422fe",
+   "epoch_started": "2026-12-11T23:24:36Z",
+   "files": {
+    "areas": {
+     "name": "liechtenstein.areas",
+     "sha256": "88cba22ce04b7e17260d5e559b04ea23aab2741cf64570819494dab13625baf2",
+     "size": 892
+    },
+    "hxb": {
+     "logical_sha256": "eb8595e2800e3c7715b0a5c0ec4c485a55b8f68e6a672b7ef1c03e95b31835c5",
+     "name": "liechtenstein.1m.hxb",
+     "sha256": "1a9d24bb77d328a638d7ce0c25ff1c1d923153e65bb111ab72abbcc0764c7468",
+     "size": 1106375
+    },
+    "route": {
+     "name": "liechtenstein.route",
+     "sha256": "3befe752eaa8511638979e226c03aa314651bef94a3e5394949b25b12c76068d",
+     "size": 334824
+    },
+    "search": {
+     "name": "liechtenstein.search",
+     "sha256": "f1b80a9cee9d33e7f063a836da7e8a418e01ed9745c0c3d0b27633e26ca9f851",
+     "size": 329790
+    }
+   },
+   "full": false,
+   "level": 0,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "88cba22ce04b7e17260d5e559b04ea23aab2741cf64570819494dab13625baf2",
+      "from": "20261228T0100Z",
+      "name": "liechtenstein.20261228T0800Z.areas.from-88cba22ce04b.patch",
+      "sha256": "de977deedc697da232fb40deb038e630547074eae0506898f0b176a49e639c51",
+      "size": 107
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "1a9d24bb77d328a638d7ce0c25ff1c1d923153e65bb111ab72abbcc0764c7468",
+      "from": "20261228T0100Z",
+      "name": "liechtenstein.20261228T0800Z.1m.from-1a9d24bb77d3.patch",
+      "sha256": "d19768e69dd68c81b76f7e59084f496c37f4c82f63e584f9ec981e17d75bee2b",
+      "size": 1002
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "2e5dc93a9427383b82bfb14c17ff874514130baeacf30e40327dd9e24c45793a",
+      "from": "20261228T0100Z",
+      "name": "liechtenstein.20261228T0800Z.route.from-2e5dc93a9427.patch",
+      "sha256": "ce26a419286154eaffb9998eadc2fcc2e2ceccbb109ea0528ecd0564b6615257",
+      "size": 1657
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "f1b80a9cee9d33e7f063a836da7e8a418e01ed9745c0c3d0b27633e26ca9f851",
+      "from": "20261228T0100Z",
+      "name": "liechtenstein.20261228T0800Z.search.from-f1b80a9cee9d.patch",
+      "sha256": "6d0ae88d861eeb424ad68e502cf5cc6f673b8ff8a7af8a1350612d70a969fbb9",
+      "size": 596
+     }
+    ]
+   },
+   "region": "liechtenstein",
+   "release": "patches-2026-12-28",
+   "sequenceNumber": 125281,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-28T08:00:00Z"
   }
  ],
  "day": "20261228",
