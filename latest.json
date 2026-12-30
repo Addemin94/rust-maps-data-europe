@@ -788,91 +788,67 @@
         "source": "openstreetmap.fr"
       },
       "head": {
-        "build": "20261230T0000Z",
-        "release": "data-2026-12-30-r52648940529",
-        "full": true,
-        "level": 1,
-        "timestamp": "2026-12-30T00:00:00Z",
-        "sequenceNumber": 125321,
-        "built": "2026-12-30T01:07:33Z",
+        "build": "20261230T1600Z",
+        "release": "patches-2026-12-30",
+        "full": false,
+        "level": 0,
+        "timestamp": "2026-12-30T16:00:00Z",
+        "sequenceNumber": 125337,
+        "built": "2026-12-30T16:34:07Z",
         "stream": "https://planet.openstreetmap.org/replication/hour",
         "epoch": "b067014a5cf7b6a6",
         "epoch_started": "2026-12-11T23:07:25Z",
         "files": {
           "hxb": {
             "name": "austria.1m.hxb",
-            "size": 215272505,
-            "sha256": "e7698ecd6fc8eb771d564d60d8707b027ef4afc4d431b20f72031db222af4fa8",
-            "logical_sha256": "61224f00a0522e53bc249bfbdf24a327544b5120da9741b7aa850320ac7f9588",
+            "size": 215317152,
+            "sha256": "194921ec8bdcaee98cc123358010b5d6259d98641a032de06615758b9e0dcdcc",
+            "logical_sha256": "c96ffe77f99d6cca6df9106619d40957f14137c8addb49189ed1bf1f4921c34f",
             "patches": [
               {
-                "name": "austria.1m.from-6f70e6d1c642.patch",
-                "size": 23304778,
-                "sha256": "1719ed2071f95c03b7d562bd6cb3ae2c53e9ca599c63d348af3d6d77b6cd27f2",
-                "base_sha256": "6f70e6d1c642b5b6e8bdd7971d749b0a8af00437c2128313429c0a27975f7424"
-              },
-              {
-                "name": "austria.1m.from-fc60c204efe3.patch",
-                "size": 38134989,
-                "sha256": "80b52ebc03c23bc1b9d788afaf3659ef0234eab8f09cb510cd2e142e17e359c2",
-                "base_sha256": "fc60c204efe32de7e268dac640eb23dd476c3652ce364a7ab3950f7f6873fa63"
+                "name": "austria.20261230T1600Z.1m.from-e7698ecd6fc8.patch",
+                "size": 6978317,
+                "sha256": "94125d6b63bed89ad83b64f45591b7983910aefac63635235805f42acd3ead44",
+                "base_sha256": "e7698ecd6fc8eb771d564d60d8707b027ef4afc4d431b20f72031db222af4fa8"
               }
             ]
           },
           "route": {
             "name": "austria.route",
-            "size": 82115040,
-            "sha256": "aa23c014b041f662f7203211e7a3069ff672b902e435b89e790bbc346de9bbe1",
+            "size": 82447720,
+            "sha256": "ceb267d615a1168530c476a6abf203f259e4722440172cd210c3b07d868bac4d",
             "patches": [
               {
-                "name": "austria.route.from-35ff0bae0752.patch",
-                "size": 1376373,
-                "sha256": "83ee65818f7d2f4c1bf075be5cfb4ed860c5c3f8ebda06b181a77004ac9af4c4",
-                "base_sha256": "35ff0bae075261f3d2326296e18f2f466777dd22e5ab2c7dd50db6cd3398b715"
-              },
-              {
-                "name": "austria.route.from-1055f91b2437.patch",
-                "size": 1481955,
-                "sha256": "8768ebee5c4388d8b2dd7c77938ca223e84f6d93edc93dcf97c662735c004bdd",
-                "base_sha256": "1055f91b243742e0b1703060c399edf8d2c436224ab969b3c8f31489151bc5e1"
+                "name": "austria.20261230T1600Z.route.from-aa23c014b041.patch",
+                "size": 157232,
+                "sha256": "ab278ac399580b6ca8b39cd85ab9ba883de59e302db12029fe08d7e4c644df5c",
+                "base_sha256": "aa23c014b041f662f7203211e7a3069ff672b902e435b89e790bbc346de9bbe1"
               }
             ]
           },
           "areas": {
             "name": "austria.areas",
             "size": 675743,
-            "sha256": "d9644e039ee8d42737d2fa32e241d60ebbac53f3ecb0903688cbc027b804b2fe",
+            "sha256": "ee1c64c881a664561a74d1ab01f194ea22a0e4014f1760286c29ecabccf7db14",
             "patches": [
               {
-                "name": "austria.areas.from-7a6e0c27121e.patch",
-                "size": 10046,
-                "sha256": "b6d4daad27a199465c2eff774fa4d96e5524a599a2c47fe6f9b1ed8a47707719",
-                "base_sha256": "7a6e0c27121e215f283d687b0c1be277278e2a08084729e17efa8426426c9d5c"
-              },
-              {
-                "name": "austria.areas.from-fa281b5bd9d2.patch",
-                "size": 11570,
-                "sha256": "c3826e62900be2e2836534ed3e3142db0bde5aa904e18a2f8b49872aface615b",
-                "base_sha256": "fa281b5bd9d2776285e53031a5cb88ff6f1e20488afc68b761a93aee68d923ff"
+                "name": "austria.20261230T1600Z.areas.from-d9644e039ee8.patch",
+                "size": 10798,
+                "sha256": "8d09ce0dc7a1e74bb71e9e6ccc9802bd04be2a1b5e5b109107241b6d03381135",
+                "base_sha256": "d9644e039ee8d42737d2fa32e241d60ebbac53f3ecb0903688cbc027b804b2fe"
               }
             ]
           },
           "search": {
             "name": "austria.search",
-            "size": 70889763,
-            "sha256": "9967ae890067389552a80de047453d7d2836b81d2af90cc2be319f3c42613273",
+            "size": 70894156,
+            "sha256": "5d6b7ba14ef8f45d24c4b9821e81e43d5bc872145d663595886d276fa32484b0",
             "patches": [
               {
-                "name": "austria.search.from-366674fb2dff.patch",
-                "size": 29490,
-                "sha256": "42a4f8ded3ea9f9a7c0f7301aa3d3103a90cbdbdbd4975cb56e2b05f4788045b",
-                "base_sha256": "366674fb2dffe9d2f408297d0f93f6aeb447d2a5fac59d5186f4daee6a9e5ee2"
-              },
-              {
-                "name": "austria.search.from-bafa818e0e2e.patch",
-                "size": 44028,
-                "sha256": "2b6a72ecb7d60e08c3f37fe803e4b144f4f55861982bf7e6c92833975c8f9181",
-                "base_sha256": "bafa818e0e2e9c3ad1823b1a491a02fcc2c0c146b883737d85ba111d266d421b"
+                "name": "austria.20261230T1600Z.search.from-9967ae890067.patch",
+                "size": 9485,
+                "sha256": "be2d03f311a739dcc92adb93471aabd1b5a351f1e359043313e1d46d9dc0f14b",
+                "base_sha256": "9967ae890067389552a80de047453d7d2836b81d2af90cc2be319f3c42613273"
               }
             ]
           }
@@ -899,38 +875,6 @@
             "20261227",
             "20261228",
             "20261230"
-          ]
-        },
-        "bundle": {
-          "name": "austria.tar.zst",
-          "size": 309763200,
-          "sha256": "eaa2d647866a5596c498e83cd55fca4e1de37b8aeb1572d41e588116fb37ff63",
-          "members": [
-            {
-              "name": "austria.1m.hxb",
-              "size": 215272505,
-              "sha256": "e7698ecd6fc8eb771d564d60d8707b027ef4afc4d431b20f72031db222af4fa8"
-            },
-            {
-              "name": "austria.route",
-              "size": 82115040,
-              "sha256": "aa23c014b041f662f7203211e7a3069ff672b902e435b89e790bbc346de9bbe1"
-            },
-            {
-              "name": "austria.areas",
-              "size": 675743,
-              "sha256": "d9644e039ee8d42737d2fa32e241d60ebbac53f3ecb0903688cbc027b804b2fe"
-            },
-            {
-              "name": "austria.search",
-              "size": 70889763,
-              "sha256": "9967ae890067389552a80de047453d7d2836b81d2af90cc2be319f3c42613273"
-            },
-            {
-              "name": "austria.coverage.geojson",
-              "size": 13226,
-              "sha256": "eb0bbe3863ad1474f07e400c98bc840524332b9f2a159de0c11e5c0e0c751d32"
-            }
           ]
         }
       }
@@ -14032,6 +13976,6 @@
       }
     }
   },
-  "updated": "2026-12-30T16:24:42Z",
+  "updated": "2026-12-30T16:34:38Z",
   "attribution": "© OpenStreetMap contributors, ODbL 1.0"
 }
