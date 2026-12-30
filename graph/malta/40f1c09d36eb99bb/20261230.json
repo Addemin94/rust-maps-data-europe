@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20261230T0000Z",
+   "built": "2026-12-30T01:20:32Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "malta.1m.hxb",
+      "sha256": "3ab964892a373dfff1304adc85ce925171636a8fa4f04f0c9316240cdba1248a",
+      "size": 2989195
+     },
+     {
+      "name": "malta.route",
+      "sha256": "7efb9ae79738ede280d1e8642c853231855af9d08f1a6a8fb89ed531ec800600",
+      "size": 966376
+     },
+     {
+      "name": "malta.areas",
+      "sha256": "9410c0e81c316567d7f314d3ac3f721d872ef791c658ed0e35180e1ffb39d7c4",
+      "size": 5234
+     },
+     {
+      "name": "malta.search",
+      "sha256": "fd0a45b5a24817884c68015729bb3d3110369b109671efa706f2b9f154d34418",
+      "size": 1687470
+     },
+     {
+      "name": "malta.coverage.geojson",
+      "sha256": "1ff6f5704d0bb05a8472bf95a2a1de6e3f96417b0647882e91b24999ea59ae1a",
+      "size": 15268
+     }
+    ],
+    "name": "malta.tar.zst",
+    "sha256": "aa4c9b0d9245ecd7e9281c1e599ceb2a7893fe5d6ab55ff89d28db8ed78f24f1",
+    "size": 4513086
+   },
+   "epoch": "40f1c09d36eb99bb",
+   "epoch_started": "2026-12-11T23:27:37Z",
+   "files": {
+    "areas": {
+     "name": "malta.areas",
+     "sha256": "9410c0e81c316567d7f314d3ac3f721d872ef791c658ed0e35180e1ffb39d7c4",
+     "size": 5234
+    },
+    "hxb": {
+     "logical_sha256": "c8013dad84544858cd806df5b2b90535a3ca94e92d72d03e76588f0130d15891",
+     "name": "malta.1m.hxb",
+     "sha256": "3ab964892a373dfff1304adc85ce925171636a8fa4f04f0c9316240cdba1248a",
+     "size": 2989195
+    },
+    "route": {
+     "name": "malta.route",
+     "sha256": "7efb9ae79738ede280d1e8642c853231855af9d08f1a6a8fb89ed531ec800600",
+     "size": 966376
+    },
+    "search": {
+     "name": "malta.search",
+     "sha256": "fd0a45b5a24817884c68015729bb3d3110369b109671efa706f2b9f154d34418",
+     "size": 1687470
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "bd5470601fb657b5efe165f97a63445d340e04acd430033b5a728e46def89cea",
+      "from": "20261229T1800Z",
+      "name": "malta.areas.from-bd5470601fb6.patch",
+      "sha256": "219d527afef2746f3874f44caf1f13afd23bff031f29e54f979bdddcf871714c",
+      "size": 124
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "63373453357e4941d5e705e317873a466714b9cc6c9138f5a167e21ad0b7d512",
+      "from": "20261229T1800Z",
+      "name": "malta.1m.from-63373453357e.patch",
+      "sha256": "954745a742f6cffb36d3dbeef26f5dadacdac7876d6ac9d5d0c3b7f8927567a2",
+      "size": 179304
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "dd76f8c78931fd821ae1609d4964662b151c16695d2532cf0071e316edaf3faa",
+      "from": "20261229T1800Z",
+      "name": "malta.route.from-dd76f8c78931.patch",
+      "sha256": "91e64a708c04658b9fb3127833c2848ce0095143e83349db57a262a5fd41ac57",
+      "size": 4918
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "b9821f782ab73c0c6f81ca8af9403e63a8e98acdfce5f8735772d32202436a4e",
+      "from": "20261229T1800Z",
+      "name": "malta.search.from-b9821f782ab7.patch",
+      "sha256": "7c85e2bd1343131ff9619e06e179ef26862eb6b12048bd97ffef7d18ad9f7b12",
+      "size": 725
+     }
+    ]
+   },
+   "region": "malta",
+   "release": "data-2026-12-30-r52648940529",
+   "sequenceNumber": 125321,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2026-12-30T00:00:00Z"
+  }
+ ],
+ "day": "20261230",
+ "epoch": "40f1c09d36eb99bb",
+ "region": "malta",
+ "schema": 1
+}
