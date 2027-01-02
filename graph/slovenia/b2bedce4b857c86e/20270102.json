@@ -1,0 +1,114 @@
+{
+ "builds": [
+  {
+   "build": "20270102T1700Z",
+   "built": "2027-01-02T17:53:33Z",
+   "bundle": {
+    "members": [
+     {
+      "name": "slovenia.1m.hxb",
+      "sha256": "7becf901eae702756cf3a09dbda004ed8cc0634f62d2863102cb274af9ee6886",
+      "size": 69206071
+     },
+     {
+      "name": "slovenia.route",
+      "sha256": "a3ee1a3bc903446d25ffe9f6aeb8b1191b8547feccd9c19bbb7ec7ea3bbdd430",
+      "size": 14320960
+     },
+     {
+      "name": "slovenia.areas",
+      "sha256": "8fb1e2b6235e56a78ec95dd4f3baa94e40c21c0caa972f57a76c0fa287b2e525",
+      "size": 23594
+     },
+     {
+      "name": "slovenia.search",
+      "sha256": "51dc71b96573a8579d8033eabd06fdbc2e9e97f1944ca8bf1f312db21b0d05f1",
+      "size": 10871197
+     },
+     {
+      "name": "slovenia.coverage.geojson",
+      "sha256": "4c00047ef61de5b4cd46b34f7e82cfa6576b0c22870d4bf0a40a34c03281359d",
+      "size": 48006
+     }
+    ],
+    "name": "slovenia.tar.zst",
+    "sha256": "977d7f2e5ee4baa0975f2ac7fc197b6c5b3c13e9ced60048029db9821232b6ee",
+    "size": 84940211
+   },
+   "epoch": "b2bedce4b857c86e",
+   "epoch_started": "2026-12-11T23:40:21Z",
+   "files": {
+    "areas": {
+     "name": "slovenia.areas",
+     "sha256": "8fb1e2b6235e56a78ec95dd4f3baa94e40c21c0caa972f57a76c0fa287b2e525",
+     "size": 23594
+    },
+    "hxb": {
+     "logical_sha256": "31f329d06999bf12b8a6067b4bdec6509ad251e49f6a47ab7c4bc22fc68a464d",
+     "name": "slovenia.1m.hxb",
+     "sha256": "7becf901eae702756cf3a09dbda004ed8cc0634f62d2863102cb274af9ee6886",
+     "size": 69206071
+    },
+    "route": {
+     "name": "slovenia.route",
+     "sha256": "a3ee1a3bc903446d25ffe9f6aeb8b1191b8547feccd9c19bbb7ec7ea3bbdd430",
+     "size": 14320960
+    },
+    "search": {
+     "name": "slovenia.search",
+     "sha256": "51dc71b96573a8579d8033eabd06fdbc2e9e97f1944ca8bf1f312db21b0d05f1",
+     "size": 10871197
+    }
+   },
+   "full": true,
+   "level": 1,
+   "patches": {
+    "areas": [
+     {
+      "base_sha256": "8e6a4261b5fcfcdf0d14096c7b0603e4cab698cec157ed64cffb1b2e7b4a3c06",
+      "from": "20261229T1800Z",
+      "name": "slovenia.areas.from-8e6a4261b5fc.patch",
+      "sha256": "2af48d19dade3ca9775ed52e7844041bd05097e80c36877839114410998c90f9",
+      "size": 460
+     }
+    ],
+    "hxb": [
+     {
+      "base_sha256": "80b554c86bd1fe4365d928b8e82a722735888607940727684326d53cdd9f037b",
+      "from": "20261229T1800Z",
+      "name": "slovenia.1m.from-80b554c86bd1.patch",
+      "sha256": "888e80e6de292758fc30ad6e21e3dfc8d0a14eca72fc83dc9529717940491118",
+      "size": 29161283
+     }
+    ],
+    "route": [
+     {
+      "base_sha256": "45c432d03e2259b5df447b8c092950e060dd7db76d903e7149cf1200555e2027",
+      "from": "20261229T1800Z",
+      "name": "slovenia.route.from-45c432d03e22.patch",
+      "sha256": "fba1d3574ba8511e0ab63faa3490218823a474ceaef7c45996ac62fedc3a6c24",
+      "size": 187135
+     }
+    ],
+    "search": [
+     {
+      "base_sha256": "1805231fd39f81484de091d53c838975503c0788cc4467f2048626ce2d179bd8",
+      "from": "20261229T1800Z",
+      "name": "slovenia.search.from-1805231fd39f.patch",
+      "sha256": "31e3ae759f2a35d588555a5412fe7d3972ab9e0b7952d0cfcfd1299d34a7ba1e",
+      "size": 17466
+     }
+    ]
+   },
+   "region": "slovenia",
+   "release": "data-2027-01-02-r53331902885",
+   "sequenceNumber": 125410,
+   "stream": "https://planet.openstreetmap.org/replication/hour",
+   "timestamp": "2027-01-02T17:00:00Z"
+  }
+ ],
+ "day": "20270102",
+ "epoch": "b2bedce4b857c86e",
+ "region": "slovenia",
+ "schema": 1
+}
